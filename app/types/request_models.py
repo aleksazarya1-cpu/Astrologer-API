@@ -154,6 +154,10 @@ class AbstractBaseSubjectModel(BaseModel, ABC):
     @classmethod
     def validate_timezone(cls, value: Optional[str]) -> Optional[str]:
         if value and value not in all_timezones:
+            from ..utils.validation_helpers import suggest_timezone
+            suggestion = suggest_timezone(value)
+            if suggestion:
+                raise ValueError(f"Invalid timezone '{value}'. Did you mean '{suggestion}'?")
             raise ValueError(f"Invalid timezone '{value}'. Please use a valid timezone from the IANA database.")
         return value
 
@@ -593,6 +597,10 @@ class ReturnLocationModel(BaseModel):
     @classmethod
     def validate_timezone(cls, value: Optional[str]) -> Optional[str]:
         if value and value not in all_timezones:
+            from ..utils.validation_helpers import suggest_timezone
+            suggestion = suggest_timezone(value)
+            if suggestion:
+                raise ValueError(f"Invalid timezone '{value}'. Did you mean '{suggestion}'?")
             raise ValueError(f"Invalid timezone '{value}'. Please use a valid timezone from the IANA database.")
         return value
 
@@ -746,6 +754,10 @@ class MoonPhaseRequestModel(BaseModel):
     @classmethod
     def validate_timezone(cls, value: str) -> str:
         if value not in all_timezones:
+            from ..utils.validation_helpers import suggest_timezone
+            suggestion = suggest_timezone(value)
+            if suggestion:
+                raise ValueError(f"Invalid timezone '{value}'. Did you mean '{suggestion}'?")
             raise ValueError(f"Invalid timezone '{value}'. Please use a valid timezone from the IANA database.")
         return value
 

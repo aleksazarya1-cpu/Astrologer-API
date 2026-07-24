@@ -105,7 +105,7 @@
       "retrograde": null,
       "sign": "Ari",
       "sign_num": 0,
-      "speed": 287.5041867563858
+      "speed": 287.50418675638576
     },
     "eleventh_house": {
       "abs_pos": 115.62535698058184,
@@ -354,7 +354,7 @@
       "retrograde": null,
       "sign": "Tau",
       "sign_num": 1,
-      "speed": 319.0763139786134
+      "speed": 319.0763139786133
     },
     "orcus": null,
     "pallas": null,
@@ -415,7 +415,7 @@
       "retrograde": null,
       "sign": "Lib",
       "sign_num": 6,
-      "speed": 287.5041867563858
+      "speed": 287.50418675638576
     },
     "sedna": null,
     "seventh_house": {
@@ -499,7 +499,7 @@
       "retrograde": null,
       "sign": "Sco",
       "sign_num": 7,
-      "speed": 319.0763139786134
+      "speed": 319.0763139786133
     },
     "true_lilith": null,
     "true_north_lunar_node": {
@@ -565,7 +565,7 @@
       "retrograde": false,
       "sign": "Tau",
       "sign_num": 1,
-      "speed": 0.05607202877203386
+      "speed": 0.056072028812023285
     },
     "vega": null,
     "venus": {
