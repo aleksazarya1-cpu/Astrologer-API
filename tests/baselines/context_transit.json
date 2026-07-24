@@ -62,7 +62,7 @@
         "p2_abs_pos": 80.78828897193664,
         "p2_name": "Jupiter",
         "p2_owner": "Transit",
-        "p2_speed": -0.06003276676297142
+        "p2_speed": -0.06003276674846147
       },
       {
         "aspect": "square",
@@ -96,7 +96,7 @@
         "p2_abs_pos": 20.63626474371828,
         "p2_name": "Chiron",
         "p2_owner": "Transit",
-        "p2_speed": -0.04417861444324988
+        "p2_speed": -0.04417861444449993
       },
       {
         "aspect": "opposition",
@@ -255,18 +255,18 @@
         "aspect": "trine",
         "aspect_degrees": 120,
         "aspect_movement": "Applying",
-        "diff": 233.97239277281693,
-        "orbit": 6.0276072271830685,
+        "diff": 233.97239277281585,
+        "orbit": 6.0276072271841485,
         "p1": 2,
         "p1_abs_pos": 65.72646521723449,
         "p1_name": "Mercury",
         "p1_owner": "Baseline Test Roma 1990",
         "p1_speed": 0.0,
         "p2": 9,
-        "p2_abs_pos": 299.6988579900514,
+        "p2_abs_pos": 299.6988579900503,
         "p2_name": "Pluto",
         "p2_owner": "Transit",
-        "p2_speed": 0.007389311339514145
+        "p2_speed": 0.007389316555864572
       },
       {
         "aspect": "sextile",
@@ -283,7 +283,7 @@
         "p2_abs_pos": 6.448901828523015,
         "p2_name": "True_North_Lunar_Node",
         "p2_owner": "Transit",
-        "p2_speed": 0.032423741410642054
+        "p2_speed": 0.0324237414104556
       },
       {
         "aspect": "trine",
@@ -317,7 +317,7 @@
         "p2_abs_pos": 186.44890182852302,
         "p2_name": "True_South_Lunar_Node",
         "p2_owner": "Transit",
-        "p2_speed": -0.032423741410642054
+        "p2_speed": -0.0324237414104556
       },
       {
         "aspect": "opposition",
@@ -391,18 +391,18 @@
         "aspect": "quintile",
         "aspect_degrees": 72,
         "aspect_movement": "Separating",
-        "diff": 288.6425674233353,
-        "orbit": 0.642567423335322,
+        "diff": 288.64256742333424,
+        "orbit": 0.642567423334242,
         "p1": 4,
         "p1_abs_pos": 11.05629056671608,
         "p1_name": "Mars",
         "p1_owner": "Baseline Test Roma 1990",
         "p1_speed": 0.0,
         "p2": 9,
-        "p2_abs_pos": 299.6988579900514,
+        "p2_abs_pos": 299.6988579900503,
         "p2_name": "Pluto",
         "p2_owner": "Transit",
-        "p2_speed": 0.007389311339514145
+        "p2_speed": 0.007389316555864572
       },
       {
         "aspect": "conjunction",
@@ -419,7 +419,7 @@
         "p2_abs_pos": 6.448901828523015,
         "p2_name": "True_North_Lunar_Node",
         "p2_owner": "Transit",
-        "p2_speed": 0.032423741410642054
+        "p2_speed": 0.0324237414104556
       },
       {
         "aspect": "conjunction",
@@ -436,7 +436,7 @@
         "p2_abs_pos": 20.63626474371828,
         "p2_name": "Chiron",
         "p2_owner": "Transit",
-        "p2_speed": -0.04417861444324988
+        "p2_speed": -0.04417861444449993
       },
       {
         "aspect": "square",
@@ -504,7 +504,7 @@
         "p2_abs_pos": 186.44890182852302,
         "p2_name": "True_South_Lunar_Node",
         "p2_owner": "Transit",
-        "p2_speed": -0.032423741410642054
+        "p2_speed": -0.0324237414104556
       },
       {
         "aspect": "trine",
@@ -555,7 +555,7 @@
         "p2_abs_pos": 20.63626474371828,
         "p2_name": "Chiron",
         "p2_owner": "Transit",
-        "p2_speed": -0.04417861444324988
+        "p2_speed": -0.04417861444449993
       },
       {
         "aspect": "opposition",
@@ -680,18 +680,18 @@
         "aspect": "conjunction",
         "aspect_degrees": 0,
         "aspect_movement": "Separating",
-        "diff": 5.668117354160017,
-        "orbit": 5.668117354160017,
+        "diff": 5.668117354158937,
+        "orbit": 5.668117354158937,
         "p1": 6,
         "p1_abs_pos": 294.0307406358914,
         "p1_name": "Saturn",
         "p1_owner": "Baseline Test Roma 1990",
         "p1_speed": 0.0,
         "p2": 9,
-        "p2_abs_pos": 299.6988579900514,
+        "p2_abs_pos": 299.6988579900503,
         "p2_name": "Pluto",
         "p2_owner": "Transit",
-        "p2_speed": 0.007389311339514145
+        "p2_speed": 0.007389316555864572
       },
       {
         "aspect": "quintile",
@@ -708,7 +708,7 @@
         "p2_abs_pos": 6.448901828523015,
         "p2_name": "True_North_Lunar_Node",
         "p2_owner": "Transit",
-        "p2_speed": 0.032423741410642054
+        "p2_speed": 0.0324237414104556
       },
       {
         "aspect": "square",
@@ -725,7 +725,7 @@
         "p2_abs_pos": 20.63626474371828,
         "p2_name": "Chiron",
         "p2_owner": "Transit",
-        "p2_speed": -0.04417861444324988
+        "p2_speed": -0.04417861444449993
       },
       {
         "aspect": "sextile",
@@ -793,7 +793,7 @@
         "p2_abs_pos": 6.448901828523015,
         "p2_name": "True_North_Lunar_Node",
         "p2_owner": "Transit",
-        "p2_speed": 0.032423741410642054
+        "p2_speed": 0.0324237414104556
       },
       {
         "aspect": "conjunction",
@@ -878,16 +878,16 @@
         "p2_abs_pos": 186.44890182852302,
         "p2_name": "True_South_Lunar_Node",
         "p2_owner": "Transit",
-        "p2_speed": -0.032423741410642054
+        "p2_speed": -0.0324237414104556
       },
       {
         "aspect": "trine",
         "aspect_degrees": 120,
         "aspect_movement": "Applying",
-        "diff": 124.14779718311621,
-        "orbit": 4.147797183116211,
+        "diff": 124.14779718311905,
+        "orbit": 4.147797183119053,
         "p1": 8,
-        "p1_abs_pos": 283.7165759194307,
+        "p1_abs_pos": 283.7165759194335,
         "p1_name": "Neptune",
         "p1_owner": "Baseline Test Roma 1990",
         "p1_speed": 0.0,
@@ -901,10 +901,10 @@
         "aspect": "sextile",
         "aspect_degrees": 60,
         "aspect_movement": "Separating",
-        "diff": 59.29322914925376,
-        "orbit": 0.7067708507462385,
+        "diff": 59.29322914925092,
+        "orbit": 0.7067708507490806,
         "p1": 8,
-        "p1_abs_pos": 283.7165759194307,
+        "p1_abs_pos": 283.7165759194335,
         "p1_name": "Neptune",
         "p1_owner": "Baseline Test Roma 1990",
         "p1_speed": 0.0,
@@ -918,10 +918,10 @@
         "aspect": "conjunction",
         "aspect_degrees": 0,
         "aspect_movement": "Applying",
-        "diff": 3.259032327075147,
-        "orbit": 3.259032327075147,
+        "diff": 3.259032327077989,
+        "orbit": 3.259032327077989,
         "p1": 8,
-        "p1_abs_pos": 283.7165759194307,
+        "p1_abs_pos": 283.7165759194335,
         "p1_name": "Neptune",
         "p1_owner": "Baseline Test Roma 1990",
         "p1_speed": 0.0,
@@ -935,10 +935,10 @@
         "aspect": "opposition",
         "aspect_degrees": 180,
         "aspect_movement": "Applying",
-        "diff": 183.25903232707515,
-        "orbit": 3.259032327075147,
+        "diff": 183.259032327078,
+        "orbit": 3.259032327077989,
         "p1": 8,
-        "p1_abs_pos": 283.7165759194307,
+        "p1_abs_pos": 283.7165759194335,
         "p1_name": "Neptune",
         "p1_owner": "Baseline Test Roma 1990",
         "p1_speed": 0.0,
@@ -952,10 +952,10 @@
         "aspect": "trine",
         "aspect_degrees": 120,
         "aspect_movement": "Applying",
-        "diff": 247.60616225632845,
-        "orbit": 7.606162256328446,
+        "diff": 247.6061622563313,
+        "orbit": 7.606162256331288,
         "p1": 8,
-        "p1_abs_pos": 283.7165759194307,
+        "p1_abs_pos": 283.7165759194335,
         "p1_name": "Neptune",
         "p1_owner": "Baseline Test Roma 1990",
         "p1_speed": 0.0,
@@ -969,10 +969,10 @@
         "aspect": "square",
         "aspect_degrees": 90,
         "aspect_movement": "Applying",
-        "diff": 90.41815777087939,
-        "orbit": 0.41815777087938955,
+        "diff": 90.41815777088223,
+        "orbit": 0.4181577708822317,
         "p1": 8,
-        "p1_abs_pos": 283.7165759194307,
+        "p1_abs_pos": 283.7165759194335,
         "p1_name": "Neptune",
         "p1_owner": "Baseline Test Roma 1990",
         "p1_speed": 0.0,
@@ -1139,18 +1139,18 @@
         "aspect": "conjunction",
         "aspect_degrees": 0,
         "aspect_movement": "Applying",
-        "diff": 8.42128957575801,
-        "orbit": 8.42128957575801,
+        "diff": 8.42128957575909,
+        "orbit": 8.42128957575909,
         "p1": 11,
         "p1_abs_pos": 308.1201475658094,
         "p1_name": "True_North_Lunar_Node",
         "p1_owner": "Baseline Test Roma 1990",
         "p1_speed": 0.0,
         "p2": 9,
-        "p2_abs_pos": 299.6988579900514,
+        "p2_abs_pos": 299.6988579900503,
         "p2_name": "Pluto",
         "p2_owner": "Transit",
-        "p2_speed": 0.007389311339514145
+        "p2_speed": 0.007389316555864572
       },
       {
         "aspect": "sextile",
@@ -1167,7 +1167,7 @@
         "p2_abs_pos": 6.448901828523015,
         "p2_name": "True_North_Lunar_Node",
         "p2_owner": "Transit",
-        "p2_speed": 0.032423741410642054
+        "p2_speed": 0.0324237414104556
       },
       {
         "aspect": "quintile",
@@ -1184,7 +1184,7 @@
         "p2_abs_pos": 20.63626474371828,
         "p2_name": "Chiron",
         "p2_owner": "Transit",
-        "p2_speed": -0.04417861444324988
+        "p2_speed": -0.04417861444449993
       },
       {
         "aspect": "square",
@@ -1252,7 +1252,7 @@
         "p2_abs_pos": 186.44890182852302,
         "p2_name": "True_South_Lunar_Node",
         "p2_owner": "Transit",
-        "p2_speed": -0.032423741410642054
+        "p2_speed": -0.0324237414104556
       },
       {
         "aspect": "trine",
@@ -1303,7 +1303,7 @@
         "p2_abs_pos": 20.63626474371828,
         "p2_name": "Chiron",
         "p2_owner": "Transit",
-        "p2_speed": -0.04417861444324988
+        "p2_speed": -0.04417861444449993
       },
       {
         "aspect": "opposition",
@@ -1388,7 +1388,7 @@
         "p2_abs_pos": 6.448901828523015,
         "p2_name": "True_North_Lunar_Node",
         "p2_owner": "Transit",
-        "p2_speed": 0.032423741410642054
+        "p2_speed": 0.0324237414104556
       },
       {
         "aspect": "square",
@@ -1456,7 +1456,7 @@
         "p2_abs_pos": 186.44890182852302,
         "p2_name": "True_South_Lunar_Node",
         "p2_owner": "Transit",
-        "p2_speed": -0.032423741410642054
+        "p2_speed": -0.0324237414104556
       },
       {
         "aspect": "trine",
@@ -1609,7 +1609,7 @@
         "p2_abs_pos": 6.448901828523015,
         "p2_name": "True_North_Lunar_Node",
         "p2_owner": "Transit",
-        "p2_speed": 0.032423741410642054
+        "p2_speed": 0.0324237414104556
       },
       {
         "aspect": "square",
@@ -1677,7 +1677,7 @@
         "p2_abs_pos": 186.44890182852302,
         "p2_name": "True_South_Lunar_Node",
         "p2_owner": "Transit",
-        "p2_speed": -0.032423741410642054
+        "p2_speed": -0.0324237414104556
       },
       {
         "aspect": "trine",
@@ -1853,18 +1853,18 @@
         "aspect": "sextile",
         "aspect_degrees": 60,
         "aspect_movement": "Separating",
-        "diff": 64.74519691964838,
-        "orbit": 4.745196919648379,
+        "diff": 64.7451969196473,
+        "orbit": 4.745196919647299,
         "p1": 17,
         "p1_abs_pos": 234.95366107040303,
         "p1_name": "Mean_Lilith",
         "p1_owner": "Baseline Test Roma 1990",
         "p1_speed": 0.0,
         "p2": 9,
-        "p2_abs_pos": 299.6988579900514,
+        "p2_abs_pos": 299.6988579900503,
         "p2_name": "Pluto",
         "p2_owner": "Transit",
-        "p2_speed": 0.007389311339514145
+        "p2_speed": 0.007389316555864572
       },
       {
         "aspect": "square",
@@ -1921,18 +1921,18 @@
         "aspect": "opposition",
         "aspect_degrees": 180,
         "aspect_movement": "Applying",
-        "diff": 171.578710424242,
-        "orbit": 8.42128957575801,
+        "diff": 171.5787104242409,
+        "orbit": 8.42128957575909,
         "p1": 19,
         "p1_abs_pos": 128.12014756580942,
         "p1_name": "True_South_Lunar_Node",
         "p1_owner": "Baseline Test Roma 1990",
         "p1_speed": 0.0,
         "p2": 9,
-        "p2_abs_pos": 299.6988579900514,
+        "p2_abs_pos": 299.6988579900503,
         "p2_name": "Pluto",
         "p2_owner": "Transit",
-        "p2_speed": 0.007389311339514145
+        "p2_speed": 0.007389316555864572
       },
       {
         "aspect": "trine",
@@ -1949,7 +1949,7 @@
         "p2_abs_pos": 6.448901828523015,
         "p2_name": "True_North_Lunar_Node",
         "p2_owner": "Transit",
-        "p2_speed": 0.032423741410642054
+        "p2_speed": 0.0324237414104556
       },
       {
         "aspect": "square",
@@ -2017,7 +2017,7 @@
         "p2_abs_pos": 186.44890182852302,
         "p2_name": "True_South_Lunar_Node",
         "p2_owner": "Transit",
-        "p2_speed": -0.032423741410642054
+        "p2_speed": -0.0324237414104556
       }
     ],
     "chart_type": "Transit",
@@ -2271,7 +2271,7 @@
       "makemake": null,
       "mars": {
         "abs_pos": 11.05629056671608,
-        "declination": 2.548252360491521,
+        "declination": 2.5482523604915204,
         "element": "Fire",
         "emoji": "♈️",
         "house": "Seventh_House",
@@ -2283,7 +2283,7 @@
         "retrograde": false,
         "sign": "Ari",
         "sign_num": 0,
-        "speed": 0.7189208143592782
+        "speed": 0.7189208143580716
       },
       "mean_lilith": {
         "abs_pos": 234.95366107040303,
@@ -2339,7 +2339,7 @@
       "month": 6,
       "moon": {
         "abs_pos": 345.6363872647175,
-        "declination": -2.758439618642229,
+        "declination": -2.7584396186422286,
         "element": "Water",
         "emoji": "♓️",
         "house": "Fifth_House",
@@ -2356,20 +2356,20 @@
       "name": "Baseline Test Roma 1990",
       "nation": "IT",
       "neptune": {
-        "abs_pos": 283.7165759194307,
-        "declination": -21.8636948150579,
+        "abs_pos": 283.7165759194335,
+        "declination": -21.863694815057613,
         "element": "Earth",
         "emoji": "♑️",
         "house": "Fourth_House",
         "magnitude": null,
         "name": "Neptune",
         "point_type": "AstrologicalPoint",
-        "position": 13.716575919430682,
+        "position": 13.716575919433524,
         "quality": "Cardinal",
         "retrograde": true,
         "sign": "Cap",
         "sign_num": 9,
-        "speed": -0.025031095090758074
+        "speed": -0.025031092696932888
       },
       "ninth_house": {
         "abs_pos": 68.30531085625648,
@@ -2409,7 +2409,7 @@
         "retrograde": true,
         "sign": "Sco",
         "sign_num": 7,
-        "speed": -0.02017052930444015
+        "speed": -0.020170529309451384
       },
       "pollux": null,
       "procyon": null,
@@ -2430,7 +2430,7 @@
         "retrograde": true,
         "sign": "Cap",
         "sign_num": 9,
-        "speed": -0.058658739928470406
+        "speed": -0.058658739877475816
       },
       "second_house": {
         "abs_pos": 217.29304995113188,
@@ -2845,7 +2845,7 @@
           "projected_house_owner_name": "Transit"
         },
         {
-          "point_degree": 13.716575919430682,
+          "point_degree": 13.716575919433524,
           "point_name": "Neptune",
           "point_owner_house_name": "Fourth_House",
           "point_owner_house_number": 4,
@@ -3191,7 +3191,7 @@
           "projected_house_owner_name": "Baseline Test Roma 1990"
         },
         {
-          "point_degree": 29.69885799005141,
+          "point_degree": 29.69885799005033,
           "point_name": "Pluto",
           "point_owner_house_name": "First_House",
           "point_owner_house_number": 1,
@@ -3368,7 +3368,7 @@
         "retrograde": true,
         "sign": "Ari",
         "sign_num": 0,
-        "speed": -0.04417861444324988
+        "speed": -0.04417861444449993
       },
       "city": "Rome",
       "day": 27,
@@ -3528,7 +3528,7 @@
         "retrograde": true,
         "sign": "Gem",
         "sign_num": 2,
-        "speed": -0.06003276676297142
+        "speed": -0.06003276674846147
       },
       "lat": 41.9028,
       "lng": 12.4964,
@@ -3666,20 +3666,20 @@
       "perspective_type": "Apparent Geocentric",
       "pholus": null,
       "pluto": {
-        "abs_pos": 299.6988579900514,
-        "declination": -23.400448848399524,
+        "abs_pos": 299.6988579900503,
+        "declination": -23.400448848404913,
         "element": "Earth",
         "emoji": "♑️",
         "house": "First_House",
         "magnitude": null,
         "name": "Pluto",
         "point_type": "AstrologicalPoint",
-        "position": 29.69885799005141,
+        "position": 29.69885799005033,
         "quality": "Cardinal",
         "retrograde": false,
         "sign": "Cap",
         "sign_num": 9,
-        "speed": 0.007389311339514145
+        "speed": 0.007389316555864572
       },
       "pollux": null,
       "procyon": null,
@@ -3817,7 +3817,7 @@
         "retrograde": false,
         "sign": "Ari",
         "sign_num": 0,
-        "speed": 0.032423741410642054
+        "speed": 0.0324237414104556
       },
       "true_south_lunar_node": {
         "abs_pos": 186.44890182852302,
@@ -3833,7 +3833,7 @@
         "retrograde": false,
         "sign": "Lib",
         "sign_num": 6,
-        "speed": -0.032423741410642054
+        "speed": -0.0324237414104556
       },
       "twelfth_house": {
         "abs_pos": 259.7369522397639,
