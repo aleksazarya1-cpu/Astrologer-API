@@ -37,6 +37,19 @@ FIELD_CORRECTIONS: dict[str, str] = {
     "perspective": "perspective_type",
     "house_sys": "houses_system_identifier",
     "houses": "houses_system_identifier",
+    "subject1": "first_subject",
+    "subject_1": "first_subject",
+    "subject2": "second_subject",
+    "subject_2": "second_subject",
+    "split": "split_chart",
+    "title": "custom_title",
+    "transparent": "transparent_background",
+    "show_house_comparison": "show_house_position_comparison",
+    "show_cusp_comparison": "show_cusp_position_comparison",
+    "zodiac_background": "show_zodiac_background_ring",
+    "aspect_icons": "show_aspect_icons",
+    "degree_indicators": "show_degree_indicators",
+    "aspect_grid_type": "double_chart_aspect_grid_type",
 }
 
 

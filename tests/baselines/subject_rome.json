@@ -105,10 +105,10 @@
       "retrograde": null,
       "sign": "Pis",
       "sign_num": 11,
-      "speed": 310.0842646679214
+      "speed": 310.08426466792145
     },
     "eleventh_house": {
-      "abs_pos": 77.48467856980056,
+      "abs_pos": 77.48467856980055,
       "declination": null,
       "element": "Air",
       "emoji": "♊️",
@@ -116,7 +116,7 @@
       "magnitude": null,
       "name": "Eleventh_House",
       "point_type": "House",
-      "position": 17.484678569800565,
+      "position": 17.48467856980055,
       "quality": "Mutable",
       "retrograde": null,
       "sign": "Gem",
@@ -302,7 +302,7 @@
       "retrograde": false,
       "sign": "Can",
       "sign_num": 3,
-      "speed": 1.8011332854805115
+      "speed": 1.8011332854777333
     },
     "minute": 10,
     "month": 6,
@@ -378,7 +378,7 @@
       "retrograde": false,
       "sign": "Leo",
       "sign_num": 4,
-      "speed": 0.022023256372725918
+      "speed": 0.02202325637272592
     },
     "pollux": null,
     "procyon": null,
@@ -415,7 +415,7 @@
       "retrograde": null,
       "sign": "Vir",
       "sign_num": 5,
-      "speed": 310.0842646679214
+      "speed": 310.08426466792145
     },
     "sedna": null,
     "seventh_house": {
@@ -516,7 +516,7 @@
       "retrograde": true,
       "sign": "Gem",
       "sign_num": 2,
-      "speed": -0.006979158642557065
+      "speed": -0.006979158027537631
     },
     "true_south_lunar_node": {
       "abs_pos": 260.79405982966387,
@@ -532,7 +532,7 @@
       "retrograde": true,
       "sign": "Sag",
       "sign_num": 8,
-      "speed": 0.006979158642557065
+      "speed": 0.006979158027537631
     },
     "twelfth_house": {
       "abs_pos": 111.26417620411755,
