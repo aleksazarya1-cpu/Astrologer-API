@@ -109,6 +109,25 @@ class TestExtraFieldsRejection:
         assert any("latitude" in msg for msg in error_messages), f"Expected 'latitude' suggestion in {error_messages}"
         assert any("longitude" in msg for msg in error_messages), f"Expected 'longitude' suggestion in {error_messages}"
 
+    def test_palette_micro_ux_suggestions(self, client: TestClient) -> None:
+        """Verify that newly added fields like 'split', 'title', and 'subject1' trigger correct suggestions."""
+        payload = {
+            "subject": deepcopy(VALID_SUBJECT),
+            "split": True,
+            "title": "My Title",
+            "subject1": "First",
+        }
+
+        response = client.post("/api/v5/chart-data/birth-chart", json=payload)
+
+        assert response.status_code == 422
+        body = response.json()
+        error_messages = [str(error.get("msg", "")) for error in body.get("errors", [])]
+
+        assert any("split_chart" in msg for msg in error_messages), f"Expected 'split_chart' suggestion in {error_messages}"
+        assert any("custom_title" in msg for msg in error_messages), f"Expected 'custom_title' suggestion in {error_messages}"
+        assert any("first_subject" in msg for msg in error_messages), f"Expected 'first_subject' suggestion in {error_messages}"
+
 
 class TestValidRequestsStillWork:
     """Ensure valid requests without extra fields continue to work."""
