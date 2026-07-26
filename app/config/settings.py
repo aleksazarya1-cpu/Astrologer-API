@@ -10,7 +10,6 @@ from pydantic_settings import BaseSettings
 from tomllib import load as load_toml
 from uvicorn.logging import DefaultFormatter
 
-
 logger = getLogger(__name__)
 logger.setLevel(INFO)
 handler = StreamHandler()

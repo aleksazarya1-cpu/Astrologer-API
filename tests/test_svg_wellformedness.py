@@ -21,7 +21,6 @@ from fastapi.testclient import TestClient
 
 from tests.conftest import assert_api_svg_valid
 
-
 # ---------------------------------------------------------------------------
 # Shared payloads
 # ---------------------------------------------------------------------------
@@ -77,9 +76,7 @@ class TestSvgWellformedness:
     """Validate that every chart endpoint returns well-formed XML SVG."""
 
     def test_natal_chart_svg_is_valid(self, client: TestClient):
-        resp = client.post(
-            "/api/v5/chart/birth-chart", json={"subject": deepcopy(BASE_SUBJECT)}
-        )
+        resp = client.post("/api/v5/chart/birth-chart", json={"subject": deepcopy(BASE_SUBJECT)})
         assert resp.status_code == 200
         assert_api_svg_valid(resp.json()["chart"])
 
@@ -183,9 +180,7 @@ class TestCssVariablesPreserved:
     """
 
     def test_natal_has_css_variables(self, client: TestClient):
-        resp = client.post(
-            "/api/v5/chart/birth-chart", json={"subject": deepcopy(BASE_SUBJECT)}
-        )
+        resp = client.post("/api/v5/chart/birth-chart", json={"subject": deepcopy(BASE_SUBJECT)})
         svg = resp.json()["chart"]
         assert "var(--" in svg, "Natal SVG must contain CSS custom properties"
         assert "<style" in svg, "Natal SVG must contain <style> block"
@@ -238,12 +233,8 @@ class TestCssVariablesPreserved:
         payload = {"subject": deepcopy(BASE_SUBJECT), "split_chart": True}
         resp = client.post("/api/v5/chart/birth-chart", json=payload)
         body = resp.json()
-        assert "var(--" in body["chart_wheel"], (
-            "Split chart wheel must contain CSS custom properties"
-        )
-        assert "var(--" in body["chart_grid"], (
-            "Split chart grid must contain CSS custom properties"
-        )
+        assert "var(--" in body["chart_wheel"], "Split chart wheel must contain CSS custom properties"
+        assert "var(--" in body["chart_grid"], "Split chart grid must contain CSS custom properties"
 
 
 # =============================================================================
@@ -259,9 +250,7 @@ class TestExistingEndpointsUpgradedValidation:
     """
 
     def test_natal_upgraded(self, client: TestClient):
-        resp = client.post(
-            "/api/v5/chart/birth-chart", json={"subject": deepcopy(BASE_SUBJECT)}
-        )
+        resp = client.post("/api/v5/chart/birth-chart", json={"subject": deepcopy(BASE_SUBJECT)})
         assert resp.status_code == 200
         assert_api_svg_valid(resp.json()["chart"])
 

@@ -16,7 +16,6 @@ from fastapi.testclient import TestClient
 
 from tests.conftest import assert_api_svg_valid
 
-
 BASE_SUBJECT: Dict[str, object] = {
     "name": "FastAPI Unit Test",
     "year": 1980,
@@ -33,9 +32,7 @@ BASE_SUBJECT: Dict[str, object] = {
 
 
 def test_natal_chart_data(client: TestClient):
-    resp = client.post(
-        "/api/v5/chart-data/birth-chart", json={"subject": deepcopy(BASE_SUBJECT)}
-    )
+    resp = client.post("/api/v5/chart-data/birth-chart", json={"subject": deepcopy(BASE_SUBJECT)})
     assert resp.status_code == 200
     data = resp.json()["chart_data"]
 
@@ -47,9 +44,7 @@ def test_natal_chart_data(client: TestClient):
 
 
 def test_natal_chart_svg(client: TestClient):
-    resp = client.post(
-        "/api/v5/chart/birth-chart", json={"subject": deepcopy(BASE_SUBJECT)}
-    )
+    resp = client.post("/api/v5/chart/birth-chart", json={"subject": deepcopy(BASE_SUBJECT)})
     assert resp.status_code == 200
     body = resp.json()
 

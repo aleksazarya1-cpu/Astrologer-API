@@ -42,7 +42,6 @@ import json
 import re
 from pathlib import Path
 
-
 # =============================================================================
 # CONFIGURATION
 # =============================================================================
@@ -130,9 +129,7 @@ def extract_request_body_example(content: str) -> dict | None:
         { ... }
         ```
     """
-    match = re.search(
-        r"## Request Body Example\s*\n```json\s*\n(.*?)\n```", content, re.DOTALL
-    )
+    match = re.search(r"## Request Body Example\s*\n```json\s*\n(.*?)\n```", content, re.DOTALL)
     if match:
         json_str = match.group(1).strip()
         try:
@@ -153,9 +150,7 @@ def extract_response_body_example(content: str) -> dict | None:
         { ... }
         ```
     """
-    match = re.search(
-        r"## Response Body Example\s*\n```json\s*\n(.*?)\n```", content, re.DOTALL
-    )
+    match = re.search(r"## Response Body Example\s*\n```json\s*\n(.*?)\n```", content, re.DOTALL)
     if match:
         json_str = match.group(1).strip()
         try:
@@ -474,9 +469,7 @@ def main() -> None:
     6. Write rapidapi.json
     """
     # Parse command line arguments
-    parser = argparse.ArgumentParser(
-        description="Generate RapidAPI OpenAPI Spec from markdown documentation."
-    )
+    parser = argparse.ArgumentParser(description="Generate RapidAPI OpenAPI Spec from markdown documentation.")
     parser.add_argument(
         "-u",
         "--url",

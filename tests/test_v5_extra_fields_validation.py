@@ -15,7 +15,6 @@ from typing import Dict
 import pytest
 from fastapi.testclient import TestClient
 
-
 # Valid subject template for testing
 VALID_SUBJECT: Dict[str, object] = {
     "name": "Validation Test Subject",
@@ -108,6 +107,34 @@ class TestExtraFieldsRejection:
         error_messages = [str(error.get("msg", "")) for error in body.get("errors", [])]
         assert any("latitude" in msg for msg in error_messages), f"Expected 'latitude' suggestion in {error_messages}"
         assert any("longitude" in msg for msg in error_messages), f"Expected 'longitude' suggestion in {error_messages}"
+
+    def test_fuzzy_matched_typos_suggest_corrections(self, client: TestClient) -> None:
+        """Fuzzy matched typos should suggest the closest valid field name."""
+        subject_with_typo = deepcopy(VALID_SUBJECT)
+        subject_with_typo["activepoints"] = ["Sun", "Moon"]
+        payload = {"subject": subject_with_typo}
+
+        response = client.post("/api/v5/subject", json=payload)
+
+        assert response.status_code == 422
+        body = response.json()
+        assert body["status"] == "ERROR"
+
+        error_messages = [str(error.get("msg", "")) for error in body.get("errors", [])]
+        assert any("active_points" in msg for msg in error_messages), f"Expected 'active_points' suggestion in {error_messages}"
+
+    def test_fuzzy_matched_typo_subject_level(self, client: TestClient) -> None:
+        """Typo at request body level should suggest correct field."""
+        payload = {"subjet": deepcopy(VALID_SUBJECT)}
+
+        response = client.post("/api/v5/subject", json=payload)
+
+        assert response.status_code == 422
+        body = response.json()
+        assert body["status"] == "ERROR"
+
+        error_messages = [str(error.get("msg", "")) for error in body.get("errors", [])]
+        assert any("subject" in msg for msg in error_messages), f"Expected 'subject' suggestion in {error_messages}"
 
 
 class TestValidRequestsStillWork:

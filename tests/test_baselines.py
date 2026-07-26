@@ -26,7 +26,6 @@ from typing import Any, Dict, List
 import pytest
 from fastapi.testclient import TestClient
 
-
 # ============================================================================
 # Soggetti riutilizzabili (stessi dati usati nei test esistenti)
 # ============================================================================
@@ -455,16 +454,8 @@ def _diff_summary(expected: Any, actual: Any, path: str = "$") -> List[str]:
                 if len(diffs) >= _MAX:
                     return
         elif exp != act:
-            exp_s = (
-                repr(exp)
-                if not isinstance(exp, str) or len(exp) < 80
-                else repr(exp[:60]) + "..."
-            )
-            act_s = (
-                repr(act)
-                if not isinstance(act, str) or len(act) < 80
-                else repr(act[:60]) + "..."
-            )
+            exp_s = repr(exp) if not isinstance(exp, str) or len(exp) < 80 else repr(exp[:60]) + "..."
+            act_s = repr(act) if not isinstance(act, str) or len(act) < 80 else repr(act[:60]) + "..."
             diffs.append(f"  {p}: {exp_s} -> {act_s}")
 
     _walk(expected, actual, path)
@@ -491,9 +482,7 @@ def test_baseline(
     Senza il flag, confronta 1:1 e fallisce con diff leggibile se diverso.
     """
     resp = client.post(scenario["url"], json=deepcopy(scenario["json"]))
-    assert resp.status_code == 200, (
-        f"[{scenario['id']}] Expected 200, got {resp.status_code}: {resp.text[:500]}"
-    )
+    assert resp.status_code == 200, f"[{scenario['id']}] Expected 200, got {resp.status_code}: {resp.text[:500]}"
 
     actual = resp.json()
     baseline_path = baselines_dir / f"{scenario['id']}.json"
@@ -518,10 +507,7 @@ def test_baseline(
         return
 
     # -- Modalità verifica: confronta con il file esistente --
-    assert baseline_path.exists(), (
-        f"Baseline mancante: {baseline_path.name}\n"
-        f"Esegui: pytest tests/test_baselines.py --update-baselines -v"
-    )
+    assert baseline_path.exists(), f"Baseline mancante: {baseline_path.name}\n" f"Esegui: pytest tests/test_baselines.py --update-baselines -v"
 
     expected_json = json.loads(baseline_path.read_text(encoding="utf-8"))
 
@@ -530,10 +516,7 @@ def test_baseline(
     if svg_path.exists():
         expected_svg = svg_path.read_text(encoding="utf-8")
         if actual_svg is None:
-            errors.append(
-                f"Il baseline ha un file SVG ({svg_path.name}) ma la risposta "
-                f"non contiene il campo 'chart'."
-            )
+            errors.append(f"Il baseline ha un file SVG ({svg_path.name}) ma la risposta " f"non contiene il campo 'chart'.")
         elif actual_svg != expected_svg:
             # Mostra le prime differenze testuali per orientarsi
             import difflib
@@ -548,25 +531,15 @@ def test_baseline(
                 )
             )
             preview = "".join(svg_diff[:30])
-            errors.append(
-                f"SVG diverge dal baseline '{svg_path.name}'.\n"
-                f"Anteprima diff (prime 30 righe):\n{preview}"
-            )
+            errors.append(f"SVG diverge dal baseline '{svg_path.name}'.\n" f"Anteprima diff (prime 30 righe):\n{preview}")
     elif actual_svg is not None:
-        errors.append(
-            f"La risposta contiene un campo 'chart' (SVG) ma non esiste "
-            f"il baseline {svg_path.name}.\n"
-            f"Esegui --update-baselines per generarlo."
-        )
+        errors.append(f"La risposta contiene un campo 'chart' (SVG) ma non esiste " f"il baseline {svg_path.name}.\n" f"Esegui --update-baselines per generarlo.")
 
     # Confronto JSON (senza il campo chart)
     if actual_json != expected_json:
         diff_lines = _diff_summary(expected_json, actual_json)
         diff_text = "\n".join(diff_lines)
-        errors.append(
-            f"JSON diverge dal baseline '{baseline_path.name}'.\n"
-            f"Differenze:\n{diff_text}"
-        )
+        errors.append(f"JSON diverge dal baseline '{baseline_path.name}'.\n" f"Differenze:\n{diff_text}")
 
     if errors:
         full_report = "\n\n".join(errors)

@@ -16,7 +16,6 @@ from fastapi.testclient import TestClient
 
 from tests.conftest import assert_api_svg_valid
 
-
 BASE_SUBJECT: Dict[str, object] = {
     "name": "FastAPI Unit Test",
     "year": 1980,

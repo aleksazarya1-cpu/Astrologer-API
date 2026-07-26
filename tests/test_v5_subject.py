@@ -13,7 +13,6 @@ from typing import Dict
 
 from fastapi.testclient import TestClient
 
-
 # Soggetto d'esempio: Roma
 ROME_SUBJECT: Dict[str, object] = {
     "name": "FastAPI Unit Test",

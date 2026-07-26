@@ -14,7 +14,6 @@ from fastapi.testclient import TestClient
 
 from tests.conftest import assert_api_svg_valid
 
-
 BASE_SUBJECT: Dict[str, object] = {
     "name": "FastAPI Unit Test",
     "year": 1980,
@@ -56,13 +55,8 @@ def test_composite_chart_data(client: TestClient):
     assert data["chart_type"] == "Composite"
     assert "subject" in data
     # House comparison e relationship score assenti/None
-    assert (
-        data.get("house_comparison") in (None, [], {}) or "house_comparison" not in data
-    )
-    assert (
-        data.get("relationship_score") in (None, [], {})
-        or "relationship_score" not in data
-    )
+    assert data.get("house_comparison") in (None, [], {}) or "house_comparison" not in data
+    assert data.get("relationship_score") in (None, [], {}) or "relationship_score" not in data
 
 
 def test_composite_chart_svg(client: TestClient):

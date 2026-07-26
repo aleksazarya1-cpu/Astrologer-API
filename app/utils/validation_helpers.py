@@ -7,7 +7,54 @@ send incorrect field names in their requests.
 
 from __future__ import annotations
 
+import difflib
 from typing import Any
+
+# List of all valid fields across the entire API
+ALL_VALID_FIELDS: list[str] = [
+    "subject",
+    "first_subject",
+    "second_subject",
+    "transit_subject",
+    "return_type",
+    "wheel_type",
+    "return_location",
+    "geonames_username",
+    "name",
+    "year",
+    "month",
+    "day",
+    "hour",
+    "minute",
+    "second",
+    "latitude",
+    "longitude",
+    "city",
+    "nation",
+    "timezone",
+    "zodiac_type",
+    "sidereal_mode",
+    "custom_ayanamsa_t0",
+    "custom_ayanamsa_ayan_t0",
+    "perspective_type",
+    "houses_system_identifier",
+    "active_points",
+    "active_aspects",
+    "distribution_method",
+    "custom_distribution_weights",
+    "theme",
+    "language",
+    "style",
+    "split_chart",
+    "transparent_background",
+    "show_house_position_comparison",
+    "show_cusp_position_comparison",
+    "show_degree_indicators",
+    "show_aspect_icons",
+    "custom_title",
+    "show_zodiac_background_ring",
+    "double_chart_aspect_grid_type",
+]
 
 # Mapping of common incorrect field names to their correct alternatives
 FIELD_CORRECTIONS: dict[str, str] = {
@@ -51,7 +98,17 @@ def get_field_correction(field_name: str) -> str | None:
         A correction message if a known correction exists, None otherwise.
     """
     normalized = field_name.lower().strip()
-    return FIELD_CORRECTIONS.get(normalized)
+
+    # Check exact semantic/abbreviation correction
+    if normalized in FIELD_CORRECTIONS:
+        return FIELD_CORRECTIONS[normalized]
+
+    # Fallback to close typos using fuzzy matching
+    close_matches = difflib.get_close_matches(normalized, ALL_VALID_FIELDS, n=1, cutoff=0.6)
+    if close_matches:
+        return close_matches[0]
+
+    return None
 
 
 def format_extra_field_error(field_name: str, location: list[Any]) -> str:

@@ -16,7 +16,6 @@ from fastapi.testclient import TestClient
 
 from tests.conftest import assert_api_svg_valid
 
-
 BASE_SUBJECT: Dict[str, object] = {
     "name": "FastAPI Unit Test",
     "year": 1980,
@@ -64,9 +63,7 @@ def test_lunar_return_single_chart_data(client: TestClient):
     assert data["chart_type"] == "SingleReturnChart"
     assert data["subject"]["return_type"] == "Lunar"
     # Single wheel: niente house comparison
-    assert (
-        data.get("house_comparison") in (None, [], {}) or "house_comparison" not in data
-    )
+    assert data.get("house_comparison") in (None, [], {}) or "house_comparison" not in data
 
 
 def test_lunar_return_single_chart_svg(client: TestClient):
