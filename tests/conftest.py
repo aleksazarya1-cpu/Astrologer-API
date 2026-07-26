@@ -27,7 +27,6 @@ path.append(str(Path(__file__).parent.parent))
 
 from app.main import app  # noqa: E402
 
-
 # Silenzia un warning noto su utcnow nelle dipendenze
 pytestmark = pytest.mark.filterwarnings("ignore:datetime.datetime.utcnow")
 
@@ -103,33 +102,22 @@ def assert_api_svg_valid(svg: str, *, expect_css_variables: bool = True) -> None
         tree = ElementTree.fromstring(svg)
     except ElementTree.ParseError as exc:
         preview = svg[:500]
-        raise AssertionError(
-            f"API returned invalid XML in chart SVG: {exc}\nFirst 500 chars:\n{preview}"
-        ) from exc
+        raise AssertionError(f"API returned invalid XML in chart SVG: {exc}\nFirst 500 chars:\n{preview}") from exc
 
     # Root element must be <svg>
     local_name = tree.tag.rsplit("}", 1)[-1] if "}" in tree.tag else tree.tag
     assert local_name == "svg", f"Expected <svg> root element, got <{local_name}>"
 
     # Namespace
-    assert (
-        "http://www.w3.org/2000/svg" in tree.tag
-        or tree.attrib.get("xmlns") == "http://www.w3.org/2000/svg"
-    ), "SVG must declare xmlns='http://www.w3.org/2000/svg'"
+    assert "http://www.w3.org/2000/svg" in tree.tag or tree.attrib.get("xmlns") == "http://www.w3.org/2000/svg", "SVG must declare xmlns='http://www.w3.org/2000/svg'"
 
     # Anti-regression: attribute merging
-    assert "<svgxmlns" not in svg, (
-        "SVG tag name merged with attributes — minification is broken"
-    )
+    assert "<svgxmlns" not in svg, "SVG tag name merged with attributes — minification is broken"
 
     # CSS custom properties
     if expect_css_variables:
-        assert "var(--" in svg, (
-            "SVG must contain CSS custom properties for consumer restyling"
-        )
-        assert "<style" in svg, (
-            "SVG must contain a <style> block with CSS variable definitions"
-        )
+        assert "var(--" in svg, "SVG must contain CSS custom properties for consumer restyling"
+        assert "<style" in svg, "SVG must contain a <style> block with CSS variable definitions"
 
 
 @pytest.fixture(autouse=True)
@@ -142,7 +130,5 @@ def freeze_time(monkeypatch: pytest.MonkeyPatch):
     monkeypatch.setattr("app.routers.charts.get_time_from_google", lambda: FREEZE_TIME)
     monkeypatch.setattr("app.routers.context.get_time_from_google", lambda: FREEZE_TIME)
     monkeypatch.setattr("app.routers.data.get_time_from_google", lambda: FREEZE_TIME)
-    monkeypatch.setattr(
-        "app.routers.moon_phase.get_time_from_google", lambda: FREEZE_TIME
-    )
+    monkeypatch.setattr("app.routers.moon_phase.get_time_from_google", lambda: FREEZE_TIME)
     yield

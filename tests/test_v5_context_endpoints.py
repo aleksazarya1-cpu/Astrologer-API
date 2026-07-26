@@ -17,7 +17,6 @@ from typing import Dict
 
 from fastapi.testclient import TestClient
 
-
 BASE_SUBJECT: Dict[str, object] = {
     "name": "Context Test",
     "year": 1990,
@@ -49,9 +48,7 @@ SECOND_SUBJECT: Dict[str, object] = {
 
 def test_subject_context(client: TestClient):
     """Test /api/v5/context/subject endpoint."""
-    resp = client.post(
-        "/api/v5/context/subject", json={"subject": deepcopy(BASE_SUBJECT)}
-    )
+    resp = client.post("/api/v5/context/subject", json={"subject": deepcopy(BASE_SUBJECT)})
     assert resp.status_code == 200
 
     body = resp.json()
@@ -118,9 +115,7 @@ def test_now_context(client: TestClient):
 
 def test_natal_context(client: TestClient):
     """Test /api/v5/context/birth-chart endpoint."""
-    resp = client.post(
-        "/api/v5/context/birth-chart", json={"subject": deepcopy(BASE_SUBJECT)}
-    )
+    resp = client.post("/api/v5/context/birth-chart", json={"subject": deepcopy(BASE_SUBJECT)})
     assert resp.status_code == 200
 
     body = resp.json()
@@ -323,9 +318,7 @@ def test_lunar_return_context(client: TestClient):
 
 def test_context_content_quality(client: TestClient):
     """Test che il context contenga informazioni astrologiche rilevanti."""
-    resp = client.post(
-        "/api/v5/context/birth-chart", json={"subject": deepcopy(BASE_SUBJECT)}
-    )
+    resp = client.post("/api/v5/context/birth-chart", json={"subject": deepcopy(BASE_SUBJECT)})
     assert resp.status_code == 200
 
     context = resp.json()["context"]
@@ -366,9 +359,7 @@ def test_context_content_quality(client: TestClient):
 
 def test_context_vs_chart_data_consistency(client: TestClient):
     """Test che i dati nel context siano coerenti con chart_data."""
-    resp = client.post(
-        "/api/v5/context/birth-chart", json={"subject": deepcopy(BASE_SUBJECT)}
-    )
+    resp = client.post("/api/v5/context/birth-chart", json={"subject": deepcopy(BASE_SUBJECT)})
     assert resp.status_code == 200
 
     body = resp.json()

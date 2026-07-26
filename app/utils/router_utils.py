@@ -41,8 +41,7 @@ from ..types.request_models import (
 logger = getLogger(__name__)
 
 GEONAMES_HINT = (
-    "You can create a free GeoNames username at https://www.geonames.org/login/. "
-    "To bypass GeoNames, provide latitude, longitude, and timezone directly and remove the geonames_username field."
+    "You can create a free GeoNames username at https://www.geonames.org/login/. " "To bypass GeoNames, provide latitude, longitude, and timezone directly and remove the geonames_username field."
 )
 
 _SUBJECT_LOCATION_PATHS = (
@@ -136,9 +135,7 @@ def resolve_active_aspects(aspects: Optional[Sequence[ActiveAspect]]) -> list[di
     return [dict(item) for item in DEFAULT_ACTIVE_ASPECTS]
 
 
-def build_subject(
-    subject_request: SubjectModel, *, active_points: Optional[Sequence[str]] = None
-) -> object:
+def build_subject(subject_request: SubjectModel, *, active_points: Optional[Sequence[str]] = None) -> object:
     """
     Build an AstrologicalSubject instance from a request model.
 
@@ -481,28 +478,16 @@ def _build_geonames_error_response(
         )
         status_code = 400
     elif error_category == "timeout":
-        msg = (
-            f"GeoNames API timed out while resolving{location_hint}. "
-            "The service may be temporarily overloaded. Please retry in a few moments."
-        )
+        msg = f"GeoNames API timed out while resolving{location_hint}. " "The service may be temporarily overloaded. Please retry in a few moments."
         status_code = 504
     elif error_category == "connection_error":
-        msg = (
-            f"Unable to reach the GeoNames API while resolving{location_hint}. "
-            "Please retry later."
-        )
+        msg = f"Unable to reach the GeoNames API while resolving{location_hint}. " "Please retry later."
         status_code = 502
     elif error_category == "missing_coordinates":
-        msg = (
-            "You need to provide coordinates (latitude, longitude) and timezone "
-            "for offline mode, or include a geonames_username for online resolution."
-        )
+        msg = "You need to provide coordinates (latitude, longitude) and timezone " "for offline mode, or include a geonames_username for online resolution."
         status_code = 400
     else:
-        msg = (
-            f"GeoNames lookup failed{location_hint}. "
-            "Please check the city name, nation code, and your GeoNames username."
-        )
+        msg = f"GeoNames lookup failed{location_hint}. " "Please check the city name, nation code, and your GeoNames username."
         status_code = 400
 
     details = {"error_category": error_category}
@@ -544,7 +529,10 @@ async def handle_exception(exc: Exception, request: Request) -> JSONResponse:
     except Exception as body_exc:
         logger.error(
             "%s: %s | Failed to read request body: %s",
-            request.url, message, body_exc, exc_info=True,
+            request.url,
+            message,
+            body_exc,
+            exc_info=True,
         )
         body_str = "Empty body"
 
@@ -554,16 +542,25 @@ async def handle_exception(exc: Exception, request: Request) -> JSONResponse:
         city, nation = _extract_location_from_body(body_str)
         logger.warning(
             "GeoNames %s for city=%r, nation=%r at %s",
-            geonames_category, city, nation, request.url,
+            geonames_category,
+            city,
+            nation,
+            request.url,
         )
         status_code, content = _build_geonames_error_response(
-            geonames_category, city, nation,
+            geonames_category,
+            city,
+            nation,
         )
         return JSONResponse(content=content, status_code=status_code)
 
     # --- Generic error path ---
     logger.error(
-        "%s: %s | Request body: %s", request.url, message, body_str, exc_info=True,
+        "%s: %s | Request body: %s",
+        request.url,
+        message,
+        body_str,
+        exc_info=True,
     )
     status_code = 400 if isinstance(exc, KerykeionException) else 500
     return JSONResponse(
@@ -594,27 +591,16 @@ def build_return_factory(
 
     # Extract custom ayanamsa params from the natal subject request for USER sidereal mode
     custom_ayanamsa_kwargs: dict = {}
-    if hasattr(request_body, "subject") and hasattr(
-        request_body.subject, "custom_ayanamsa_t0"
-    ):
+    if hasattr(request_body, "subject") and hasattr(request_body.subject, "custom_ayanamsa_t0"):
         if request_body.subject.custom_ayanamsa_t0 is not None:
-            custom_ayanamsa_kwargs["custom_ayanamsa_t0"] = (
-                request_body.subject.custom_ayanamsa_t0
-            )
+            custom_ayanamsa_kwargs["custom_ayanamsa_t0"] = request_body.subject.custom_ayanamsa_t0
         if request_body.subject.custom_ayanamsa_ayan_t0 is not None:
-            custom_ayanamsa_kwargs["custom_ayanamsa_ayan_t0"] = (
-                request_body.subject.custom_ayanamsa_ayan_t0
-            )
+            custom_ayanamsa_kwargs["custom_ayanamsa_ayan_t0"] = request_body.subject.custom_ayanamsa_ayan_t0
 
     if location:
         nation = resolve_nation(location.nation) or natal_subject.nation
 
-        if (
-            location.geonames_username
-            or location.latitude is None
-            or location.longitude is None
-            or location.timezone is None
-        ):
+        if location.geonames_username or location.latitude is None or location.longitude is None or location.timezone is None:
             logger.info(
                 "Building return factory with GeoNames (online mode) for location: %s, %s",
                 location.city or natal_subject.city,
@@ -692,9 +678,7 @@ def calculate_return_chart_data(
     return_factory = build_return_factory(natal_subject, request_body)
 
     if request_body.iso_datetime:
-        return_subject = return_factory.next_return_from_iso_formatted_time(
-            request_body.iso_datetime, return_type
-        )  # type: ignore[arg-type]
+        return_subject = return_factory.next_return_from_iso_formatted_time(request_body.iso_datetime, return_type)  # type: ignore[arg-type]
     elif request_body.month:
         if request_body.year is None:
             raise KerykeionException("Year must be provided when month is specified.")
@@ -706,12 +690,8 @@ def calculate_return_chart_data(
         )
     else:
         if request_body.year is None:
-            raise KerykeionException(
-                "Year must be provided when iso_datetime is not set."
-            )
-        return_subject = return_factory.next_return_from_date(
-            request_body.year, 1, 1, return_type=return_type
-        )
+            raise KerykeionException("Year must be provided when iso_datetime is not set.")
+        return_subject = return_factory.next_return_from_date(request_body.year, 1, 1, return_type=return_type)
 
     if request_body.wheel_type == "dual":
         chart_data = ChartDataFactory.create_return_chart_data(
@@ -774,12 +754,8 @@ def create_synastry_chart_data(
     """
     active_points = resolve_active_points(request_body.active_points)
     active_aspects = resolve_active_aspects(request_body.active_aspects)
-    first_subject = build_subject(
-        request_body.first_subject, active_points=active_points
-    )
-    second_subject = build_subject(
-        request_body.second_subject, active_points=active_points
-    )
+    first_subject = build_subject(request_body.first_subject, active_points=active_points)
+    second_subject = build_subject(request_body.second_subject, active_points=active_points)
     chart_data = ChartDataFactory.create_synastry_chart_data(
         first_subject,
         second_subject,
@@ -807,9 +783,7 @@ def create_transit_chart_data(
     """
     active_points = resolve_active_points(request_body.active_points)
     active_aspects = resolve_active_aspects(request_body.active_aspects)
-    natal_subject = build_subject(
-        request_body.first_subject, active_points=active_points
-    )
+    natal_subject = build_subject(request_body.first_subject, active_points=active_points)
     transit_subject = build_transit_subject(
         request_body.transit_subject,
         reference_subject=natal_subject,
@@ -843,15 +817,9 @@ def create_composite_chart_data(
     """
     active_points = resolve_active_points(request_body.active_points)
     active_aspects = resolve_active_aspects(request_body.active_aspects)
-    first_subject = build_subject(
-        request_body.first_subject, active_points=active_points
-    )
-    second_subject = build_subject(
-        request_body.second_subject, active_points=active_points
-    )
-    composite_subject = CompositeSubjectFactory(
-        first_subject, second_subject
-    ).get_midpoint_composite_subject_model()
+    first_subject = build_subject(request_body.first_subject, active_points=active_points)
+    second_subject = build_subject(request_body.second_subject, active_points=active_points)
+    composite_subject = CompositeSubjectFactory(first_subject, second_subject).get_midpoint_composite_subject_model()
     chart_data = ChartDataFactory.create_composite_chart_data(
         composite_subject,
         active_points=active_points,

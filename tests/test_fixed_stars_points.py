@@ -18,7 +18,6 @@ from typing import Dict
 import pytest
 from fastapi.testclient import TestClient
 
-
 BASE_SUBJECT: Dict[str, object] = {
     "name": "Fixed Stars Test Subject",
     "year": 1990,

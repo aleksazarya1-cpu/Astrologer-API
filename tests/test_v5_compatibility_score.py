@@ -14,7 +14,6 @@ from typing import Dict
 
 from fastapi.testclient import TestClient
 
-
 ROME_SUBJECT: Dict[str, object] = {
     "name": "FastAPI Unit Test",
     "year": 1946,

@@ -33,9 +33,7 @@ router = APIRouter()
 
 
 @router.post("/api/v5/moon-phase", response_model=MoonPhaseResponseModel)
-async def moon_phase(
-    request_body: MoonPhaseRequestModel, request: Request
-) -> JSONResponse:
+async def moon_phase(request_body: MoonPhaseRequestModel, request: Request) -> JSONResponse:
     """
     **POST** `/api/v5/moon-phase`
 
@@ -55,9 +53,7 @@ async def moon_phase(
     - `status`: "OK"
     - `moon_phase_overview`: MoonPhaseOverviewModel
     """
-    log_request_with_body(
-        logger, request, "Moon phase request", request_body.model_dump_json()
-    )
+    log_request_with_body(logger, request, "Moon phase request", request_body.model_dump_json())
 
     try:
         overview = create_moon_phase_overview(request_body)
@@ -68,9 +64,7 @@ async def moon_phase(
 
 
 @router.post("/api/v5/moon-phase/context", response_model=MoonPhaseContextResponseModel)
-async def moon_phase_context(
-    request_body: MoonPhaseRequestModel, request: Request
-) -> JSONResponse:
+async def moon_phase_context(request_body: MoonPhaseRequestModel, request: Request) -> JSONResponse:
     """
     **POST** `/api/v5/moon-phase/context`
 
@@ -88,23 +82,17 @@ async def moon_phase_context(
     - `context`: AI-optimized XML context string
     - `moon_phase_overview`: MoonPhaseOverviewModel
     """
-    log_request_with_body(
-        logger, request, "Moon phase context request", request_body.model_dump_json()
-    )
+    log_request_with_body(logger, request, "Moon phase context request", request_body.model_dump_json())
 
     try:
         overview = create_moon_phase_overview(request_body)
-        return JSONResponse(
-            content=moon_phase_context_payload(overview), status_code=200
-        )
+        return JSONResponse(content=moon_phase_context_payload(overview), status_code=200)
     except Exception as exc:  # pragma: no cover - defensive
         return await handle_exception(exc, request)
 
 
 @router.post("/api/v5/moon-phase/now-utc", response_model=MoonPhaseResponseModel)
-async def moon_phase_now_utc(
-    request_body: NowMoonPhaseRequestModel, request: Request
-) -> JSONResponse:
+async def moon_phase_now_utc(request_body: NowMoonPhaseRequestModel, request: Request) -> JSONResponse:
     """
     **POST** `/api/v5/moon-phase/now-utc`
 
@@ -120,9 +108,7 @@ async def moon_phase_now_utc(
     - `status`: "OK"
     - `moon_phase_overview`: MoonPhaseOverviewModel
     """
-    log_request_with_body(
-        logger, request, "Moon phase now-utc request", request_body.model_dump_json()
-    )
+    log_request_with_body(logger, request, "Moon phase now-utc request", request_body.model_dump_json())
 
     try:
         try:
@@ -161,12 +147,8 @@ async def moon_phase_now_utc(
         return await handle_exception(exc, request)
 
 
-@router.post(
-    "/api/v5/moon-phase/now-utc/context", response_model=MoonPhaseContextResponseModel
-)
-async def moon_phase_now_utc_context(
-    request_body: NowMoonPhaseRequestModel, request: Request
-) -> JSONResponse:
+@router.post("/api/v5/moon-phase/now-utc/context", response_model=MoonPhaseContextResponseModel)
+async def moon_phase_now_utc_context(request_body: NowMoonPhaseRequestModel, request: Request) -> JSONResponse:
     """
     **POST** `/api/v5/moon-phase/now-utc/context`
 
@@ -220,9 +202,7 @@ async def moon_phase_now_utc_context(
             location_precision=request_body.location_precision,
         )
 
-        return JSONResponse(
-            content=moon_phase_context_payload(overview), status_code=200
-        )
+        return JSONResponse(content=moon_phase_context_payload(overview), status_code=200)
 
     except Exception as exc:  # pragma: no cover - defensive
         return await handle_exception(exc, request)

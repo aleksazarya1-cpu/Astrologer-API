@@ -15,7 +15,6 @@ from .config.settings import settings
 from .middleware.secret_key_checker_middleware import SecretKeyCheckerMiddleware
 from .utils.validation_helpers import format_extra_field_error
 
-
 logging.config.dictConfig(settings.LOGGING_CONFIG)
 app = FastAPI(
     debug=settings.debug,

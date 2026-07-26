@@ -8,7 +8,6 @@ import pytest
 from fastapi.testclient import TestClient
 from kerykeion.schemas import KerykeionException
 
-
 SUBJECT_TEMPLATE = {
     "name": "Error Handling Test",
     "year": 1985,
@@ -108,6 +107,7 @@ def test_natal_chart_unexpected_error_exposes_message(monkeypatch: pytest.Monkey
 # GeoNames error classification tests
 # ---------------------------------------------------------------------------
 
+
 def _build_geonames_chart_payload() -> dict[str, object]:
     """Build a payload that uses geonames_username instead of coordinates."""
     payload = deepcopy(SUBJECT_TEMPLATE)
@@ -120,10 +120,7 @@ def _build_geonames_chart_payload() -> dict[str, object]:
 
 def test_geonames_city_not_found_includes_context(monkeypatch: pytest.MonkeyPatch, client: TestClient) -> None:
     def raise_missing(*_: object, **__: object) -> None:
-        raise KerykeionException(
-            "Missing data from geonames: countryCode, timezonestr, lat, lng. "
-            "Check your connection or try a different location."
-        )
+        raise KerykeionException("Missing data from geonames: countryCode, timezonestr, lat, lng. " "Check your connection or try a different location.")
 
     monkeypatch.setattr("app.routers.charts.create_natal_chart_data", raise_missing)
 
@@ -168,6 +165,7 @@ def test_geonames_connection_error_returns_502(monkeypatch: pytest.MonkeyPatch, 
 
 def test_non_geonames_error_unchanged(monkeypatch: pytest.MonkeyPatch, client: TestClient) -> None:
     """Non-GeoNames errors keep the original behavior (400 for KerykeionException, 500 for others)."""
+
     def raise_domain(*_: object, **__: object) -> None:
         raise KerykeionException("Some unrelated domain error")
 

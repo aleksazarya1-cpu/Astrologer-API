@@ -119,15 +119,15 @@
         "aspect": "conjunction",
         "aspect_degrees": 0,
         "aspect_movement": "Static",
-        "diff": 4.903582944902382,
-        "orbit": 4.903582944902382,
+        "diff": 4.903582944902368,
+        "orbit": 4.903582944902368,
         "p1": 0,
         "p1_abs_pos": 84.14946480378924,
         "p1_name": "Sun",
         "p1_owner": "Baseline Test Roma 1990",
         "p1_speed": 0.0,
         "p2": 13,
-        "p2_abs_pos": 79.24588185888686,
+        "p2_abs_pos": 79.24588185888688,
         "p2_name": "Ascendant",
         "p2_owner": "Baseline Test Paris",
         "p2_speed": 0.0
@@ -153,15 +153,15 @@
         "aspect": "opposition",
         "aspect_degrees": 180,
         "aspect_movement": "Static",
-        "diff": 175.0964170550976,
-        "orbit": 4.903582944902411,
+        "diff": 175.09641705509765,
+        "orbit": 4.903582944902354,
         "p1": 0,
         "p1_abs_pos": 84.14946480378924,
         "p1_name": "Sun",
         "p1_owner": "Baseline Test Roma 1990",
         "p1_speed": 0.0,
         "p2": 15,
-        "p2_abs_pos": 259.24588185888683,
+        "p2_abs_pos": 259.2458818588869,
         "p2_name": "Descendant",
         "p2_owner": "Baseline Test Paris",
         "p2_speed": 0.0
@@ -221,15 +221,15 @@
         "aspect": "sextile",
         "aspect_degrees": 60,
         "aspect_movement": "Static",
-        "diff": 57.44573711021525,
-        "orbit": 2.554262889784752,
+        "diff": 57.44573711021519,
+        "orbit": 2.554262889784809,
         "p1": 1,
         "p1_abs_pos": 345.6363872647175,
         "p1_name": "Moon",
         "p1_owner": "Baseline Test Roma 1990",
         "p1_speed": 0.0,
         "p2": 4,
-        "p2_abs_pos": 288.19065015450224,
+        "p2_abs_pos": 288.1906501545023,
         "p2_name": "Mars",
         "p2_owner": "Baseline Test Paris",
         "p2_speed": 0.0
@@ -255,15 +255,15 @@
         "aspect": "trine",
         "aspect_degrees": 120,
         "aspect_movement": "Static",
-        "diff": 123.39404312778902,
-        "orbit": 3.3940431277890184,
+        "diff": 123.39404312778905,
+        "orbit": 3.394043127789047,
         "p1": 1,
         "p1_abs_pos": 345.6363872647175,
         "p1_name": "Moon",
         "p1_owner": "Baseline Test Roma 1990",
         "p1_speed": 0.0,
         "p2": 9,
-        "p2_abs_pos": 222.24234413692847,
+        "p2_abs_pos": 222.24234413692844,
         "p2_name": "Pluto",
         "p2_owner": "Baseline Test Paris",
         "p2_speed": 0.0
@@ -297,7 +297,7 @@
         "p1_owner": "Baseline Test Roma 1990",
         "p1_speed": 0.0,
         "p2": 13,
-        "p2_abs_pos": 79.24588185888686,
+        "p2_abs_pos": 79.24588185888688,
         "p2_name": "Ascendant",
         "p2_owner": "Baseline Test Paris",
         "p2_speed": 0.0
@@ -306,15 +306,15 @@
         "aspect": "square",
         "aspect_degrees": 90,
         "aspect_movement": "Static",
-        "diff": 86.39050540583065,
-        "orbit": 3.609494594169348,
+        "diff": 86.3905054058306,
+        "orbit": 3.609494594169405,
         "p1": 1,
         "p1_abs_pos": 345.6363872647175,
         "p1_name": "Moon",
         "p1_owner": "Baseline Test Roma 1990",
         "p1_speed": 0.0,
         "p2": 15,
-        "p2_abs_pos": 259.24588185888683,
+        "p2_abs_pos": 259.2458818588869,
         "p2_name": "Descendant",
         "p2_owner": "Baseline Test Paris",
         "p2_speed": 0.0
@@ -357,15 +357,15 @@
         "aspect": "square",
         "aspect_degrees": 90,
         "aspect_movement": "Static",
-        "diff": 269.61779737818637,
-        "orbit": 0.38220262181363296,
+        "diff": 269.6177973781863,
+        "orbit": 0.3822026218136898,
         "p1": 2,
         "p1_abs_pos": 65.72646521723449,
         "p1_name": "Mercury",
         "p1_owner": "Baseline Test Roma 1990",
         "p1_speed": 0.0,
         "p2": 2,
-        "p2_abs_pos": 335.34426259542084,
+        "p2_abs_pos": 335.3442625954208,
         "p2_name": "Mercury",
         "p2_owner": "Baseline Test Paris",
         "p2_speed": 0.0
@@ -425,15 +425,15 @@
         "aspect": "trine",
         "aspect_degrees": 120,
         "aspect_movement": "Static",
-        "diff": 239.38853804582206,
-        "orbit": 0.6114619541779405,
+        "diff": 239.38853804582212,
+        "orbit": 0.6114619541778836,
         "p1": 3,
         "p1_abs_pos": 48.802112108680184,
         "p1_name": "Venus",
         "p1_owner": "Baseline Test Roma 1990",
         "p1_speed": 0.0,
         "p2": 4,
-        "p2_abs_pos": 288.19065015450224,
+        "p2_abs_pos": 288.1906501545023,
         "p2_name": "Mars",
         "p2_owner": "Baseline Test Paris",
         "p2_speed": 0.0
@@ -442,15 +442,15 @@
         "aspect": "opposition",
         "aspect_degrees": 180,
         "aspect_movement": "Static",
-        "diff": 173.4402320282483,
-        "orbit": 6.559767971751711,
+        "diff": 173.44023202824826,
+        "orbit": 6.559767971751739,
         "p1": 3,
         "p1_abs_pos": 48.802112108680184,
         "p1_name": "Venus",
         "p1_owner": "Baseline Test Roma 1990",
         "p1_speed": 0.0,
         "p2": 9,
-        "p2_abs_pos": 222.24234413692847,
+        "p2_abs_pos": 222.24234413692844,
         "p2_name": "Pluto",
         "p2_owner": "Baseline Test Paris",
         "p2_speed": 0.0
@@ -612,15 +612,15 @@
         "aspect": "opposition",
         "aspect_degrees": 180,
         "aspect_movement": "Static",
-        "diff": 182.29669938052692,
-        "orbit": 2.296699380526917,
+        "diff": 182.29669938052697,
+        "orbit": 2.2966993805269738,
         "p1": 5,
         "p1_abs_pos": 105.89395077397532,
         "p1_name": "Jupiter",
         "p1_owner": "Baseline Test Roma 1990",
         "p1_speed": 0.0,
         "p2": 4,
-        "p2_abs_pos": 288.19065015450224,
+        "p2_abs_pos": 288.1906501545023,
         "p2_name": "Mars",
         "p2_owner": "Baseline Test Paris",
         "p2_speed": 0.0
@@ -646,15 +646,15 @@
         "aspect": "trine",
         "aspect_degrees": 120,
         "aspect_movement": "Static",
-        "diff": 116.34839336295315,
-        "orbit": 3.6516066370468536,
+        "diff": 116.34839336295312,
+        "orbit": 3.651606637046882,
         "p1": 5,
         "p1_abs_pos": 105.89395077397532,
         "p1_name": "Jupiter",
         "p1_owner": "Baseline Test Roma 1990",
         "p1_speed": 0.0,
         "p2": 9,
-        "p2_abs_pos": 222.24234413692847,
+        "p2_abs_pos": 222.24234413692844,
         "p2_name": "Pluto",
         "p2_owner": "Baseline Test Paris",
         "p2_speed": 0.0
@@ -697,15 +697,15 @@
         "aspect": "conjunction",
         "aspect_degrees": 0,
         "aspect_movement": "Static",
-        "diff": 5.840090481389154,
-        "orbit": 5.840090481389154,
+        "diff": 5.8400904813890975,
+        "orbit": 5.8400904813890975,
         "p1": 6,
         "p1_abs_pos": 294.0307406358914,
         "p1_name": "Saturn",
         "p1_owner": "Baseline Test Roma 1990",
         "p1_speed": 0.0,
         "p2": 4,
-        "p2_abs_pos": 288.19065015450224,
+        "p2_abs_pos": 288.1906501545023,
         "p2_name": "Mars",
         "p2_owner": "Baseline Test Paris",
         "p2_speed": 0.0
@@ -714,15 +714,15 @@
         "aspect": "quintile",
         "aspect_degrees": 72,
         "aspect_movement": "Static",
-        "diff": 71.78839649896292,
-        "orbit": 0.21160350103707515,
+        "diff": 71.78839649896295,
+        "orbit": 0.21160350103704673,
         "p1": 6,
         "p1_abs_pos": 294.0307406358914,
         "p1_name": "Saturn",
         "p1_owner": "Baseline Test Roma 1990",
         "p1_speed": 0.0,
         "p2": 9,
-        "p2_abs_pos": 222.24234413692847,
+        "p2_abs_pos": 222.24234413692844,
         "p2_name": "Pluto",
         "p2_owner": "Baseline Test Paris",
         "p2_speed": 0.0
@@ -773,7 +773,7 @@
         "p1_owner": "Baseline Test Roma 1990",
         "p1_speed": 0.0,
         "p2": 1,
-        "p2_abs_pos": 31.285243290597638,
+        "p2_abs_pos": 31.28524329059763,
         "p2_name": "Moon",
         "p2_owner": "Baseline Test Paris",
         "p2_speed": 0.0
@@ -782,15 +782,15 @@
         "aspect": "sextile",
         "aspect_degrees": 60,
         "aspect_movement": "Static",
-        "diff": 57.179833628820575,
-        "orbit": 2.8201663711794254,
+        "diff": 57.17983362882052,
+        "orbit": 2.820166371179482,
         "p1": 7,
         "p1_abs_pos": 278.16442896660027,
         "p1_name": "Uranus",
         "p1_owner": "Baseline Test Roma 1990",
         "p1_speed": 0.0,
         "p2": 2,
-        "p2_abs_pos": 335.34426259542084,
+        "p2_abs_pos": 335.3442625954208,
         "p2_name": "Mercury",
         "p2_owner": "Baseline Test Paris",
         "p2_speed": 0.0
@@ -816,15 +816,15 @@
         "aspect": "trine",
         "aspect_degrees": 120,
         "aspect_movement": "Static",
-        "diff": 245.6450133050419,
-        "orbit": 5.645013305041914,
+        "diff": 245.64501330504348,
+        "orbit": 5.645013305043477,
         "p1": 7,
         "p1_abs_pos": 278.16442896660027,
         "p1_name": "Uranus",
         "p1_owner": "Baseline Test Roma 1990",
         "p1_speed": 0.0,
         "p2": 5,
-        "p2_abs_pos": 32.51941566155836,
+        "p2_abs_pos": 32.519415661556785,
         "p2_name": "Jupiter",
         "p2_owner": "Baseline Test Paris",
         "p2_speed": 0.0
@@ -884,15 +884,15 @@
         "aspect": "sextile",
         "aspect_degrees": 60,
         "aspect_movement": "Static",
-        "diff": 55.9220848296718,
-        "orbit": 4.077915170328197,
+        "diff": 55.92208482967183,
+        "orbit": 4.077915170328168,
         "p1": 7,
         "p1_abs_pos": 278.16442896660027,
         "p1_name": "Uranus",
         "p1_owner": "Baseline Test Roma 1990",
         "p1_speed": 0.0,
         "p2": 9,
-        "p2_abs_pos": 222.24234413692847,
+        "p2_abs_pos": 222.24234413692844,
         "p2_name": "Pluto",
         "p2_owner": "Baseline Test Paris",
         "p2_speed": 0.0
@@ -901,10 +901,10 @@
         "aspect": "trine",
         "aspect_degrees": 120,
         "aspect_movement": "Static",
-        "diff": 238.41676916421923,
-        "orbit": 1.5832308357807676,
+        "diff": 238.41676916422207,
+        "orbit": 1.5832308357779254,
         "p1": 8,
-        "p1_abs_pos": 283.7165759194307,
+        "p1_abs_pos": 283.7165759194335,
         "p1_name": "Neptune",
         "p1_owner": "Baseline Test Roma 1990",
         "p1_speed": 0.0,
@@ -918,15 +918,15 @@
         "aspect": "conjunction",
         "aspect_degrees": 0,
         "aspect_movement": "Static",
-        "diff": 4.474074235071555,
-        "orbit": 4.474074235071555,
+        "diff": 4.47407423506877,
+        "orbit": 4.47407423506877,
         "p1": 8,
-        "p1_abs_pos": 283.7165759194307,
+        "p1_abs_pos": 283.7165759194335,
         "p1_name": "Neptune",
         "p1_owner": "Baseline Test Roma 1990",
         "p1_speed": 0.0,
         "p2": 4,
-        "p2_abs_pos": 288.19065015450224,
+        "p2_abs_pos": 288.1906501545023,
         "p2_name": "Mars",
         "p2_owner": "Baseline Test Paris",
         "p2_speed": 0.0
@@ -935,10 +935,10 @@
         "aspect": "conjunction",
         "aspect_degrees": 0,
         "aspect_movement": "Static",
-        "diff": 3.6581675984601816,
-        "orbit": 3.6581675984601816,
+        "diff": 3.6581675984630238,
+        "orbit": 3.6581675984630238,
         "p1": 8,
-        "p1_abs_pos": 283.7165759194307,
+        "p1_abs_pos": 283.7165759194335,
         "p1_name": "Neptune",
         "p1_owner": "Baseline Test Roma 1990",
         "p1_speed": 0.0,
@@ -952,15 +952,15 @@
         "aspect": "sextile",
         "aspect_degrees": 60,
         "aspect_movement": "Static",
-        "diff": 61.474231782502216,
-        "orbit": 1.4742317825022155,
+        "diff": 61.474231782505086,
+        "orbit": 1.4742317825050861,
         "p1": 8,
-        "p1_abs_pos": 283.7165759194307,
+        "p1_abs_pos": 283.7165759194335,
         "p1_name": "Neptune",
         "p1_owner": "Baseline Test Roma 1990",
         "p1_speed": 0.0,
         "p2": 9,
-        "p2_abs_pos": 222.24234413692847,
+        "p2_abs_pos": 222.24234413692844,
         "p2_name": "Pluto",
         "p2_owner": "Baseline Test Paris",
         "p2_speed": 0.0
@@ -986,15 +986,15 @@
         "aspect": "sextile",
         "aspect_degrees": 60,
         "aspect_movement": "Static",
-        "diff": 62.789519661074365,
-        "orbit": 2.789519661074337,
+        "diff": 62.78951966107442,
+        "orbit": 2.7895196610744506,
         "p1": 9,
         "p1_abs_pos": 225.40113049342787,
         "p1_name": "Pluto",
         "p1_owner": "Baseline Test Roma 1990",
         "p1_speed": 0.0,
         "p2": 4,
-        "p2_abs_pos": 288.19065015450224,
+        "p2_abs_pos": 288.1906501545023,
         "p2_name": "Mars",
         "p2_owner": "Baseline Test Paris",
         "p2_speed": 0.0
@@ -1020,15 +1020,15 @@
         "aspect": "conjunction",
         "aspect_degrees": 0,
         "aspect_movement": "Static",
-        "diff": 3.158786356499405,
-        "orbit": 3.158786356499405,
+        "diff": 3.1587863564994336,
+        "orbit": 3.1587863564994336,
         "p1": 9,
         "p1_abs_pos": 225.40113049342787,
         "p1_name": "Pluto",
         "p1_owner": "Baseline Test Roma 1990",
         "p1_speed": 0.0,
         "p2": 9,
-        "p2_abs_pos": 222.24234413692847,
+        "p2_abs_pos": 222.24234413692844,
         "p2_name": "Pluto",
         "p2_owner": "Baseline Test Paris",
         "p2_speed": 0.0
@@ -1088,15 +1088,15 @@
         "aspect": "square",
         "aspect_degrees": 90,
         "aspect_movement": "Static",
-        "diff": 85.87780342888095,
-        "orbit": 4.122196571119048,
+        "diff": 85.87780342888098,
+        "orbit": 4.122196571119019,
         "p1": 11,
         "p1_abs_pos": 308.1201475658094,
         "p1_name": "True_North_Lunar_Node",
         "p1_owner": "Baseline Test Roma 1990",
         "p1_speed": 0.0,
         "p2": 9,
-        "p2_abs_pos": 222.24234413692847,
+        "p2_abs_pos": 222.24234413692844,
         "p2_name": "Pluto",
         "p2_owner": "Baseline Test Paris",
         "p2_speed": 0.0
@@ -1156,15 +1156,15 @@
         "aspect": "opposition",
         "aspect_degrees": 180,
         "aspect_movement": "Static",
-        "diff": 182.1280198653382,
-        "orbit": 2.1280198653381888,
+        "diff": 182.12801986533825,
+        "orbit": 2.1280198653382456,
         "p1": 12,
         "p1_abs_pos": 106.06263028916405,
         "p1_name": "Chiron",
         "p1_owner": "Baseline Test Roma 1990",
         "p1_speed": 0.0,
         "p2": 4,
-        "p2_abs_pos": 288.19065015450224,
+        "p2_abs_pos": 288.1906501545023,
         "p2_name": "Mars",
         "p2_owner": "Baseline Test Paris",
         "p2_speed": 0.0
@@ -1190,15 +1190,15 @@
         "aspect": "trine",
         "aspect_degrees": 120,
         "aspect_movement": "Static",
-        "diff": 116.17971384776442,
-        "orbit": 3.8202861522355818,
+        "diff": 116.17971384776439,
+        "orbit": 3.82028615223561,
         "p1": 12,
         "p1_abs_pos": 106.06263028916405,
         "p1_name": "Chiron",
         "p1_owner": "Baseline Test Roma 1990",
         "p1_speed": 0.0,
         "p2": 9,
-        "p2_abs_pos": 222.24234413692847,
+        "p2_abs_pos": 222.24234413692844,
         "p2_name": "Pluto",
         "p2_owner": "Baseline Test Paris",
         "p2_speed": 0.0
@@ -1266,7 +1266,7 @@
         "p1_owner": "Baseline Test Roma 1990",
         "p1_speed": 0.0,
         "p2": 1,
-        "p2_abs_pos": 31.285243290597638,
+        "p2_abs_pos": 31.28524329059763,
         "p2_name": "Moon",
         "p2_owner": "Baseline Test Paris",
         "p2_speed": 0.0
@@ -1275,15 +1275,15 @@
         "aspect": "trine",
         "aspect_degrees": 120,
         "aspect_movement": "Static",
-        "diff": 232.8961048748192,
-        "orbit": 7.103895125180799,
+        "diff": 232.89610487481914,
+        "orbit": 7.1038951251808555,
         "p1": 14,
         "p1_abs_pos": 102.44815772060164,
         "p1_name": "Medium_Coeli",
         "p1_owner": "Baseline Test Roma 1990",
         "p1_speed": 0.0,
         "p2": 2,
-        "p2_abs_pos": 335.34426259542084,
+        "p2_abs_pos": 335.3442625954208,
         "p2_name": "Mercury",
         "p2_owner": "Baseline Test Paris",
         "p2_speed": 0.0
@@ -1309,15 +1309,15 @@
         "aspect": "opposition",
         "aspect_degrees": 180,
         "aspect_movement": "Static",
-        "diff": 185.7424924339006,
-        "orbit": 5.742492433900594,
+        "diff": 185.74249243390065,
+        "orbit": 5.742492433900651,
         "p1": 14,
         "p1_abs_pos": 102.44815772060164,
         "p1_name": "Medium_Coeli",
         "p1_owner": "Baseline Test Roma 1990",
         "p1_speed": 0.0,
         "p2": 4,
-        "p2_abs_pos": 288.19065015450224,
+        "p2_abs_pos": 288.1906501545023,
         "p2_name": "Mars",
         "p2_owner": "Baseline Test Paris",
         "p2_speed": 0.0
@@ -1343,15 +1343,15 @@
         "aspect": "trine",
         "aspect_degrees": 120,
         "aspect_movement": "Static",
-        "diff": 119.79418641632682,
-        "orbit": 0.20581358367317648,
+        "diff": 119.7941864163268,
+        "orbit": 0.2058135836732049,
         "p1": 14,
         "p1_abs_pos": 102.44815772060164,
         "p1_name": "Medium_Coeli",
         "p1_owner": "Baseline Test Roma 1990",
         "p1_speed": 0.0,
         "p2": 9,
-        "p2_abs_pos": 222.24234413692847,
+        "p2_abs_pos": 222.24234413692844,
         "p2_name": "Pluto",
         "p2_owner": "Baseline Test Paris",
         "p2_speed": 0.0
@@ -1428,15 +1428,15 @@
         "aspect": "conjunction",
         "aspect_degrees": 0,
         "aspect_movement": "Static",
-        "diff": 5.742492433900566,
-        "orbit": 5.742492433900566,
+        "diff": 5.7424924339006225,
+        "orbit": 5.7424924339006225,
         "p1": 16,
         "p1_abs_pos": 282.44815772060167,
         "p1_name": "Imum_Coeli",
         "p1_owner": "Baseline Test Roma 1990",
         "p1_speed": 0.0,
         "p2": 4,
-        "p2_abs_pos": 288.19065015450224,
+        "p2_abs_pos": 288.1906501545023,
         "p2_name": "Mars",
         "p2_owner": "Baseline Test Paris",
         "p2_speed": 0.0
@@ -1462,15 +1462,15 @@
         "aspect": "sextile",
         "aspect_degrees": 60,
         "aspect_movement": "Static",
-        "diff": 60.205813583673205,
-        "orbit": 0.2058135836732049,
+        "diff": 60.20581358367323,
+        "orbit": 0.20581358367323332,
         "p1": 16,
         "p1_abs_pos": 282.44815772060167,
         "p1_name": "Imum_Coeli",
         "p1_owner": "Baseline Test Roma 1990",
         "p1_speed": 0.0,
         "p2": 9,
-        "p2_abs_pos": 222.24234413692847,
+        "p2_abs_pos": 222.24234413692844,
         "p2_name": "Pluto",
         "p2_owner": "Baseline Test Paris",
         "p2_speed": 0.0
@@ -1564,7 +1564,7 @@
         "aspect": "square",
         "aspect_degrees": 90,
         "aspect_movement": "Static",
-        "diff": 94.12219657111905,
+        "diff": 94.12219657111902,
         "orbit": 4.122196571119048,
         "p1": 19,
         "p1_abs_pos": 128.12014756580942,
@@ -1572,7 +1572,7 @@
         "p1_owner": "Baseline Test Roma 1990",
         "p1_speed": 0.0,
         "p2": 9,
-        "p2_abs_pos": 222.24234413692847,
+        "p2_abs_pos": 222.24234413692844,
         "p2_name": "Pluto",
         "p2_owner": "Baseline Test Paris",
         "p2_speed": 0.0
@@ -1863,7 +1863,7 @@
       "makemake": null,
       "mars": {
         "abs_pos": 11.05629056671608,
-        "declination": 2.548252360491521,
+        "declination": 2.5482523604915204,
         "element": "Fire",
         "emoji": "♈️",
         "house": "Seventh_House",
@@ -1875,7 +1875,7 @@
         "retrograde": false,
         "sign": "Ari",
         "sign_num": 0,
-        "speed": 0.7189208143592782
+        "speed": 0.7189208143580716
       },
       "mean_lilith": {
         "abs_pos": 234.95366107040303,
@@ -1931,7 +1931,7 @@
       "month": 6,
       "moon": {
         "abs_pos": 345.6363872647175,
-        "declination": -2.758439618642229,
+        "declination": -2.7584396186422286,
         "element": "Water",
         "emoji": "♓️",
         "house": "Fifth_House",
@@ -1948,20 +1948,20 @@
       "name": "Baseline Test Roma 1990",
       "nation": "IT",
       "neptune": {
-        "abs_pos": 283.7165759194307,
-        "declination": -21.8636948150579,
+        "abs_pos": 283.7165759194335,
+        "declination": -21.863694815057613,
         "element": "Earth",
         "emoji": "♑️",
         "house": "Fourth_House",
         "magnitude": null,
         "name": "Neptune",
         "point_type": "AstrologicalPoint",
-        "position": 13.716575919430682,
+        "position": 13.716575919433524,
         "quality": "Cardinal",
         "retrograde": true,
         "sign": "Cap",
         "sign_num": 9,
-        "speed": -0.025031095090758074
+        "speed": -0.025031092696932888
       },
       "ninth_house": {
         "abs_pos": 68.30531085625648,
@@ -2001,7 +2001,7 @@
         "retrograde": true,
         "sign": "Sco",
         "sign_num": 7,
-        "speed": -0.02017052930444015
+        "speed": -0.020170529309451384
       },
       "pollux": null,
       "procyon": null,
@@ -2022,7 +2022,7 @@
         "retrograde": true,
         "sign": "Cap",
         "sign_num": 9,
-        "speed": -0.058658739928470406
+        "speed": -0.058658739877475816
       },
       "second_house": {
         "abs_pos": 217.29304995113188,
@@ -2437,7 +2437,7 @@
           "projected_house_owner_name": "Baseline Test Paris"
         },
         {
-          "point_degree": 13.716575919430682,
+          "point_degree": 13.716575919433524,
           "point_name": "Neptune",
           "point_owner_house_name": "Fourth_House",
           "point_owner_house_number": 4,
@@ -2550,7 +2550,7 @@
       "first_subject_name": "Baseline Test Roma 1990",
       "second_cusps_in_first_houses": [
         {
-          "point_degree": 19.24588185888686,
+          "point_degree": 19.245881858886875,
           "point_name": "First_House",
           "point_owner_house_name": "First_House",
           "point_owner_house_number": 1,
@@ -2616,7 +2616,7 @@
           "projected_house_owner_name": "Baseline Test Roma 1990"
         },
         {
-          "point_degree": 19.245881858886833,
+          "point_degree": 19.24588185888689,
           "point_name": "Seventh_House",
           "point_owner_house_name": "Seventh_House",
           "point_owner_house_number": 1,
@@ -2695,7 +2695,7 @@
           "projected_house_owner_name": "Baseline Test Roma 1990"
         },
         {
-          "point_degree": 1.2852432905976379,
+          "point_degree": 1.2852432905976308,
           "point_name": "Moon",
           "point_owner_house_name": "Twelfth_House",
           "point_owner_house_number": 12,
@@ -2706,7 +2706,7 @@
           "projected_house_owner_name": "Baseline Test Roma 1990"
         },
         {
-          "point_degree": 5.344262595420844,
+          "point_degree": 5.344262595420787,
           "point_name": "Mercury",
           "point_owner_house_name": "Tenth_House",
           "point_owner_house_number": 10,
@@ -2728,7 +2728,7 @@
           "projected_house_owner_name": "Baseline Test Roma 1990"
         },
         {
-          "point_degree": 18.190650154502237,
+          "point_degree": 18.190650154502293,
           "point_name": "Mars",
           "point_owner_house_name": "Eighth_House",
           "point_owner_house_number": 8,
@@ -2739,7 +2739,7 @@
           "projected_house_owner_name": "Baseline Test Roma 1990"
         },
         {
-          "point_degree": 2.5194156615583623,
+          "point_degree": 2.519415661556785,
           "point_name": "Jupiter",
           "point_owner_house_name": "Twelfth_House",
           "point_owner_house_number": 12,
@@ -2783,7 +2783,7 @@
           "projected_house_owner_name": "Baseline Test Roma 1990"
         },
         {
-          "point_degree": 12.242344136928466,
+          "point_degree": 12.242344136928438,
           "point_name": "Pluto",
           "point_owner_house_name": "Sixth_House",
           "point_owner_house_number": 6,
@@ -2838,7 +2838,7 @@
           "projected_house_owner_name": "Baseline Test Roma 1990"
         },
         {
-          "point_degree": 19.24588185888686,
+          "point_degree": 19.245881858886875,
           "point_name": "Ascendant",
           "point_owner_house_name": "First_House",
           "point_owner_house_number": 1,
@@ -2860,7 +2860,7 @@
           "projected_house_owner_name": "Baseline Test Roma 1990"
         },
         {
-          "point_degree": 19.245881858886833,
+          "point_degree": 19.24588185888689,
           "point_name": "Descendant",
           "point_owner_house_name": "Seventh_House",
           "point_owner_house_number": 7,
@@ -2896,7 +2896,7 @@
       "aspects": [
         {
           "aspect": "conjunction",
-          "orbit": 4.903582944902382,
+          "orbit": 4.903582944902368,
           "p1_name": "Sun",
           "p2_name": "Ascendant"
         },
@@ -2908,7 +2908,7 @@
         },
         {
           "aspect": "trine",
-          "orbit": 0.6114619541779405,
+          "orbit": 0.6114619541778836,
           "p1_name": "Venus",
           "p2_name": "Mars"
         }
@@ -3183,7 +3183,7 @@
           "makemake": null,
           "mars": {
             "abs_pos": 11.05629056671608,
-            "declination": 2.548252360491521,
+            "declination": 2.5482523604915204,
             "element": "Fire",
             "emoji": "♈️",
             "house": "Seventh_House",
@@ -3195,7 +3195,7 @@
             "retrograde": false,
             "sign": "Ari",
             "sign_num": 0,
-            "speed": 0.7189208143592782
+            "speed": 0.7189208143580716
           },
           "mean_lilith": {
             "abs_pos": 234.95366107040303,
@@ -3251,7 +3251,7 @@
           "month": 6,
           "moon": {
             "abs_pos": 345.6363872647175,
-            "declination": -2.758439618642229,
+            "declination": -2.7584396186422286,
             "element": "Water",
             "emoji": "♓️",
             "house": "Fifth_House",
@@ -3268,20 +3268,20 @@
           "name": "Baseline Test Roma 1990",
           "nation": "IT",
           "neptune": {
-            "abs_pos": 283.7165759194307,
-            "declination": -21.8636948150579,
+            "abs_pos": 283.7165759194335,
+            "declination": -21.863694815057613,
             "element": "Earth",
             "emoji": "♑️",
             "house": "Fourth_House",
             "magnitude": null,
             "name": "Neptune",
             "point_type": "AstrologicalPoint",
-            "position": 13.716575919430682,
+            "position": 13.716575919433524,
             "quality": "Cardinal",
             "retrograde": true,
             "sign": "Cap",
             "sign_num": 9,
-            "speed": -0.025031095090758074
+            "speed": -0.025031092696932888
           },
           "ninth_house": {
             "abs_pos": 68.30531085625648,
@@ -3321,7 +3321,7 @@
             "retrograde": true,
             "sign": "Sco",
             "sign_num": 7,
-            "speed": -0.02017052930444015
+            "speed": -0.020170529309451384
           },
           "pollux": null,
           "procyon": null,
@@ -3342,7 +3342,7 @@
             "retrograde": true,
             "sign": "Cap",
             "sign_num": 9,
-            "speed": -0.058658739928470406
+            "speed": -0.058658739877475816
           },
           "second_house": {
             "abs_pos": 217.29304995113188,
@@ -3565,7 +3565,7 @@
           "anti_vertex": null,
           "arcturus": null,
           "ascendant": {
-            "abs_pos": 79.24588185888686,
+            "abs_pos": 79.24588185888688,
             "declination": null,
             "element": "Air",
             "emoji": "♊️",
@@ -3573,7 +3573,7 @@
             "magnitude": null,
             "name": "Ascendant",
             "point_type": "AstrologicalPoint",
-            "position": 19.24588185888686,
+            "position": 19.245881858886875,
             "quality": "Mutable",
             "retrograde": false,
             "sign": "Gem",
@@ -3587,7 +3587,7 @@
           "ceres": null,
           "chiron": {
             "abs_pos": 83.41260799776387,
-            "declination": 17.388904622967445,
+            "declination": 17.38890462296745,
             "element": "Air",
             "emoji": "♊️",
             "house": "First_House",
@@ -3599,7 +3599,7 @@
             "retrograde": false,
             "sign": "Gem",
             "sign_num": 2,
-            "speed": 0.02826905403461573
+            "speed": 0.028269054026089493
           },
           "city": "Paris",
           "day": 20,
@@ -3607,7 +3607,7 @@
           "deneb": null,
           "deneb_algedi": null,
           "descendant": {
-            "abs_pos": 259.24588185888683,
+            "abs_pos": 259.2458818588869,
             "declination": null,
             "element": "Fire",
             "emoji": "♐️",
@@ -3615,7 +3615,7 @@
             "magnitude": null,
             "name": "Descendant",
             "point_type": "AstrologicalPoint",
-            "position": 19.245881858886833,
+            "position": 19.24588185888689,
             "quality": "Mutable",
             "retrograde": false,
             "sign": "Sag",
@@ -3673,7 +3673,7 @@
             "speed": 464.9923473115809
           },
           "first_house": {
-            "abs_pos": 79.24588185888686,
+            "abs_pos": 79.24588185888688,
             "declination": null,
             "element": "Air",
             "emoji": "♊️",
@@ -3681,7 +3681,7 @@
             "magnitude": null,
             "name": "First_House",
             "point_type": "House",
-            "position": 19.24588185888686,
+            "position": 19.245881858886875,
             "quality": "Mutable",
             "retrograde": null,
             "sign": "Gem",
@@ -3746,20 +3746,20 @@
           "julian_day": 2447240.8854166665,
           "juno": null,
           "jupiter": {
-            "abs_pos": 32.51941566155836,
-            "declination": 11.421774026281874,
+            "abs_pos": 32.519415661556785,
+            "declination": 11.42177402628138,
             "element": "Earth",
             "emoji": "♉️",
             "house": "Twelfth_House",
             "magnitude": null,
             "name": "Jupiter",
             "point_type": "AstrologicalPoint",
-            "position": 2.5194156615583623,
+            "position": 2.519415661556785,
             "quality": "Fixed",
             "retrograde": false,
             "sign": "Tau",
             "sign_num": 1,
-            "speed": 0.22072499088907468
+            "speed": 0.22072495827830332
           },
           "lat": 48.8566,
           "lng": 2.3522,
@@ -3771,24 +3771,24 @@
           },
           "makemake": null,
           "mars": {
-            "abs_pos": 288.19065015450224,
-            "declination": -22.834978366708583,
+            "abs_pos": 288.1906501545023,
+            "declination": -22.834978366708587,
             "element": "Earth",
             "emoji": "♑️",
             "house": "Eighth_House",
             "magnitude": null,
             "name": "Mars",
             "point_type": "AstrologicalPoint",
-            "position": 18.190650154502237,
+            "position": 18.190650154502293,
             "quality": "Cardinal",
             "retrograde": false,
             "sign": "Cap",
             "sign_num": 9,
-            "speed": 0.6749969927477157
+            "speed": 0.6749969927723708
           },
           "mean_lilith": {
             "abs_pos": 143.9584402295218,
-            "declination": 15.895195956050186,
+            "declination": 15.895195956050188,
             "element": "Fire",
             "emoji": "♌️",
             "house": "Fourth_House",
@@ -3800,7 +3800,7 @@
             "retrograde": false,
             "sign": "Leo",
             "sign_num": 4,
-            "speed": 0.11103162887541597
+            "speed": 0.11103162886803654
           },
           "mean_north_lunar_node": null,
           "mean_south_lunar_node": null,
@@ -3821,25 +3821,25 @@
             "speed": 364.2491807451451
           },
           "mercury": {
-            "abs_pos": 335.34426259542084,
-            "declination": -11.414648569618219,
+            "abs_pos": 335.3442625954208,
+            "declination": -11.41464856961824,
             "element": "Water",
             "emoji": "♓️",
             "house": "Tenth_House",
             "magnitude": null,
             "name": "Mercury",
             "point_type": "AstrologicalPoint",
-            "position": 5.344262595420844,
+            "position": 5.344262595420787,
             "quality": "Mutable",
             "retrograde": false,
             "sign": "Pis",
             "sign_num": 11,
-            "speed": 1.4013724636194669
+            "speed": 1.4013724636434326
           },
           "minute": 15,
           "month": 3,
           "moon": {
-            "abs_pos": 31.285243290597638,
+            "abs_pos": 31.28524329059763,
             "declination": 14.992463254803233,
             "element": "Earth",
             "emoji": "♉️",
@@ -3847,12 +3847,12 @@
             "magnitude": null,
             "name": "Moon",
             "point_type": "AstrologicalPoint",
-            "position": 1.2852432905976379,
+            "position": 1.2852432905976308,
             "quality": "Fixed",
             "retrograde": false,
             "sign": "Tau",
             "sign_num": 1,
-            "speed": 14.20369508894256
+            "speed": 14.203695088903107
           },
           "name": "Baseline Test Paris",
           "nation": "FR",
@@ -3870,7 +3870,7 @@
             "retrograde": false,
             "sign": "Cap",
             "sign_num": 9,
-            "speed": 0.012207389493113648
+            "speed": 0.012207389503849525
           },
           "ninth_house": {
             "abs_pos": 295.9059055965199,
@@ -3897,20 +3897,20 @@
           "perspective_type": "Apparent Geocentric",
           "pholus": null,
           "pluto": {
-            "abs_pos": 222.24234413692847,
-            "declination": 0.23418490210272383,
+            "abs_pos": 222.24234413692844,
+            "declination": 0.23418490210272158,
             "element": "Water",
             "emoji": "♏️",
             "house": "Sixth_House",
             "magnitude": null,
             "name": "Pluto",
             "point_type": "AstrologicalPoint",
-            "position": 12.242344136928466,
+            "position": 12.242344136928438,
             "quality": "Fixed",
             "retrograde": true,
             "sign": "Sco",
             "sign_num": 7,
-            "speed": -0.018692352326800426
+            "speed": -0.01869235236959964
           },
           "pollux": null,
           "procyon": null,
@@ -3931,7 +3931,7 @@
             "retrograde": false,
             "sign": "Cap",
             "sign_num": 9,
-            "speed": 0.03542792714098991
+            "speed": 0.035427927144510166
           },
           "second_house": {
             "abs_pos": 98.08881511197588,
@@ -3951,7 +3951,7 @@
           },
           "sedna": null,
           "seventh_house": {
-            "abs_pos": 259.24588185888683,
+            "abs_pos": 259.2458818588869,
             "declination": null,
             "element": "Fire",
             "emoji": "♐️",
@@ -3959,7 +3959,7 @@
             "magnitude": null,
             "name": "Seventh_House",
             "point_type": "House",
-            "position": 19.245881858886833,
+            "position": 19.24588185888689,
             "quality": "Mutable",
             "retrograde": null,
             "sign": "Sag",
@@ -3987,7 +3987,7 @@
           "spica": null,
           "sun": {
             "abs_pos": 359.9837176399619,
-            "declination": -0.0063535198212306895,
+            "declination": -0.00635351982123069,
             "element": "Water",
             "emoji": "♓️",
             "house": "Eleventh_House",
@@ -3999,7 +3999,7 @@
             "retrograde": false,
             "sign": "Pis",
             "sign_num": 11,
-            "speed": 0.9937287966560445
+            "speed": 0.9937287966560411
           },
           "tenth_house": {
             "abs_pos": 316.7702853041942,
@@ -4036,7 +4036,7 @@
           "true_lilith": null,
           "true_north_lunar_node": {
             "abs_pos": 353.0819845410919,
-            "declination": -2.746664178320068,
+            "declination": -2.7466641783200623,
             "element": "Water",
             "emoji": "♓️",
             "house": "Eleventh_House",
@@ -4048,11 +4048,11 @@
             "retrograde": true,
             "sign": "Pis",
             "sign_num": 11,
-            "speed": -0.011101015299748433
+            "speed": -0.011100988287813916
           },
           "true_south_lunar_node": {
             "abs_pos": 173.08198454109197,
-            "declination": 2.746664178320068,
+            "declination": 2.7466641783200623,
             "element": "Earth",
             "emoji": "♍️",
             "house": "Fifth_House",
@@ -4064,7 +4064,7 @@
             "retrograde": true,
             "sign": "Vir",
             "sign_num": 5,
-            "speed": 0.011101015299748433
+            "speed": 0.011100988287813916
           },
           "twelfth_house": {
             "abs_pos": 30.404133993818345,
@@ -4085,7 +4085,7 @@
           "tz_str": "Europe/Paris",
           "uranus": {
             "abs_pos": 270.94427014021056,
-            "declination": -23.627143609615207,
+            "declination": -23.62714360961521,
             "element": "Earth",
             "emoji": "♑️",
             "house": "Seventh_House",
@@ -4097,7 +4097,7 @@
             "retrograde": false,
             "sign": "Cap",
             "sign_num": 9,
-            "speed": 0.013379211217601357
+            "speed": 0.013379211219199806
           },
           "vega": null,
           "venus": {
@@ -4114,7 +4114,7 @@
             "retrograde": false,
             "sign": "Tau",
             "sign_num": 1,
-            "speed": 1.0667520876928402
+            "speed": 1.066752087642612
           },
           "vertex": null,
           "vesta": null,
@@ -4156,7 +4156,7 @@
       "anti_vertex": null,
       "arcturus": null,
       "ascendant": {
-        "abs_pos": 79.24588185888686,
+        "abs_pos": 79.24588185888688,
         "declination": null,
         "element": "Air",
         "emoji": "♊️",
@@ -4164,7 +4164,7 @@
         "magnitude": null,
         "name": "Ascendant",
         "point_type": "AstrologicalPoint",
-        "position": 19.24588185888686,
+        "position": 19.245881858886875,
         "quality": "Mutable",
         "retrograde": false,
         "sign": "Gem",
@@ -4178,7 +4178,7 @@
       "ceres": null,
       "chiron": {
         "abs_pos": 83.41260799776387,
-        "declination": 17.388904622967445,
+        "declination": 17.38890462296745,
         "element": "Air",
         "emoji": "♊️",
         "house": "First_House",
@@ -4190,7 +4190,7 @@
         "retrograde": false,
         "sign": "Gem",
         "sign_num": 2,
-        "speed": 0.02826905403461573
+        "speed": 0.028269054026089493
       },
       "city": "Paris",
       "day": 20,
@@ -4198,7 +4198,7 @@
       "deneb": null,
       "deneb_algedi": null,
       "descendant": {
-        "abs_pos": 259.24588185888683,
+        "abs_pos": 259.2458818588869,
         "declination": null,
         "element": "Fire",
         "emoji": "♐️",
@@ -4206,7 +4206,7 @@
         "magnitude": null,
         "name": "Descendant",
         "point_type": "AstrologicalPoint",
-        "position": 19.245881858886833,
+        "position": 19.24588185888689,
         "quality": "Mutable",
         "retrograde": false,
         "sign": "Sag",
@@ -4264,7 +4264,7 @@
         "speed": 464.9923473115809
       },
       "first_house": {
-        "abs_pos": 79.24588185888686,
+        "abs_pos": 79.24588185888688,
         "declination": null,
         "element": "Air",
         "emoji": "♊️",
@@ -4272,7 +4272,7 @@
         "magnitude": null,
         "name": "First_House",
         "point_type": "House",
-        "position": 19.24588185888686,
+        "position": 19.245881858886875,
         "quality": "Mutable",
         "retrograde": null,
         "sign": "Gem",
@@ -4337,20 +4337,20 @@
       "julian_day": 2447240.8854166665,
       "juno": null,
       "jupiter": {
-        "abs_pos": 32.51941566155836,
-        "declination": 11.421774026281874,
+        "abs_pos": 32.519415661556785,
+        "declination": 11.42177402628138,
         "element": "Earth",
         "emoji": "♉️",
         "house": "Twelfth_House",
         "magnitude": null,
         "name": "Jupiter",
         "point_type": "AstrologicalPoint",
-        "position": 2.5194156615583623,
+        "position": 2.519415661556785,
         "quality": "Fixed",
         "retrograde": false,
         "sign": "Tau",
         "sign_num": 1,
-        "speed": 0.22072499088907468
+        "speed": 0.22072495827830332
       },
       "lat": 48.8566,
       "lng": 2.3522,
@@ -4362,24 +4362,24 @@
       },
       "makemake": null,
       "mars": {
-        "abs_pos": 288.19065015450224,
-        "declination": -22.834978366708583,
+        "abs_pos": 288.1906501545023,
+        "declination": -22.834978366708587,
         "element": "Earth",
         "emoji": "♑️",
         "house": "Eighth_House",
         "magnitude": null,
         "name": "Mars",
         "point_type": "AstrologicalPoint",
-        "position": 18.190650154502237,
+        "position": 18.190650154502293,
         "quality": "Cardinal",
         "retrograde": false,
         "sign": "Cap",
         "sign_num": 9,
-        "speed": 0.6749969927477157
+        "speed": 0.6749969927723708
       },
       "mean_lilith": {
         "abs_pos": 143.9584402295218,
-        "declination": 15.895195956050186,
+        "declination": 15.895195956050188,
         "element": "Fire",
         "emoji": "♌️",
         "house": "Fourth_House",
@@ -4391,7 +4391,7 @@
         "retrograde": false,
         "sign": "Leo",
         "sign_num": 4,
-        "speed": 0.11103162887541597
+        "speed": 0.11103162886803654
       },
       "mean_north_lunar_node": null,
       "mean_south_lunar_node": null,
@@ -4412,25 +4412,25 @@
         "speed": 364.2491807451451
       },
       "mercury": {
-        "abs_pos": 335.34426259542084,
-        "declination": -11.414648569618219,
+        "abs_pos": 335.3442625954208,
+        "declination": -11.41464856961824,
         "element": "Water",
         "emoji": "♓️",
         "house": "Tenth_House",
         "magnitude": null,
         "name": "Mercury",
         "point_type": "AstrologicalPoint",
-        "position": 5.344262595420844,
+        "position": 5.344262595420787,
         "quality": "Mutable",
         "retrograde": false,
         "sign": "Pis",
         "sign_num": 11,
-        "speed": 1.4013724636194669
+        "speed": 1.4013724636434326
       },
       "minute": 15,
       "month": 3,
       "moon": {
-        "abs_pos": 31.285243290597638,
+        "abs_pos": 31.28524329059763,
         "declination": 14.992463254803233,
         "element": "Earth",
         "emoji": "♉️",
@@ -4438,12 +4438,12 @@
         "magnitude": null,
         "name": "Moon",
         "point_type": "AstrologicalPoint",
-        "position": 1.2852432905976379,
+        "position": 1.2852432905976308,
         "quality": "Fixed",
         "retrograde": false,
         "sign": "Tau",
         "sign_num": 1,
-        "speed": 14.20369508894256
+        "speed": 14.203695088903107
       },
       "name": "Baseline Test Paris",
       "nation": "FR",
@@ -4461,7 +4461,7 @@
         "retrograde": false,
         "sign": "Cap",
         "sign_num": 9,
-        "speed": 0.012207389493113648
+        "speed": 0.012207389503849525
       },
       "ninth_house": {
         "abs_pos": 295.9059055965199,
@@ -4488,20 +4488,20 @@
       "perspective_type": "Apparent Geocentric",
       "pholus": null,
       "pluto": {
-        "abs_pos": 222.24234413692847,
-        "declination": 0.23418490210272383,
+        "abs_pos": 222.24234413692844,
+        "declination": 0.23418490210272158,
         "element": "Water",
         "emoji": "♏️",
         "house": "Sixth_House",
         "magnitude": null,
         "name": "Pluto",
         "point_type": "AstrologicalPoint",
-        "position": 12.242344136928466,
+        "position": 12.242344136928438,
         "quality": "Fixed",
         "retrograde": true,
         "sign": "Sco",
         "sign_num": 7,
-        "speed": -0.018692352326800426
+        "speed": -0.01869235236959964
       },
       "pollux": null,
       "procyon": null,
@@ -4522,7 +4522,7 @@
         "retrograde": false,
         "sign": "Cap",
         "sign_num": 9,
-        "speed": 0.03542792714098991
+        "speed": 0.035427927144510166
       },
       "second_house": {
         "abs_pos": 98.08881511197588,
@@ -4542,7 +4542,7 @@
       },
       "sedna": null,
       "seventh_house": {
-        "abs_pos": 259.24588185888683,
+        "abs_pos": 259.2458818588869,
         "declination": null,
         "element": "Fire",
         "emoji": "♐️",
@@ -4550,7 +4550,7 @@
         "magnitude": null,
         "name": "Seventh_House",
         "point_type": "House",
-        "position": 19.245881858886833,
+        "position": 19.24588185888689,
         "quality": "Mutable",
         "retrograde": null,
         "sign": "Sag",
@@ -4578,7 +4578,7 @@
       "spica": null,
       "sun": {
         "abs_pos": 359.9837176399619,
-        "declination": -0.0063535198212306895,
+        "declination": -0.00635351982123069,
         "element": "Water",
         "emoji": "♓️",
         "house": "Eleventh_House",
@@ -4590,7 +4590,7 @@
         "retrograde": false,
         "sign": "Pis",
         "sign_num": 11,
-        "speed": 0.9937287966560445
+        "speed": 0.9937287966560411
       },
       "tenth_house": {
         "abs_pos": 316.7702853041942,
@@ -4627,7 +4627,7 @@
       "true_lilith": null,
       "true_north_lunar_node": {
         "abs_pos": 353.0819845410919,
-        "declination": -2.746664178320068,
+        "declination": -2.7466641783200623,
         "element": "Water",
         "emoji": "♓️",
         "house": "Eleventh_House",
@@ -4639,11 +4639,11 @@
         "retrograde": true,
         "sign": "Pis",
         "sign_num": 11,
-        "speed": -0.011101015299748433
+        "speed": -0.011100988287813916
       },
       "true_south_lunar_node": {
         "abs_pos": 173.08198454109197,
-        "declination": 2.746664178320068,
+        "declination": 2.7466641783200623,
         "element": "Earth",
         "emoji": "♍️",
         "house": "Fifth_House",
@@ -4655,7 +4655,7 @@
         "retrograde": true,
         "sign": "Vir",
         "sign_num": 5,
-        "speed": 0.011101015299748433
+        "speed": 0.011100988287813916
       },
       "twelfth_house": {
         "abs_pos": 30.404133993818345,
@@ -4676,7 +4676,7 @@
       "tz_str": "Europe/Paris",
       "uranus": {
         "abs_pos": 270.94427014021056,
-        "declination": -23.627143609615207,
+        "declination": -23.62714360961521,
         "element": "Earth",
         "emoji": "♑️",
         "house": "Seventh_House",
@@ -4688,7 +4688,7 @@
         "retrograde": false,
         "sign": "Cap",
         "sign_num": 9,
-        "speed": 0.013379211217601357
+        "speed": 0.013379211219199806
       },
       "vega": null,
       "venus": {
@@ -4705,7 +4705,7 @@
         "retrograde": false,
         "sign": "Tau",
         "sign_num": 1,
-        "speed": 1.0667520876928402
+        "speed": 1.066752087642612
       },
       "vertex": null,
       "vesta": null,

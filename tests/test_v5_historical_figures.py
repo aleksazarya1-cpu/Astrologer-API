@@ -17,7 +17,6 @@ from typing import Dict
 import pytest
 from fastapi.testclient import TestClient
 
-
 # ============================================================================
 # Soggetti storici (tutti CE - dopo Cristo)
 # ============================================================================

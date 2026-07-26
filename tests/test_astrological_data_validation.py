@@ -18,7 +18,6 @@ from typing import Dict
 import pytest
 from fastapi.testclient import TestClient
 
-
 # ============================================================================
 # Soggetti di test con date note per validazione
 # ============================================================================

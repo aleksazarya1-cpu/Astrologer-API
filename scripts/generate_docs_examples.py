@@ -16,9 +16,7 @@ EXAMPLES_DIR = Path("docs/examples")
 EXAMPLES_DIR.mkdir(parents=True, exist_ok=True)
 
 
-def save_example(
-    filename, title, endpoint, request_body, response_body, fm_title, fm_description
-):
+def save_example(filename, title, endpoint, request_body, response_body, fm_title, fm_description):
     filepath = EXAMPLES_DIR / filename
     with open(filepath, "w") as f:
         # Write YAML frontmatter
@@ -237,9 +235,7 @@ def generate_examples():
         "year": 2024,
         "wheel_type": "dual",
     }
-    resp = client.post(
-        "/api/v5/chart-data/solar-return", json=solar_return_data_payload
-    )
+    resp = client.post("/api/v5/chart-data/solar-return", json=solar_return_data_payload)
     save_example(
         "solar_return_chart_data.md",
         "Solar Return Chart Data Example",
@@ -257,9 +253,7 @@ def generate_examples():
         "month": 5,
         "wheel_type": "single",
     }
-    resp = client.post(
-        "/api/v5/chart-data/lunar-return", json=lunar_return_data_payload
-    )
+    resp = client.post("/api/v5/chart-data/lunar-return", json=lunar_return_data_payload)
     save_example(
         "lunar_return_chart_data.md",
         "Lunar Return Chart Data Example",
@@ -461,9 +455,7 @@ def generate_examples():
 
     # 23. Solar Return Context
     solar_return_context_payload = {"subject": subject_payload["subject"], "year": 2024}
-    resp = client.post(
-        "/api/v5/context/solar-return", json=solar_return_context_payload
-    )
+    resp = client.post("/api/v5/context/solar-return", json=solar_return_context_payload)
     save_example(
         "solar_return_context.md",
         "Solar Return Context Example",
@@ -480,9 +472,7 @@ def generate_examples():
         "year": 2024,
         "month": 5,
     }
-    resp = client.post(
-        "/api/v5/context/lunar-return", json=lunar_return_context_payload
-    )
+    resp = client.post("/api/v5/context/lunar-return", json=lunar_return_context_payload)
     save_example(
         "lunar_return_context.md",
         "Lunar Return Context Example",
@@ -542,9 +532,7 @@ def generate_examples():
     )
 
     # 28. Moon Phase Now (UTC) Context
-    resp = client.post(
-        "/api/v5/moon-phase/now-utc/context", json=moon_phase_now_payload
-    )
+    resp = client.post("/api/v5/moon-phase/now-utc/context", json=moon_phase_now_payload)
     save_example(
         "moon_phase_now_utc_context.md",
         "Moon Phase Now (UTC) Context Example",

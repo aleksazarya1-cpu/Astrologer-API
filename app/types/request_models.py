@@ -13,6 +13,8 @@ def _check_date(year: int, month: int, day: int) -> None:
         datetime.date(year, month, day)
     except ValueError:
         raise ValueError(f"Invalid date: {year}-{month:02d}-{day:02d} does not exist.")
+
+
 from pytz import all_timezones
 
 from kerykeion.schemas import (
@@ -163,9 +165,7 @@ class AbstractBaseSubjectModel(BaseModel, ABC):
         if not value or value.lower() == "null":
             return "null"
         if len(value) != 2 or not value.isalpha():
-            raise ValueError(
-                f"Invalid nation code: '{value}'. It must be a 2-letter country code (ISO 3166-1 alpha-2)."
-            )
+            raise ValueError(f"Invalid nation code: '{value}'. It must be a 2-letter country code (ISO 3166-1 alpha-2).")
         return value.upper()
 
     @model_validator(mode="after")
@@ -259,9 +259,7 @@ class SubjectModel(AbstractBaseSubjectModel):
     def validate_custom_ayanamsa(self) -> "SubjectModel":
         if self.sidereal_mode == "USER":
             if self.custom_ayanamsa_t0 is None or self.custom_ayanamsa_ayan_t0 is None:
-                raise ValueError(
-                    "custom_ayanamsa_t0 and custom_ayanamsa_ayan_t0 are required when sidereal_mode='USER'."
-                )
+                raise ValueError("custom_ayanamsa_t0 and custom_ayanamsa_ayan_t0 are required when sidereal_mode='USER'.")
         return self
 
     @field_validator("perspective_type", mode="before")
@@ -602,9 +600,7 @@ class ReturnLocationModel(BaseModel):
         if value is None:
             return value
         if len(value) != 2 or not value.isalpha():
-            raise ValueError(
-                f"Invalid nation code: '{value}'. It must be a 2-letter country code (ISO 3166-1 alpha-2)."
-            )
+            raise ValueError(f"Invalid nation code: '{value}'. It must be a 2-letter country code (ISO 3166-1 alpha-2).")
         return value.upper()
 
     @model_validator(mode="after")
@@ -679,9 +675,7 @@ class PlanetaryReturnRequestModel(ChartRenderingMixin):
     @model_validator(mode="after")
     def validate_search_parameters(self) -> "PlanetaryReturnRequestModel":
         if not any([self.year, self.iso_datetime]):
-            raise ValueError(
-                "Provide either 'iso_datetime' or 'year' (with optional month and day) to locate the return."
-            )
+            raise ValueError("Provide either 'iso_datetime' or 'year' (with optional month and day) to locate the return.")
 
         if self.month and not self.year:
             raise ValueError("Month can only be provided together with a year.")
@@ -815,9 +809,7 @@ class PlanetaryReturnDataRequestModel(ChartDataConfigurationMixin):
     @model_validator(mode="after")
     def validate_search_parameters(self) -> "PlanetaryReturnDataRequestModel":
         if not any([self.year, self.iso_datetime]):
-            raise ValueError(
-                "Provide either 'iso_datetime' or 'year' (with optional month and day) to locate the return."
-            )
+            raise ValueError("Provide either 'iso_datetime' or 'year' (with optional month and day) to locate the return.")
 
         if self.month and not self.year:
             raise ValueError("Month can only be provided together with a year.")

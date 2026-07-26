@@ -16,7 +16,6 @@ from typing import Dict
 import pytest
 from fastapi.testclient import TestClient
 
-
 # ============================================================================
 # Soggetto di test standard
 # ============================================================================

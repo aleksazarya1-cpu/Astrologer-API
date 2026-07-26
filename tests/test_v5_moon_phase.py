@@ -13,7 +13,6 @@ from __future__ import annotations
 
 from fastapi.testclient import TestClient
 
-
 # Londra, 10 Ottobre 1993 12:12 UTC - Waning Crescent
 LONDON_MOON_PHASE_REQUEST = {
     "year": 1993,
