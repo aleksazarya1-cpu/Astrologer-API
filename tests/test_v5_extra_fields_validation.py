@@ -109,6 +109,20 @@ class TestExtraFieldsRejection:
         assert any("latitude" in msg for msg in error_messages), f"Expected 'latitude' suggestion in {error_messages}"
         assert any("longitude" in msg for msg in error_messages), f"Expected 'longitude' suggestion in {error_messages}"
 
+    def test_unrecognized_field_fuzzy_matches_suggestion(self, client: TestClient) -> None:
+        """Using an unrecognized field with a slight typo should trigger fuzzy matching suggestion."""
+        subject_with_typo = deepcopy(VALID_SUBJECT)
+        subject_with_typo["lonigitude"] = -72.52
+        payload = {"subject": subject_with_typo}
+
+        response = client.post("/api/v5/subject", json=payload)
+
+        assert response.status_code == 422
+        body = response.json()
+
+        error_messages = [str(error.get("msg", "")) for error in body.get("errors", [])]
+        assert any("longitude" in msg for msg in error_messages), f"Expected fuzzy 'longitude' suggestion in {error_messages}"
+
 
 class TestValidRequestsStillWork:
     """Ensure valid requests without extra fields continue to work."""

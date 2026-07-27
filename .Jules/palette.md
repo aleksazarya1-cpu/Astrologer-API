@@ -1,0 +1,3 @@
+## 2026-07-27 - API Developer Experience Fuzzy Validation Suggestions
+**Learning:** For Developer Experience (DX) in HTTP API design, strict input validation with "extra fields forbidden" can sometimes be frustrating if developers make simple typos. Providing explicit mappings for common mistakes is great, but fuzzy-matching unrecognized fields against all allowed request fields using difflib ensures that any simple typo gets an immediate, highly helpful correction suggestion instead of a generic rejection.
+**Action:** Always combine static alias correction tables with a fallback fuzzy-matching heuristic (such as `difflib.get_close_matches`) on all allowed parameters in the request models to provide a delightful and frictionless developer experience.
