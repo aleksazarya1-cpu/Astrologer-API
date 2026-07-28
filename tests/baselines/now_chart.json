@@ -317,7 +317,7 @@
         "p2_abs_pos": 54.20242702341307,
         "p2_name": "Uranus",
         "p2_owner": "Now",
-        "p2_speed": 0.05607202877203386
+        "p2_speed": 0.056072028812023285
       },
       {
         "aspect": "sextile",
@@ -572,7 +572,7 @@
         "p2_abs_pos": 54.20242702341307,
         "p2_name": "Uranus",
         "p2_owner": "Now",
-        "p2_speed": 0.05607202877203386
+        "p2_speed": 0.056072028812023285
       },
       {
         "aspect": "sextile",
@@ -640,7 +640,7 @@
         "p2_abs_pos": 54.20242702341307,
         "p2_name": "Uranus",
         "p2_owner": "Now",
-        "p2_speed": 0.05607202877203386
+        "p2_speed": 0.056072028812023285
       },
       {
         "aspect": "opposition",
@@ -737,7 +737,7 @@
         "p1_abs_pos": 54.20242702341307,
         "p1_name": "Uranus",
         "p1_owner": "Now",
-        "p1_speed": 0.05607202877203386,
+        "p1_speed": 0.056072028812023285,
         "p2": 8,
         "p2_abs_pos": 359.67442253604975,
         "p2_name": "Neptune",
@@ -754,7 +754,7 @@
         "p1_abs_pos": 54.20242702341307,
         "p1_name": "Uranus",
         "p1_owner": "Now",
-        "p1_speed": 0.05607202877203386,
+        "p1_speed": 0.056072028812023285,
         "p2": 9,
         "p2_abs_pos": 301.9038299054837,
         "p2_name": "Pluto",
@@ -771,7 +771,7 @@
         "p1_abs_pos": 54.20242702341307,
         "p1_name": "Uranus",
         "p1_owner": "Now",
-        "p1_speed": 0.05607202877203386,
+        "p1_speed": 0.056072028812023285,
         "p2": 13,
         "p2_abs_pos": 171.52265989648168,
         "p2_name": "Ascendant",
@@ -788,7 +788,7 @@
         "p1_abs_pos": 54.20242702341307,
         "p1_name": "Uranus",
         "p1_owner": "Now",
-        "p1_speed": 0.05607202877203386,
+        "p1_speed": 0.056072028812023285,
         "p2": 15,
         "p2_abs_pos": 351.5226598964817,
         "p2_name": "Descendant",
@@ -805,7 +805,7 @@
         "p1_abs_pos": 54.20242702341307,
         "p1_name": "Uranus",
         "p1_owner": "Now",
-        "p1_speed": 0.05607202877203386,
+        "p1_speed": 0.056072028812023285,
         "p2": 17,
         "p2_abs_pos": 176.91141501089223,
         "p2_name": "Mean_Lilith",
@@ -1277,7 +1277,7 @@
         "retrograde": null,
         "sign": "Ari",
         "sign_num": 0,
-        "speed": 287.5041867563858
+        "speed": 287.50418675638576
       },
       "eleventh_house": {
         "abs_pos": 115.62535698058184,
@@ -1526,7 +1526,7 @@
         "retrograde": null,
         "sign": "Tau",
         "sign_num": 1,
-        "speed": 319.0763139786134
+        "speed": 319.0763139786133
       },
       "orcus": null,
       "pallas": null,
@@ -1587,7 +1587,7 @@
         "retrograde": null,
         "sign": "Lib",
         "sign_num": 6,
-        "speed": 287.5041867563858
+        "speed": 287.50418675638576
       },
       "sedna": null,
       "seventh_house": {
@@ -1671,7 +1671,7 @@
         "retrograde": null,
         "sign": "Sco",
         "sign_num": 7,
-        "speed": 319.0763139786134
+        "speed": 319.0763139786133
       },
       "true_lilith": null,
       "true_north_lunar_node": {
@@ -1737,7 +1737,7 @@
         "retrograde": false,
         "sign": "Tau",
         "sign_num": 1,
-        "speed": 0.05607202877203386
+        "speed": 0.056072028812023285
       },
       "vega": null,
       "venus": {

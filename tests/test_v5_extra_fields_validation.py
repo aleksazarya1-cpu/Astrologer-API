@@ -207,3 +207,33 @@ class TestExtraFieldsInDifferentModels:
         response = client.post("/api/v5/chart-data/birth-chart", json=payload)
 
         assert response.status_code == 422
+
+
+class TestFuzzyFieldSuggestions:
+    """Tests for the fuzzy matching of incorrect fields using difflib."""
+
+    def test_typo_suggests_correct_field(self, client: TestClient) -> None:
+        """Typo 'lonngitude' should suggest 'longitude' using fuzzy matching."""
+        subject_with_typo = deepcopy(VALID_SUBJECT)
+        subject_with_typo["lonngitude"] = -72.52
+        payload = {"subject": subject_with_typo}
+
+        response = client.post("/api/v5/subject", json=payload)
+
+        assert response.status_code == 422
+        body = response.json()
+        error_messages = [str(error.get("msg", "")) for error in body.get("errors", [])]
+        assert any("longitude" in msg for msg in error_messages), f"Expected 'longitude' suggestion in {error_messages}"
+
+    def test_typo_suggests_correct_field_case_insensitive(self, client: TestClient) -> None:
+        """Case-insensitive exact matches or typos should suggest correct field names."""
+        subject_with_typo = deepcopy(VALID_SUBJECT)
+        subject_with_typo["Year"] = 1990
+        payload = {"subject": subject_with_typo}
+
+        response = client.post("/api/v5/subject", json=payload)
+
+        assert response.status_code == 422
+        body = response.json()
+        error_messages = [str(error.get("msg", "")) for error in body.get("errors", [])]
+        assert any("year" in msg for msg in error_messages), f"Expected 'year' suggestion in {error_messages}"
