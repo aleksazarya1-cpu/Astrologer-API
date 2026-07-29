@@ -13,8 +13,8 @@
       "detailed": {
         "illumination_details": {
           "percentage": 32.0,
-          "phase_angle": 290.64920649838996,
-          "visible_fraction": 0.3236772895463642
+          "phase_angle": 290.6492064983899,
+          "visible_fraction": 0.32367728954636465
         },
         "position": null,
         "upcoming_phases": {
@@ -108,7 +108,7 @@
         "type": "Total Lunar Eclipse",
         "visibility_regions": null
       },
-      "phase": 0.8073589069399721,
+      "phase": 0.8073589069399719,
       "phase_name": "Waning Crescent",
       "stage": "waning",
       "zodiac": {
@@ -125,7 +125,7 @@
         "visibility_regions": null
       },
       "position": {
-        "altitude": 31.253598810766498,
+        "altitude": 31.25359881076649,
         "azimuth": 169.66711708015123,
         "distance": 149364727.19422686
       },

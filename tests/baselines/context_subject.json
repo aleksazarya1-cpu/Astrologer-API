@@ -240,7 +240,7 @@
     "makemake": null,
     "mars": {
       "abs_pos": 11.05629056671608,
-      "declination": 2.548252360491521,
+      "declination": 2.5482523604915204,
       "element": "Fire",
       "emoji": "♈️",
       "house": "Seventh_House",
@@ -252,7 +252,7 @@
       "retrograde": false,
       "sign": "Ari",
       "sign_num": 0,
-      "speed": 0.7189208143592782
+      "speed": 0.7189208143580716
     },
     "mean_lilith": {
       "abs_pos": 234.95366107040303,
@@ -308,7 +308,7 @@
     "month": 6,
     "moon": {
       "abs_pos": 345.6363872647175,
-      "declination": -2.758439618642229,
+      "declination": -2.7584396186422286,
       "element": "Water",
       "emoji": "♓️",
       "house": "Fifth_House",
@@ -325,20 +325,20 @@
     "name": "Baseline Test Roma 1990",
     "nation": "IT",
     "neptune": {
-      "abs_pos": 283.7165759194307,
-      "declination": -21.8636948150579,
+      "abs_pos": 283.7165759194335,
+      "declination": -21.863694815057613,
       "element": "Earth",
       "emoji": "♑️",
       "house": "Fourth_House",
       "magnitude": null,
       "name": "Neptune",
       "point_type": "AstrologicalPoint",
-      "position": 13.716575919430682,
+      "position": 13.716575919433524,
       "quality": "Cardinal",
       "retrograde": true,
       "sign": "Cap",
       "sign_num": 9,
-      "speed": -0.025031095090758074
+      "speed": -0.025031092696932888
     },
     "ninth_house": {
       "abs_pos": 68.30531085625648,
@@ -378,7 +378,7 @@
       "retrograde": true,
       "sign": "Sco",
       "sign_num": 7,
-      "speed": -0.02017052930444015
+      "speed": -0.020170529309451384
     },
     "pollux": null,
     "procyon": null,
@@ -399,7 +399,7 @@
       "retrograde": true,
       "sign": "Cap",
       "sign_num": 9,
-      "speed": -0.058658739928470406
+      "speed": -0.058658739877475816
     },
     "second_house": {
       "abs_pos": 217.29304995113188,
