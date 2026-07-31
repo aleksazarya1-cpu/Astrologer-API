@@ -109,6 +109,28 @@ class TestExtraFieldsRejection:
         assert any("latitude" in msg for msg in error_messages), f"Expected 'latitude' suggestion in {error_messages}"
         assert any("longitude" in msg for msg in error_messages), f"Expected 'longitude' suggestion in {error_messages}"
 
+    def test_fuzzy_field_suggestions(self, client: TestClient) -> None:
+        """Fuzzy match suggestions are returned for unregistered but similar field names."""
+        payload = {
+            "subject": {**deepcopy(VALID_SUBJECT), "themee": "classic"}
+        }
+        response = client.post("/api/v5/subject", json=payload)
+        assert response.status_code == 422
+        body = response.json()
+        error_messages = [str(error.get("msg", "")) for error in body.get("errors", [])]
+        assert any("theme" in msg for msg in error_messages), f"Expected suggestion 'theme' in {error_messages}"
+
+        # Test request-level fuzzy matching
+        payload_request_level = {
+            "subject": deepcopy(VALID_SUBJECT),
+            "stylee": "modern"
+        }
+        response = client.post("/api/v5/chart-data/birth-chart", json=payload_request_level)
+        assert response.status_code == 422
+        body = response.json()
+        error_messages = [str(error.get("msg", "")) for error in body.get("errors", [])]
+        assert any("style" in msg for msg in error_messages), f"Expected suggestion 'style' in {error_messages}"
+
 
 class TestValidRequestsStillWork:
     """Ensure valid requests without extra fields continue to work."""

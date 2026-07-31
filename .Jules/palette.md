@@ -1,0 +1,3 @@
+## 2026-07-31 - Fuzzy suggestion for unregistered/extra API fields
+**Learning:** Strict validation on JSON schemas can lead to high friction when users typo parameter names or use older/alternative names. Enriching standard validation errors with fuzzy-matched suggestions (using `difflib.get_close_matches` against all valid properties) creates a highly helpful developer experience, allowing them to instantly see the correct field name instead of generic "extra fields not permitted" rejection messages.
+**Action:** Always maintain a dynamic or static registry of all valid fields (`ALL_VALID_FIELDS`) and use `difflib` or other string-distance metrics on validation failure handlers to offer smart corrections.

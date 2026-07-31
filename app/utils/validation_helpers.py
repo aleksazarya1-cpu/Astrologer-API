@@ -7,7 +7,26 @@ send incorrect field names in their requests.
 
 from __future__ import annotations
 
+import difflib
 from typing import Any
+
+# All valid field names from the API schemas to power fuzzy suggestions
+ALL_VALID_FIELDS: list[str] = [
+    "year", "month", "day", "hour", "minute", "second",
+    "latitude", "longitude", "altitude", "city", "nation", "timezone",
+    "is_dst", "geonames_username", "name",
+    "zodiac_type", "sidereal_mode", "perspective_type", "houses_system_identifier",
+    "custom_ayanamsa_t0", "custom_ayanamsa_ayan_t0",
+    "active_points", "active_aspects", "distribution_method", "custom_distribution_weights",
+    "theme", "language", "split_chart", "transparent_background",
+    "show_house_position_comparison", "show_cusp_position_comparison",
+    "show_degree_indicators", "show_aspect_icons", "custom_title", "style",
+    "show_zodiac_background_ring", "double_chart_aspect_grid_type",
+    "subject", "first_subject", "second_subject", "transit_subject",
+    "include_house_comparison", "include_relationship_score",
+    "return_location", "wheel_type", "iso_datetime",
+    "using_default_location", "location_precision"
+]
 
 # Mapping of common incorrect field names to their correct alternatives
 FIELD_CORRECTIONS: dict[str, str] = {
@@ -66,6 +85,12 @@ def format_extra_field_error(field_name: str, location: list[Any]) -> str:
         A formatted error message with optional correction suggestion.
     """
     correction = get_field_correction(field_name)
+    if not correction:
+        # Fuzzy match using difflib
+        matches = difflib.get_close_matches(field_name.lower().strip(), ALL_VALID_FIELDS, n=1)
+        if matches:
+            correction = matches[0]
+
     location_str = ".".join(str(loc) for loc in location if loc != "body")
 
     if correction:

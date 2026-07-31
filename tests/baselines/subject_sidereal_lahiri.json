@@ -55,7 +55,7 @@
     "ceres": null,
     "chiron": {
       "abs_pos": 82.33533225078713,
-      "declination": 16.250830991191563,
+      "declination": 16.25083099119156,
       "element": "Air",
       "emoji": "♊️",
       "house": "Tenth_House",
@@ -252,7 +252,7 @@
       "retrograde": false,
       "sign": "Pis",
       "sign_num": 11,
-      "speed": 0.7188989769683546
+      "speed": 0.7188989769671479
     },
     "mean_lilith": {
       "abs_pos": 211.2263630320261,
@@ -308,7 +308,7 @@
     "month": 6,
     "moon": {
       "abs_pos": 321.9090892263406,
-      "declination": -2.759433374223948,
+      "declination": -2.7594333742239474,
       "element": "Air",
       "emoji": "♒️",
       "house": "Fifth_House",
@@ -320,25 +320,25 @@
       "retrograde": false,
       "sign": "Aqu",
       "sign_num": 10,
-      "speed": 13.369135374776924
+      "speed": 13.369135374776919
     },
     "name": "Baseline Test Roma 1990",
     "nation": "IT",
     "neptune": {
-      "abs_pos": 259.9892778810538,
-      "declination": -21.86259070209417,
+      "abs_pos": 259.98927788105664,
+      "declination": -21.862590702093883,
       "element": "Fire",
       "emoji": "♐️",
       "house": "Fourth_House",
       "magnitude": null,
       "name": "Neptune",
       "point_type": "AstrologicalPoint",
-      "position": 19.989277881053795,
+      "position": 19.989277881056637,
       "quality": "Mutable",
       "retrograde": true,
       "sign": "Sag",
       "sign_num": 8,
-      "speed": -0.025052846121033884
+      "speed": -0.0250528437423512
     },
     "ninth_house": {
       "abs_pos": 44.57801281787957,
@@ -378,7 +378,7 @@
       "retrograde": true,
       "sign": "Lib",
       "sign_num": 6,
-      "speed": -0.020192746040816657
+      "speed": -0.02019274604582789
     },
     "pollux": null,
     "procyon": null,
@@ -399,7 +399,7 @@
       "retrograde": true,
       "sign": "Cap",
       "sign_num": 9,
-      "speed": -0.05868049736091749
+      "speed": -0.058680497309922884
     },
     "second_house": {
       "abs_pos": 193.56575191275496,
