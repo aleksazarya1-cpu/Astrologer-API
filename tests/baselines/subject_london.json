@@ -215,7 +215,7 @@
     "juno": null,
     "jupiter": {
       "abs_pos": 187.58556593450416,
-      "declination": -1.881896569859605,
+      "declination": -1.8818965698596049,
       "element": "Air",
       "emoji": "♎️",
       "house": "Seventh_House",
@@ -239,20 +239,20 @@
     },
     "makemake": null,
     "mars": {
-      "abs_pos": 285.6438643334534,
-      "declination": -23.62969058731548,
+      "abs_pos": 285.6438643334541,
+      "declination": -23.62969058731539,
       "element": "Earth",
       "emoji": "♑️",
       "house": "Eleventh_House",
       "magnitude": null,
       "name": "Mars",
       "point_type": "AstrologicalPoint",
-      "position": 15.643864333453394,
+      "position": 15.643864333454076,
       "quality": "Cardinal",
       "retrograde": false,
       "sign": "Cap",
       "sign_num": 9,
-      "speed": 0.7735264863016935
+      "speed": 0.7735264828069655
     },
     "mean_lilith": {
       "abs_pos": 208.0336378548266,
@@ -302,7 +302,7 @@
       "retrograde": false,
       "sign": "Sag",
       "sign_num": 8,
-      "speed": 1.5415694107811642
+      "speed": 1.541569410770322
     },
     "minute": 12,
     "month": 12,
@@ -320,7 +320,7 @@
       "retrograde": false,
       "sign": "Aqu",
       "sign_num": 10,
-      "speed": 13.274680767930736
+      "speed": 13.274680768098401
     },
     "name": "Baseline Test London",
     "nation": "GB",
@@ -378,7 +378,7 @@
       "retrograde": false,
       "sign": "Lib",
       "sign_num": 6,
-      "speed": 0.025467846461915758
+      "speed": 0.02546784599573132
     },
     "pollux": null,
     "procyon": null,
@@ -450,7 +450,7 @@
       "retrograde": null,
       "sign": "Leo",
       "sign_num": 4,
-      "speed": 459.01108902453984
+      "speed": 459.01108902453996
     },
     "spica": null,
     "sun": {
@@ -503,36 +503,36 @@
     },
     "true_lilith": null,
     "true_north_lunar_node": {
-      "abs_pos": 132.01286785975284,
-      "declination": 17.19068900039611,
+      "abs_pos": 132.01286786019705,
+      "declination": 17.190689000272318,
       "element": "Fire",
       "emoji": "♌️",
       "house": "Sixth_House",
       "magnitude": null,
       "name": "True_North_Lunar_Node",
       "point_type": "AstrologicalPoint",
-      "position": 12.012867859752845,
+      "position": 12.012867860197048,
       "quality": "Fixed",
       "retrograde": false,
       "sign": "Leo",
       "sign_num": 4,
-      "speed": 0.010753424759832634
+      "speed": 0.010753425036203718
     },
     "true_south_lunar_node": {
-      "abs_pos": 312.0128678597529,
-      "declination": -17.19068900039611,
+      "abs_pos": 312.01286786019705,
+      "declination": -17.190689000272318,
       "element": "Air",
       "emoji": "♒️",
       "house": "Twelfth_House",
       "magnitude": null,
       "name": "True_South_Lunar_Node",
       "point_type": "AstrologicalPoint",
-      "position": 12.012867859752873,
+      "position": 12.012867860197048,
       "quality": "Fixed",
       "retrograde": false,
       "sign": "Aqu",
       "sign_num": 10,
-      "speed": -0.010753424759832634
+      "speed": -0.010753425036203718
     },
     "twelfth_house": {
       "abs_pos": 304.85660859424513,
@@ -548,7 +548,7 @@
       "retrograde": null,
       "sign": "Aqu",
       "sign_num": 10,
-      "speed": 459.01108902453984
+      "speed": 459.01108902453996
     },
     "tz_str": "Europe/London",
     "uranus": {
@@ -565,12 +565,12 @@
       "retrograde": false,
       "sign": "Sco",
       "sign_num": 7,
-      "speed": 0.05834707517879185
+      "speed": 0.05834707517810963
     },
     "vega": null,
     "venus": {
       "abs_pos": 232.83632885220607,
-      "declination": -16.998146957047016,
+      "declination": -16.998146957047013,
       "element": "Water",
       "emoji": "♏️",
       "house": "Eighth_House",
@@ -582,7 +582,7 @@
       "retrograde": false,
       "sign": "Sco",
       "sign_num": 7,
-      "speed": 1.2434562677098386
+      "speed": 1.2434562677098389
     },
     "vertex": null,
     "vesta": null,
