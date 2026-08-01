@@ -207,3 +207,61 @@ class TestExtraFieldsInDifferentModels:
         response = client.post("/api/v5/chart-data/birth-chart", json=payload)
 
         assert response.status_code == 422
+
+
+class TestFuzzyFieldSuggestions:
+    """Tests for fuzzy matched suggestions on unrecognized fields."""
+
+    def test_latitude_typo_suggests_latitude(self, client: TestClient) -> None:
+        """A typo like 'latitde' should suggest 'latitude'."""
+        subject_with_typo = deepcopy(VALID_SUBJECT)
+        subject_with_typo["latitde"] = 42.37
+        payload = {"subject": subject_with_typo}
+
+        response = client.post("/api/v5/subject", json=payload)
+
+        assert response.status_code == 422
+        body = response.json()
+        error_messages = [str(error.get("msg", "")) for error in body.get("errors", [])]
+        assert any("latitude" in msg for msg in error_messages), f"Expected 'latitude' suggestion in {error_messages}"
+
+    def test_longitude_typo_suggests_longitude(self, client: TestClient) -> None:
+        """A typo like 'longtude' should suggest 'longitude'."""
+        subject_with_typo = deepcopy(VALID_SUBJECT)
+        subject_with_typo["longtude"] = -72.52
+        payload = {"subject": subject_with_typo}
+
+        response = client.post("/api/v5/subject", json=payload)
+
+        assert response.status_code == 422
+        body = response.json()
+        error_messages = [str(error.get("msg", "")) for error in body.get("errors", [])]
+        assert any("longitude" in msg for msg in error_messages), f"Expected 'longitude' suggestion in {error_messages}"
+
+    def test_theme_typo_suggests_theme(self, client: TestClient) -> None:
+        """A typo like 'themee' should suggest 'theme'."""
+        payload = {
+            "subject": deepcopy(VALID_SUBJECT),
+            "themee": "dark",
+        }
+
+        response = client.post("/api/v5/chart/birth-chart", json=payload)
+
+        assert response.status_code == 422
+        body = response.json()
+        error_messages = [str(error.get("msg", "")) for error in body.get("errors", [])]
+        assert any("theme" in msg for msg in error_messages), f"Expected 'theme' suggestion in {error_messages}"
+
+    def test_active_points_typo_suggests_active_points(self, client: TestClient) -> None:
+        """A typo like 'activ_points' should suggest 'active_points'."""
+        payload = {
+            "subject": deepcopy(VALID_SUBJECT),
+            "activ_points": ["Sun", "Moon"],
+        }
+
+        response = client.post("/api/v5/chart/birth-chart", json=payload)
+
+        assert response.status_code == 422
+        body = response.json()
+        error_messages = [str(error.get("msg", "")) for error in body.get("errors", [])]
+        assert any("active_points" in msg for msg in error_messages), f"Expected 'active_points' suggestion in {error_messages}"
