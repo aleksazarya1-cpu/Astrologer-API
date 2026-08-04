@@ -109,6 +109,33 @@ class TestExtraFieldsRejection:
         assert any("latitude" in msg for msg in error_messages), f"Expected 'latitude' suggestion in {error_messages}"
         assert any("longitude" in msg for msg in error_messages), f"Expected 'longitude' suggestion in {error_messages}"
 
+    def test_fuzzy_match_suggests_subject(self, client: TestClient) -> None:
+        """Using 'subjet' instead of 'subject' should suggest 'subject' via fuzzy matching."""
+        payload = {
+            "subjet": deepcopy(VALID_SUBJECT),
+        }
+
+        response = client.post("/api/v5/chart-data/birth-chart", json=payload)
+
+        assert response.status_code == 422
+        body = response.json()
+        error_messages = [str(error.get("msg", "")) for error in body.get("errors", [])]
+        assert any("subject" in msg for msg in error_messages), f"Expected 'subject' suggestion in {error_messages}"
+
+    def test_fuzzy_match_suggests_language(self, client: TestClient) -> None:
+        """Using 'langauge' instead of 'language' should suggest 'language' via fuzzy matching."""
+        payload = {
+            "subject": deepcopy(VALID_SUBJECT),
+            "langauge": "FR",
+        }
+
+        response = client.post("/api/v5/chart/birth-chart", json=payload)
+
+        assert response.status_code == 422
+        body = response.json()
+        error_messages = [str(error.get("msg", "")) for error in body.get("errors", [])]
+        assert any("language" in msg for msg in error_messages), f"Expected 'language' suggestion in {error_messages}"
+
 
 class TestValidRequestsStillWork:
     """Ensure valid requests without extra fields continue to work."""
