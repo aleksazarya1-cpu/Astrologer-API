@@ -249,7 +249,7 @@
         "p2_abs_pos": 247.60635959680081,
         "p2_name": "Mercury",
         "p2_owner": "Baseline Test London Solar Return",
-        "p2_speed": -0.6696529159271117
+        "p2_speed": -0.6696529152621605
       },
       {
         "aspect": "sextile",
@@ -283,7 +283,7 @@
         "p2_abs_pos": 125.98729126435862,
         "p2_name": "Mars",
         "p2_owner": "Baseline Test London Solar Return",
-        "p2_speed": -0.0708880520224999
+        "p2_speed": -0.07088805202249988
       },
       {
         "aspect": "opposition",
@@ -368,7 +368,7 @@
         "p2_abs_pos": 54.243018899299564,
         "p2_name": "Uranus",
         "p2_owner": "Baseline Test London Solar Return",
-        "p2_speed": -0.03601028945885321
+        "p2_speed": -0.03601028941480867
       },
       {
         "aspect": "trine",
@@ -425,10 +425,10 @@
         "aspect": "sextile",
         "aspect_degrees": 60,
         "aspect_movement": "Applying",
-        "diff": 57.66739011128857,
-        "orbit": 2.3326098887114313,
+        "diff": 57.66739011128789,
+        "orbit": 2.3326098887121134,
         "p1": 4,
-        "p1_abs_pos": 285.6438643334534,
+        "p1_abs_pos": 285.6438643334541,
         "p1_name": "Mars",
         "p1_owner": "Baseline Test London",
         "p1_speed": 0.0,
@@ -442,10 +442,10 @@
         "aspect": "quintile",
         "aspect_degrees": 72,
         "aspect_movement": "Applying",
-        "diff": 71.49216444874583,
-        "orbit": 0.5078355512541748,
+        "diff": 71.49216444874514,
+        "orbit": 0.5078355512548569,
         "p1": 4,
-        "p1_abs_pos": 285.6438643334534,
+        "p1_abs_pos": 285.6438643334541,
         "p1_name": "Mars",
         "p1_owner": "Baseline Test London",
         "p1_speed": 0.0,
@@ -459,10 +459,10 @@
         "aspect": "square",
         "aspect_degrees": 90,
         "aspect_movement": "Applying",
-        "diff": 266.49787449993863,
-        "orbit": 3.502125500061368,
+        "diff": 266.4978744999393,
+        "orbit": 3.5021255000606857,
         "p1": 4,
-        "p1_abs_pos": 285.6438643334534,
+        "p1_abs_pos": 285.6438643334541,
         "p1_name": "Mars",
         "p1_owner": "Baseline Test London",
         "p1_speed": 0.0,
@@ -476,10 +476,10 @@
         "aspect": "sextile",
         "aspect_degrees": 60,
         "aspect_movement": "Applying",
-        "diff": 63.843764569358086,
-        "orbit": 3.843764569358086,
+        "diff": 63.84376456935877,
+        "orbit": 3.8437645693587683,
         "p1": 4,
-        "p1_abs_pos": 285.6438643334534,
+        "p1_abs_pos": 285.6438643334541,
         "p1_name": "Mars",
         "p1_owner": "Baseline Test London",
         "p1_speed": 0.0,
@@ -493,10 +493,10 @@
         "aspect": "trine",
         "aspect_degrees": 120,
         "aspect_movement": "Applying",
-        "diff": 243.8437645693581,
-        "orbit": 3.843764569358086,
+        "diff": 243.84376456935877,
+        "orbit": 3.8437645693587683,
         "p1": 4,
-        "p1_abs_pos": 285.6438643334534,
+        "p1_abs_pos": 285.6438643334541,
         "p1_name": "Mars",
         "p1_owner": "Baseline Test London",
         "p1_speed": 0.0,
@@ -510,10 +510,10 @@
         "aspect": "square",
         "aspect_degrees": 90,
         "aspect_movement": "Separating",
-        "diff": 87.27809210571752,
-        "orbit": 2.721907894282481,
+        "diff": 87.2780921057182,
+        "orbit": 2.7219078942817987,
         "p1": 4,
-        "p1_abs_pos": 285.6438643334534,
+        "p1_abs_pos": 285.6438643334541,
         "p1_name": "Mars",
         "p1_owner": "Baseline Test London",
         "p1_speed": 0.0,
@@ -538,7 +538,7 @@
         "p2_abs_pos": 247.60635959680081,
         "p2_name": "Mercury",
         "p2_owner": "Baseline Test London Solar Return",
-        "p2_speed": -0.6696529159271117
+        "p2_speed": -0.6696529152621605
       },
       {
         "aspect": "trine",
@@ -572,7 +572,7 @@
         "p2_abs_pos": 125.98729126435862,
         "p2_name": "Mars",
         "p2_owner": "Baseline Test London Solar Return",
-        "p2_speed": -0.0708880520224999
+        "p2_speed": -0.07088805202249988
       },
       {
         "aspect": "trine",
@@ -657,7 +657,7 @@
         "p2_abs_pos": 247.60635959680081,
         "p2_name": "Mercury",
         "p2_owner": "Baseline Test London Solar Return",
-        "p2_speed": -0.6696529159271117
+        "p2_speed": -0.6696529152621605
       },
       {
         "aspect": "trine",
@@ -691,7 +691,7 @@
         "p2_abs_pos": 125.98729126435862,
         "p2_name": "Mars",
         "p2_owner": "Baseline Test London Solar Return",
-        "p2_speed": -0.0708880520224999
+        "p2_speed": -0.07088805202249988
       },
       {
         "aspect": "trine",
@@ -776,7 +776,7 @@
         "p2_abs_pos": 54.243018899299564,
         "p2_name": "Uranus",
         "p2_owner": "Baseline Test London Solar Return",
-        "p2_speed": -0.03601028945885321
+        "p2_speed": -0.03601028941480867
       },
       {
         "aspect": "trine",
@@ -1071,10 +1071,10 @@
         "aspect": "square",
         "aspect_degrees": 90,
         "aspect_movement": "Applying",
-        "diff": 94.37169686659536,
-        "orbit": 4.371696866595357,
+        "diff": 94.37169686703956,
+        "orbit": 4.37169686703956,
         "p1": 11,
-        "p1_abs_pos": 132.01286785975284,
+        "p1_abs_pos": 132.01286786019705,
         "p1_name": "True_North_Lunar_Node",
         "p1_owner": "Baseline Test London",
         "p1_speed": 0.0,
@@ -1088,10 +1088,10 @@
         "aspect": "trine",
         "aspect_degrees": 120,
         "aspect_movement": "Separating",
-        "diff": 115.59349173704797,
-        "orbit": 4.4065082629520305,
+        "diff": 115.59349173660377,
+        "orbit": 4.406508263396233,
         "p1": 11,
-        "p1_abs_pos": 132.01286785975284,
+        "p1_abs_pos": 132.01286786019705,
         "p1_name": "True_North_Lunar_Node",
         "p1_owner": "Baseline Test London",
         "p1_speed": 0.0,
@@ -1099,16 +1099,16 @@
         "p2_abs_pos": 247.60635959680081,
         "p2_name": "Mercury",
         "p2_owner": "Baseline Test London Solar Return",
-        "p2_speed": -0.6696529159271117
+        "p2_speed": -0.6696529152621605
       },
       {
         "aspect": "opposition",
         "aspect_degrees": 180,
         "aspect_movement": "Applying",
-        "diff": 173.6590705580874,
-        "orbit": 6.340929441912607,
+        "diff": 173.6590705576432,
+        "orbit": 6.34092944235681,
         "p1": 11,
-        "p1_abs_pos": 132.01286785975284,
+        "p1_abs_pos": 132.01286786019705,
         "p1_name": "True_North_Lunar_Node",
         "p1_owner": "Baseline Test London",
         "p1_speed": 0.0,
@@ -1122,10 +1122,10 @@
         "aspect": "conjunction",
         "aspect_degrees": 0,
         "aspect_movement": "Separating",
-        "diff": 6.025576595394227,
-        "orbit": 6.025576595394227,
+        "diff": 6.02557659583843,
+        "orbit": 6.02557659583843,
         "p1": 11,
-        "p1_abs_pos": 132.01286785975284,
+        "p1_abs_pos": 132.01286786019705,
         "p1_name": "True_North_Lunar_Node",
         "p1_owner": "Baseline Test London",
         "p1_speed": 0.0,
@@ -1133,16 +1133,16 @@
         "p2_abs_pos": 125.98729126435862,
         "p2_name": "Mars",
         "p2_owner": "Baseline Test London Solar Return",
-        "p2_speed": -0.0708880520224999
+        "p2_speed": -0.07088805202249988
       },
       {
         "aspect": "sextile",
         "aspect_degrees": 60,
         "aspect_movement": "Applying",
-        "diff": 56.343475704139564,
-        "orbit": 3.656524295860436,
+        "diff": 56.34347570458377,
+        "orbit": 3.656524295416233,
         "p1": 11,
-        "p1_abs_pos": 132.01286785975284,
+        "p1_abs_pos": 132.01286786019705,
         "p1_name": "True_North_Lunar_Node",
         "p1_owner": "Baseline Test London",
         "p1_speed": 0.0,
@@ -1156,10 +1156,10 @@
         "aspect": "trine",
         "aspect_degrees": 120,
         "aspect_movement": "Applying",
-        "diff": 112.86687802623808,
-        "orbit": 7.1331219737619165,
+        "diff": 112.86687802668229,
+        "orbit": 7.133121973317714,
         "p1": 11,
-        "p1_abs_pos": 132.01286785975284,
+        "p1_abs_pos": 132.01286786019705,
         "p1_name": "True_North_Lunar_Node",
         "p1_owner": "Baseline Test London",
         "p1_speed": 0.0,
@@ -1173,10 +1173,10 @@
         "aspect": "square",
         "aspect_degrees": 90,
         "aspect_movement": "Applying",
-        "diff": 89.78723190434246,
-        "orbit": 0.21276809565756594,
+        "diff": 89.78723190389826,
+        "orbit": 0.2127680961017404,
         "p1": 11,
-        "p1_abs_pos": 132.01286785975284,
+        "p1_abs_pos": 132.01286786019705,
         "p1_name": "True_North_Lunar_Node",
         "p1_owner": "Baseline Test London",
         "p1_speed": 0.0,
@@ -1190,10 +1190,10 @@
         "aspect": "square",
         "aspect_degrees": 90,
         "aspect_movement": "Applying",
-        "diff": 90.21276809565754,
-        "orbit": 0.21276809565753751,
+        "diff": 90.21276809610174,
+        "orbit": 0.2127680961017404,
         "p1": 11,
-        "p1_abs_pos": 132.01286785975284,
+        "p1_abs_pos": 132.01286786019705,
         "p1_name": "True_North_Lunar_Node",
         "p1_owner": "Baseline Test London",
         "p1_speed": 0.0,
@@ -1524,7 +1524,7 @@
         "p2_abs_pos": 54.243018899299564,
         "p2_name": "Uranus",
         "p2_owner": "Baseline Test London Solar Return",
-        "p2_speed": -0.03601028945885321
+        "p2_speed": -0.03601028941480867
       },
       {
         "aspect": "sextile",
@@ -1785,10 +1785,10 @@
         "aspect": "square",
         "aspect_degrees": 90,
         "aspect_movement": "Applying",
-        "diff": 274.3716968665954,
-        "orbit": 4.371696866595414,
+        "diff": 274.3716968670396,
+        "orbit": 4.371696867039589,
         "p1": 19,
-        "p1_abs_pos": 312.0128678597529,
+        "p1_abs_pos": 312.01286786019705,
         "p1_name": "True_South_Lunar_Node",
         "p1_owner": "Baseline Test London",
         "p1_speed": 0.0,
@@ -1802,10 +1802,10 @@
         "aspect": "sextile",
         "aspect_degrees": 60,
         "aspect_movement": "Separating",
-        "diff": 64.40650826295206,
-        "orbit": 4.406508262952059,
+        "diff": 64.40650826339623,
+        "orbit": 4.406508263396233,
         "p1": 19,
-        "p1_abs_pos": 312.0128678597529,
+        "p1_abs_pos": 312.01286786019705,
         "p1_name": "True_South_Lunar_Node",
         "p1_owner": "Baseline Test London",
         "p1_speed": 0.0,
@@ -1813,16 +1813,16 @@
         "p2_abs_pos": 247.60635959680081,
         "p2_name": "Mercury",
         "p2_owner": "Baseline Test London Solar Return",
-        "p2_speed": -0.6696529159271117
+        "p2_speed": -0.6696529152621605
       },
       {
         "aspect": "conjunction",
         "aspect_degrees": 0,
         "aspect_movement": "Applying",
-        "diff": 6.340929441912635,
-        "orbit": 6.340929441912635,
+        "diff": 6.34092944235681,
+        "orbit": 6.34092944235681,
         "p1": 19,
-        "p1_abs_pos": 312.0128678597529,
+        "p1_abs_pos": 312.01286786019705,
         "p1_name": "True_South_Lunar_Node",
         "p1_owner": "Baseline Test London",
         "p1_speed": 0.0,
@@ -1836,10 +1836,10 @@
         "aspect": "opposition",
         "aspect_degrees": 180,
         "aspect_movement": "Separating",
-        "diff": 186.02557659539426,
-        "orbit": 6.025576595394256,
+        "diff": 186.02557659583843,
+        "orbit": 6.02557659583843,
         "p1": 19,
-        "p1_abs_pos": 312.0128678597529,
+        "p1_abs_pos": 312.01286786019705,
         "p1_name": "True_South_Lunar_Node",
         "p1_owner": "Baseline Test London",
         "p1_speed": 0.0,
@@ -1847,16 +1847,16 @@
         "p2_abs_pos": 125.98729126435862,
         "p2_name": "Mars",
         "p2_owner": "Baseline Test London Solar Return",
-        "p2_speed": -0.0708880520224999
+        "p2_speed": -0.07088805202249988
       },
       {
         "aspect": "trine",
         "aspect_degrees": 120,
         "aspect_movement": "Applying",
-        "diff": 236.3434757041396,
-        "orbit": 3.6565242958604074,
+        "diff": 236.34347570458377,
+        "orbit": 3.656524295416233,
         "p1": 19,
-        "p1_abs_pos": 312.0128678597529,
+        "p1_abs_pos": 312.01286786019705,
         "p1_name": "True_South_Lunar_Node",
         "p1_owner": "Baseline Test London",
         "p1_speed": 0.0,
@@ -1870,10 +1870,10 @@
         "aspect": "square",
         "aspect_degrees": 90,
         "aspect_movement": "Applying",
-        "diff": 90.21276809565757,
-        "orbit": 0.21276809565756594,
+        "diff": 90.21276809610174,
+        "orbit": 0.2127680961017404,
         "p1": 19,
-        "p1_abs_pos": 312.0128678597529,
+        "p1_abs_pos": 312.01286786019705,
         "p1_name": "True_South_Lunar_Node",
         "p1_owner": "Baseline Test London",
         "p1_speed": 0.0,
@@ -1887,10 +1887,10 @@
         "aspect": "square",
         "aspect_degrees": 90,
         "aspect_movement": "Applying",
-        "diff": 270.21276809565757,
-        "orbit": 0.21276809565756594,
+        "diff": 270.21276809610174,
+        "orbit": 0.2127680961017404,
         "p1": 19,
-        "p1_abs_pos": 312.0128678597529,
+        "p1_abs_pos": 312.01286786019705,
         "p1_name": "True_South_Lunar_Node",
         "p1_owner": "Baseline Test London",
         "p1_speed": 0.0,
@@ -1904,10 +1904,10 @@
         "aspect": "trine",
         "aspect_degrees": 120,
         "aspect_movement": "Separating",
-        "diff": 113.647095632017,
-        "orbit": 6.352904367983001,
+        "diff": 113.64709563246117,
+        "orbit": 6.352904367538827,
         "p1": 19,
-        "p1_abs_pos": 312.0128678597529,
+        "p1_abs_pos": 312.01286786019705,
         "p1_name": "True_South_Lunar_Node",
         "p1_owner": "Baseline Test London",
         "p1_speed": 0.0,
@@ -2144,7 +2144,7 @@
       "juno": null,
       "jupiter": {
         "abs_pos": 187.58556593450416,
-        "declination": -1.881896569859605,
+        "declination": -1.8818965698596049,
         "element": "Air",
         "emoji": "♎️",
         "house": "Seventh_House",
@@ -2168,20 +2168,20 @@
       },
       "makemake": null,
       "mars": {
-        "abs_pos": 285.6438643334534,
-        "declination": -23.62969058731548,
+        "abs_pos": 285.6438643334541,
+        "declination": -23.62969058731539,
         "element": "Earth",
         "emoji": "♑️",
         "house": "Eleventh_House",
         "magnitude": null,
         "name": "Mars",
         "point_type": "AstrologicalPoint",
-        "position": 15.643864333453394,
+        "position": 15.643864333454076,
         "quality": "Cardinal",
         "retrograde": false,
         "sign": "Cap",
         "sign_num": 9,
-        "speed": 0.7735264863016935
+        "speed": 0.7735264828069655
       },
       "mean_lilith": {
         "abs_pos": 208.0336378548266,
@@ -2231,7 +2231,7 @@
         "retrograde": false,
         "sign": "Sag",
         "sign_num": 8,
-        "speed": 1.5415694107811642
+        "speed": 1.541569410770322
       },
       "minute": 12,
       "month": 12,
@@ -2249,7 +2249,7 @@
         "retrograde": false,
         "sign": "Aqu",
         "sign_num": 10,
-        "speed": 13.274680767930736
+        "speed": 13.274680768098401
       },
       "name": "Baseline Test London",
       "nation": "GB",
@@ -2307,7 +2307,7 @@
         "retrograde": false,
         "sign": "Lib",
         "sign_num": 6,
-        "speed": 0.025467846461915758
+        "speed": 0.02546784599573132
       },
       "pollux": null,
       "procyon": null,
@@ -2379,7 +2379,7 @@
         "retrograde": null,
         "sign": "Leo",
         "sign_num": 4,
-        "speed": 459.01108902453984
+        "speed": 459.01108902453996
       },
       "spica": null,
       "sun": {
@@ -2432,36 +2432,36 @@
       },
       "true_lilith": null,
       "true_north_lunar_node": {
-        "abs_pos": 132.01286785975284,
-        "declination": 17.19068900039611,
+        "abs_pos": 132.01286786019705,
+        "declination": 17.190689000272318,
         "element": "Fire",
         "emoji": "♌️",
         "house": "Sixth_House",
         "magnitude": null,
         "name": "True_North_Lunar_Node",
         "point_type": "AstrologicalPoint",
-        "position": 12.012867859752845,
+        "position": 12.012867860197048,
         "quality": "Fixed",
         "retrograde": false,
         "sign": "Leo",
         "sign_num": 4,
-        "speed": 0.010753424759832634
+        "speed": 0.010753425036203718
       },
       "true_south_lunar_node": {
-        "abs_pos": 312.0128678597529,
-        "declination": -17.19068900039611,
+        "abs_pos": 312.01286786019705,
+        "declination": -17.190689000272318,
         "element": "Air",
         "emoji": "♒️",
         "house": "Twelfth_House",
         "magnitude": null,
         "name": "True_South_Lunar_Node",
         "point_type": "AstrologicalPoint",
-        "position": 12.012867859752873,
+        "position": 12.012867860197048,
         "quality": "Fixed",
         "retrograde": false,
         "sign": "Aqu",
         "sign_num": 10,
-        "speed": -0.010753424759832634
+        "speed": -0.010753425036203718
       },
       "twelfth_house": {
         "abs_pos": 304.85660859424513,
@@ -2477,7 +2477,7 @@
         "retrograde": null,
         "sign": "Aqu",
         "sign_num": 10,
-        "speed": 459.01108902453984
+        "speed": 459.01108902453996
       },
       "tz_str": "Europe/London",
       "uranus": {
@@ -2494,12 +2494,12 @@
         "retrograde": false,
         "sign": "Sco",
         "sign_num": 7,
-        "speed": 0.05834707517879185
+        "speed": 0.05834707517810963
       },
       "vega": null,
       "venus": {
         "abs_pos": 232.83632885220607,
-        "declination": -16.998146957047016,
+        "declination": -16.998146957047013,
         "element": "Water",
         "emoji": "♏️",
         "house": "Eighth_House",
@@ -2511,7 +2511,7 @@
         "retrograde": false,
         "sign": "Sco",
         "sign_num": 7,
-        "speed": 1.2434562677098386
+        "speed": 1.2434562677098389
       },
       "vertex": null,
       "vesta": null,
@@ -2699,7 +2699,7 @@
           "projected_house_owner_name": "Baseline Test London Solar Return"
         },
         {
-          "point_degree": 15.643864333453394,
+          "point_degree": 15.643864333454076,
           "point_name": "Mars",
           "point_owner_house_name": "Eleventh_House",
           "point_owner_house_number": 11,
@@ -2765,7 +2765,7 @@
           "projected_house_owner_name": "Baseline Test London Solar Return"
         },
         {
-          "point_degree": 12.012867859752845,
+          "point_degree": 12.012867860197048,
           "point_name": "True_North_Lunar_Node",
           "point_owner_house_name": "Sixth_House",
           "point_owner_house_number": 6,
@@ -2776,7 +2776,7 @@
           "projected_house_owner_name": "Baseline Test London Solar Return"
         },
         {
-          "point_degree": 12.012867859752873,
+          "point_degree": 12.012867860197048,
           "point_name": "True_South_Lunar_Node",
           "point_owner_house_name": "Twelfth_House",
           "point_owner_house_number": 12,
@@ -3448,7 +3448,7 @@
         "retrograde": true,
         "sign": "Leo",
         "sign_num": 4,
-        "speed": -0.0708880520224999
+        "speed": -0.07088805202249988
       },
       "mean_lilith": {
         "abs_pos": 198.36577222773587,
@@ -3486,7 +3486,7 @@
       },
       "mercury": {
         "abs_pos": 247.60635959680081,
-        "declination": -18.9085281704374,
+        "declination": -18.908528170437396,
         "element": "Fire",
         "emoji": "♐️",
         "house": "First_House",
@@ -3498,7 +3498,7 @@
         "retrograde": true,
         "sign": "Sag",
         "sign_num": 8,
-        "speed": -0.6696529159271117
+        "speed": -0.6696529152621605
       },
       "moon": {
         "abs_pos": 37.64117099315748,
@@ -3760,7 +3760,7 @@
         "retrograde": true,
         "sign": "Tau",
         "sign_num": 1,
-        "speed": -0.03601028945885321
+        "speed": -0.03601028941480867
       },
       "vega": null,
       "venus": {

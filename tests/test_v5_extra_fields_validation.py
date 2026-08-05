@@ -207,3 +207,36 @@ class TestExtraFieldsInDifferentModels:
         response = client.post("/api/v5/chart-data/birth-chart", json=payload)
 
         assert response.status_code == 422
+
+
+class TestFuzzyMatchingExtraFields:
+    """Test that spelling mistakes or unknown options trigger helpful suggestions with fuzzy matching."""
+
+    def test_fuzzy_matching_extra_fields(self, client: TestClient) -> None:
+        """Sending payload with 'zodac' and 'themee' should suggest 'zodiac_type' and 'theme' respectively."""
+        # 1. Test subject context ('zodac' -> 'zodiac_type')
+        subject_with_zodac = deepcopy(VALID_SUBJECT)
+        subject_with_zodac["zodac"] = "Tropical"
+        payload_zodac = {"subject": subject_with_zodac}
+
+        response_zodac = client.post("/api/v5/subject", json=payload_zodac)
+        assert response_zodac.status_code == 422
+        body_zodac = response_zodac.json()
+        assert body_zodac["status"] == "ERROR"
+
+        error_msgs_zodac = [str(error.get("msg", "")) for error in body_zodac.get("errors", [])]
+        assert any("zodiac_type" in msg for msg in error_msgs_zodac), f"Expected 'zodiac_type' suggestion in {error_msgs_zodac}"
+
+        # 2. Test root level context ('themee' -> 'theme')
+        payload_themee = {
+            "subject": deepcopy(VALID_SUBJECT),
+            "themee": "dark"
+        }
+
+        response_themee = client.post("/api/v5/chart/birth-chart", json=payload_themee)
+        assert response_themee.status_code == 422
+        body_themee = response_themee.json()
+        assert body_themee["status"] == "ERROR"
+
+        error_msgs_themee = [str(error.get("msg", "")) for error in body_themee.get("errors", [])]
+        assert any("theme" in msg for msg in error_msgs_themee), f"Expected 'theme' suggestion in {error_msgs_themee}"
