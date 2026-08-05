@@ -1,0 +1,3 @@
+## 2026-08-05 - Intelligent Input Validation Suggestions for REST APIs
+**Learning:** For a developer-facing REST API, the JSON input validation error messages represent the primary "user interface". If a developer makes a typo or uses an unrecognized field, returning a generic "extra fields not permitted" error forces them to leave their terminal/code and look up the schema docs. Enriched errors with smart fuzzy matched suggestions from dynamically extracted schema fields dramatically reduce developer friction and enhance the overall "micro-UX/DX" of integrating with the API.
+**Action:** Always extract valid schema fields dynamically and use fuzzy-matching string algorithms (like `difflib`) to suggest corrections for unauthorized or unexpected request parameters.
