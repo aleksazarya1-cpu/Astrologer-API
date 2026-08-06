@@ -59,10 +59,10 @@
         "p1_owner": "Baseline Test London Lunar Return",
         "p1_speed": 1.019190640281081,
         "p2": 7,
-        "p2_abs_pos": 49.172953667613804,
+        "p2_abs_pos": 49.17295366761381,
         "p2_name": "Uranus",
         "p2_owner": "Baseline Test London Lunar Return",
-        "p2_speed": -0.012042864480031668
+        "p2_speed": -0.012042864519078688
       },
       {
         "aspect": "sextile",
@@ -96,41 +96,41 @@
         "p2_abs_pos": 299.75070811423205,
         "p2_name": "Pluto",
         "p2_owner": "Baseline Test London Lunar Return",
-        "p2_speed": 0.03235804992758537
+        "p2_speed": 0.03235804992758536
       },
       {
         "aspect": "square",
         "aspect_degrees": 90,
         "aspect_movement": "Separating",
-        "diff": 272.77763439854164,
-        "orbit": 2.777634398541636,
+        "diff": 272.7776343987745,
+        "orbit": 2.7776343987745236,
         "p1": 0,
         "p1_abs_pos": 292.64049907475805,
         "p1_name": "Sun",
         "p1_owner": "Baseline Test London Lunar Return",
         "p1_speed": 1.019190640281081,
         "p2": 11,
-        "p2_abs_pos": 19.862864676216393,
+        "p2_abs_pos": 19.862864675983545,
         "p2_name": "True_North_Lunar_Node",
         "p2_owner": "Baseline Test London Lunar Return",
-        "p2_speed": -0.16234673260763471
+        "p2_speed": -0.1623467349642799
       },
       {
         "aspect": "square",
         "aspect_degrees": 90,
         "aspect_movement": "Separating",
-        "diff": 92.77763439854166,
-        "orbit": 2.7776343985416645,
+        "diff": 92.77763439877452,
+        "orbit": 2.7776343987745236,
         "p1": 0,
         "p1_abs_pos": 292.64049907475805,
         "p1_name": "Sun",
         "p1_owner": "Baseline Test London Lunar Return",
         "p1_speed": 1.019190640281081,
         "p2": 19,
-        "p2_abs_pos": 199.8628646762164,
+        "p2_abs_pos": 199.86286467598353,
         "p2_name": "True_South_Lunar_Node",
         "p2_owner": "Baseline Test London Lunar Return",
-        "p2_speed": 0.16234673260763471
+        "p2_speed": 0.1623467349642799
       },
       {
         "aspect": "sextile",
@@ -142,7 +142,7 @@
         "p1_abs_pos": 318.37721213558865,
         "p1_name": "Moon",
         "p1_owner": "Baseline Test London Lunar Return",
-        "p1_speed": 14.87743757452756,
+        "p1_speed": 14.877437574665164,
         "p2": 3,
         "p2_abs_pos": 257.7112089549043,
         "p2_name": "Venus",
@@ -159,29 +159,29 @@
         "p1_abs_pos": 318.37721213558865,
         "p1_name": "Moon",
         "p1_owner": "Baseline Test London Lunar Return",
-        "p1_speed": 14.87743757452756,
+        "p1_speed": 14.877437574665164,
         "p2": 7,
-        "p2_abs_pos": 49.172953667613804,
+        "p2_abs_pos": 49.17295366761381,
         "p2_name": "Uranus",
         "p2_owner": "Baseline Test London Lunar Return",
-        "p2_speed": -0.012042864480031668
+        "p2_speed": -0.012042864519078688
       },
       {
         "aspect": "sextile",
         "aspect_degrees": 60,
         "aspect_movement": "Applying",
-        "diff": 298.51434745937223,
-        "orbit": 1.4856525406277683,
+        "diff": 298.5143474596051,
+        "orbit": 1.4856525403948808,
         "p1": 1,
         "p1_abs_pos": 318.37721213558865,
         "p1_name": "Moon",
         "p1_owner": "Baseline Test London Lunar Return",
-        "p1_speed": 14.87743757452756,
+        "p1_speed": 14.877437574665164,
         "p2": 11,
-        "p2_abs_pos": 19.862864676216393,
+        "p2_abs_pos": 19.862864675983545,
         "p2_name": "True_North_Lunar_Node",
         "p2_owner": "Baseline Test London Lunar Return",
-        "p2_speed": -0.16234673260763471
+        "p2_speed": -0.1623467349642799
       },
       {
         "aspect": "sextile",
@@ -193,29 +193,29 @@
         "p1_abs_pos": 318.37721213558865,
         "p1_name": "Moon",
         "p1_owner": "Baseline Test London Lunar Return",
-        "p1_speed": 14.87743757452756,
+        "p1_speed": 14.877437574665164,
         "p2": 12,
         "p2_abs_pos": 15.588544373655454,
         "p2_name": "Chiron",
         "p2_owner": "Baseline Test London Lunar Return",
-        "p2_speed": 0.015843761063732333
+        "p2_speed": 0.01584376106008993
       },
       {
         "aspect": "trine",
         "aspect_degrees": 120,
         "aspect_movement": "Applying",
-        "diff": 118.51434745937226,
-        "orbit": 1.4856525406277399,
+        "diff": 118.51434745960512,
+        "orbit": 1.4856525403948808,
         "p1": 1,
         "p1_abs_pos": 318.37721213558865,
         "p1_name": "Moon",
         "p1_owner": "Baseline Test London Lunar Return",
-        "p1_speed": 14.87743757452756,
+        "p1_speed": 14.877437574665164,
         "p2": 19,
-        "p2_abs_pos": 199.8628646762164,
+        "p2_abs_pos": 199.86286467598353,
         "p2_name": "True_South_Lunar_Node",
         "p2_owner": "Baseline Test London Lunar Return",
-        "p2_speed": 0.16234673260763471
+        "p2_speed": 0.1623467349642799
       },
       {
         "aspect": "conjunction",
@@ -238,18 +238,18 @@
         "aspect": "trine",
         "aspect_degrees": 120,
         "aspect_movement": "Applying",
-        "diff": 233.3126177141026,
-        "orbit": 6.6873822858973995,
+        "diff": 233.31261771410016,
+        "orbit": 6.687382285899844,
         "p1": 2,
         "p1_abs_pos": 269.19643819317116,
         "p1_name": "Mercury",
         "p1_owner": "Baseline Test London Lunar Return",
         "p1_speed": 1.0465495006197565,
         "p2": 5,
-        "p2_abs_pos": 35.883820479068575,
+        "p2_abs_pos": 35.88382047907099,
         "p2_name": "Jupiter",
         "p2_owner": "Baseline Test London Lunar Return",
-        "p2_speed": 0.045421777460313506
+        "p2_speed": 0.04542177836332162
       },
       {
         "aspect": "sextile",
@@ -289,18 +289,18 @@
         "aspect": "trine",
         "aspect_degrees": 120,
         "aspect_movement": "Applying",
-        "diff": 237.8483442786879,
-        "orbit": 2.151655721312096,
+        "diff": 237.84834427892076,
+        "orbit": 2.151655721079237,
         "p1": 3,
         "p1_abs_pos": 257.7112089549043,
         "p1_name": "Venus",
         "p1_owner": "Baseline Test London Lunar Return",
         "p1_speed": 1.2257222649427304,
         "p2": 11,
-        "p2_abs_pos": 19.862864676216393,
+        "p2_abs_pos": 19.862864675983545,
         "p2_name": "True_North_Lunar_Node",
         "p2_owner": "Baseline Test London Lunar Return",
-        "p2_speed": -0.16234673260763471
+        "p2_speed": -0.1623467349642799
       },
       {
         "aspect": "trine",
@@ -317,41 +317,41 @@
         "p2_abs_pos": 15.588544373655454,
         "p2_name": "Chiron",
         "p2_owner": "Baseline Test London Lunar Return",
-        "p2_speed": 0.015843761063732333
+        "p2_speed": 0.01584376106008993
       },
       {
         "aspect": "sextile",
         "aspect_degrees": 60,
         "aspect_movement": "Applying",
-        "diff": 57.848344278687904,
-        "orbit": 2.151655721312096,
+        "diff": 57.84834427892076,
+        "orbit": 2.151655721079237,
         "p1": 3,
         "p1_abs_pos": 257.7112089549043,
         "p1_name": "Venus",
         "p1_owner": "Baseline Test London Lunar Return",
         "p1_speed": 1.2257222649427304,
         "p2": 19,
-        "p2_abs_pos": 199.8628646762164,
+        "p2_abs_pos": 199.86286467598353,
         "p2_name": "True_South_Lunar_Node",
         "p2_owner": "Baseline Test London Lunar Return",
-        "p2_speed": 0.16234673260763471
+        "p2_speed": 0.1623467349642799
       },
       {
         "aspect": "trine",
         "aspect_degrees": 120,
         "aspect_movement": "Separating",
-        "diff": 240.64745207993036,
-        "orbit": 0.6474520799303605,
+        "diff": 240.64745207992792,
+        "orbit": 0.6474520799279162,
         "p1": 4,
         "p1_abs_pos": 276.5312725589989,
         "p1_name": "Mars",
         "p1_owner": "Baseline Test London Lunar Return",
         "p1_speed": 0.750397237570537,
         "p2": 5,
-        "p2_abs_pos": 35.883820479068575,
+        "p2_abs_pos": 35.88382047907099,
         "p2_name": "Jupiter",
         "p2_owner": "Baseline Test London Lunar Return",
-        "p2_speed": 0.045421777460313506
+        "p2_speed": 0.04542177836332162
       },
       {
         "aspect": "sextile",
@@ -391,13 +391,13 @@
         "aspect": "sextile",
         "aspect_degrees": 60,
         "aspect_movement": "Applying",
-        "diff": 298.53514674635545,
-        "orbit": 1.4648532536445487,
+        "diff": 298.535146746353,
+        "orbit": 1.464853253646993,
         "p1": 5,
-        "p1_abs_pos": 35.883820479068575,
+        "p1_abs_pos": 35.88382047907099,
         "p1_name": "Jupiter",
         "p1_owner": "Baseline Test London Lunar Return",
-        "p1_speed": 0.045421777460313506,
+        "p1_speed": 0.04542177836332162,
         "p2": 6,
         "p2_abs_pos": 334.418967225424,
         "p2_name": "Saturn",
@@ -408,13 +408,13 @@
         "aspect": "square",
         "aspect_degrees": 90,
         "aspect_movement": "Applying",
-        "diff": 268.8273850390716,
-        "orbit": 1.1726149609283993,
+        "diff": 268.82738503906916,
+        "orbit": 1.1726149609308436,
         "p1": 5,
-        "p1_abs_pos": 35.883820479068575,
+        "p1_abs_pos": 35.88382047907099,
         "p1_name": "Jupiter",
         "p1_owner": "Baseline Test London Lunar Return",
-        "p1_speed": 0.045421777460313506,
+        "p1_speed": 0.04542177836332162,
         "p2": 13,
         "p2_abs_pos": 304.71120551814016,
         "p2_name": "Ascendant",
@@ -425,13 +425,13 @@
         "aspect": "square",
         "aspect_degrees": 90,
         "aspect_movement": "Applying",
-        "diff": 88.82738503907159,
-        "orbit": 1.1726149609283993,
+        "diff": 88.82738503906917,
+        "orbit": 1.1726149609308436,
         "p1": 5,
-        "p1_abs_pos": 35.883820479068575,
+        "p1_abs_pos": 35.88382047907099,
         "p1_name": "Jupiter",
         "p1_owner": "Baseline Test London Lunar Return",
-        "p1_speed": 0.045421777460313506,
+        "p1_speed": 0.04542177836332162,
         "p2": 15,
         "p2_abs_pos": 124.71120551814016,
         "p2_name": "Descendant",
@@ -442,13 +442,13 @@
         "aspect": "trine",
         "aspect_degrees": 120,
         "aspect_movement": "Separating",
-        "diff": 125.46551324616637,
-        "orbit": 5.465513246166381,
+        "diff": 125.46551324616395,
+        "orbit": 5.465513246163937,
         "p1": 5,
-        "p1_abs_pos": 35.883820479068575,
+        "p1_abs_pos": 35.88382047907099,
         "p1_name": "Jupiter",
         "p1_owner": "Baseline Test London Lunar Return",
-        "p1_speed": 0.045421777460313506,
+        "p1_speed": 0.04542177836332162,
         "p2": 17,
         "p2_abs_pos": 161.34933372523494,
         "p2_name": "Mean_Lilith",
@@ -470,7 +470,7 @@
         "p2_abs_pos": 244.77375169198405,
         "p2_name": "Medium_Coeli",
         "p2_owner": "Baseline Test London Lunar Return",
-        "p2_speed": 342.5071758265397
+        "p2_speed": 342.50717582653965
       },
       {
         "aspect": "square",
@@ -487,7 +487,7 @@
         "p2_abs_pos": 64.77375169198405,
         "p2_name": "Imum_Coeli",
         "p2_owner": "Baseline Test London Lunar Return",
-        "p2_speed": 342.5071758265397
+        "p2_speed": 342.50717582653965
       },
       {
         "aspect": "opposition",
@@ -510,13 +510,13 @@
         "aspect": "trine",
         "aspect_degrees": 120,
         "aspect_movement": "Applying",
-        "diff": 112.17638005762115,
+        "diff": 112.17638005762113,
         "orbit": 7.823619942378855,
         "p1": 7,
-        "p1_abs_pos": 49.172953667613804,
+        "p1_abs_pos": 49.17295366761381,
         "p1_name": "Uranus",
         "p1_owner": "Baseline Test London Lunar Return",
-        "p1_speed": -0.012042864480031668,
+        "p1_speed": -0.012042864519078688,
         "p2": 17,
         "p2_abs_pos": 161.34933372523494,
         "p2_name": "Mean_Lilith",
@@ -538,7 +538,7 @@
         "p2_abs_pos": 299.75070811423205,
         "p2_name": "Pluto",
         "p2_owner": "Baseline Test London Lunar Return",
-        "p2_speed": 0.03235804992758537
+        "p2_speed": 0.03235804992758536
       },
       {
         "aspect": "conjunction",
@@ -550,7 +550,7 @@
         "p1_abs_pos": 299.75070811423205,
         "p1_name": "Pluto",
         "p1_owner": "Baseline Test London Lunar Return",
-        "p1_speed": 0.03235804992758537,
+        "p1_speed": 0.03235804992758536,
         "p2": 13,
         "p2_abs_pos": 304.71120551814016,
         "p2_name": "Ascendant",
@@ -567,12 +567,12 @@
         "p1_abs_pos": 299.75070811423205,
         "p1_name": "Pluto",
         "p1_owner": "Baseline Test London Lunar Return",
-        "p1_speed": 0.03235804992758537,
+        "p1_speed": 0.03235804992758536,
         "p2": 14,
         "p2_abs_pos": 244.77375169198405,
         "p2_name": "Medium_Coeli",
         "p2_owner": "Baseline Test London Lunar Return",
-        "p2_speed": 342.5071758265397
+        "p2_speed": 342.50717582653965
       },
       {
         "aspect": "opposition",
@@ -584,7 +584,7 @@
         "p1_abs_pos": 299.75070811423205,
         "p1_name": "Pluto",
         "p1_owner": "Baseline Test London Lunar Return",
-        "p1_speed": 0.03235804992758537,
+        "p1_speed": 0.03235804992758536,
         "p2": 15,
         "p2_abs_pos": 124.71120551814016,
         "p2_name": "Descendant",
@@ -601,46 +601,46 @@
         "p1_abs_pos": 299.75070811423205,
         "p1_name": "Pluto",
         "p1_owner": "Baseline Test London Lunar Return",
-        "p1_speed": 0.03235804992758537,
+        "p1_speed": 0.03235804992758536,
         "p2": 16,
         "p2_abs_pos": 64.77375169198405,
         "p2_name": "Imum_Coeli",
         "p2_owner": "Baseline Test London Lunar Return",
-        "p2_speed": 342.5071758265397
+        "p2_speed": 342.50717582653965
       },
       {
         "aspect": "conjunction",
         "aspect_degrees": 0,
         "aspect_movement": "Applying",
-        "diff": 4.274320302560939,
-        "orbit": 4.274320302560939,
+        "diff": 4.274320302328091,
+        "orbit": 4.274320302328091,
         "p1": 11,
-        "p1_abs_pos": 19.862864676216393,
+        "p1_abs_pos": 19.862864675983545,
         "p1_name": "True_North_Lunar_Node",
         "p1_owner": "Baseline Test London Lunar Return",
-        "p1_speed": -0.16234673260763471,
+        "p1_speed": -0.1623467349642799,
         "p2": 12,
         "p2_abs_pos": 15.588544373655454,
         "p2_name": "Chiron",
         "p2_owner": "Baseline Test London Lunar Return",
-        "p2_speed": 0.015843761063732333
+        "p2_speed": 0.01584376106008993
       },
       {
         "aspect": "opposition",
         "aspect_degrees": 180,
         "aspect_movement": "Separating",
-        "diff": 184.27432030256094,
-        "orbit": 4.2743203025609375,
+        "diff": 184.27432030232808,
+        "orbit": 4.2743203023280785,
         "p1": 12,
         "p1_abs_pos": 15.588544373655454,
         "p1_name": "Chiron",
         "p1_owner": "Baseline Test London Lunar Return",
-        "p1_speed": 0.015843761063732333,
+        "p1_speed": 0.01584376106008993,
         "p2": 19,
-        "p2_abs_pos": 199.8628646762164,
+        "p2_abs_pos": 199.86286467598353,
         "p2_name": "True_South_Lunar_Node",
         "p2_owner": "Baseline Test London Lunar Return",
-        "p2_speed": 0.16234673260763471
+        "p2_speed": 0.1623467349642799
       },
       {
         "aspect": "sextile",
@@ -657,7 +657,7 @@
         "p2_abs_pos": 244.77375169198405,
         "p2_name": "Medium_Coeli",
         "p2_owner": "Baseline Test London Lunar Return",
-        "p2_speed": 342.5071758265397
+        "p2_speed": 342.50717582653965
       },
       {
         "aspect": "trine",
@@ -674,7 +674,7 @@
         "p2_abs_pos": 64.77375169198405,
         "p2_name": "Imum_Coeli",
         "p2_owner": "Baseline Test London Lunar Return",
-        "p2_speed": 342.5071758265397
+        "p2_speed": 342.50717582653965
       },
       {
         "aspect": "trine",
@@ -686,7 +686,7 @@
         "p1_abs_pos": 244.77375169198405,
         "p1_name": "Medium_Coeli",
         "p1_owner": "Baseline Test London Lunar Return",
-        "p1_speed": 342.5071758265397,
+        "p1_speed": 342.50717582653965,
         "p2": 15,
         "p2_abs_pos": 124.71120551814016,
         "p2_name": "Descendant",
@@ -708,7 +708,7 @@
         "p2_abs_pos": 64.77375169198405,
         "p2_name": "Imum_Coeli",
         "p2_owner": "Baseline Test London Lunar Return",
-        "p2_speed": 342.5071758265397
+        "p2_speed": 342.50717582653965
       }
     ],
     "chart_type": "SingleReturnChart",
@@ -797,7 +797,7 @@
         "retrograde": false,
         "sign": "Ari",
         "sign_num": 0,
-        "speed": 0.015843761063732333
+        "speed": 0.01584376106008993
       },
       "city": "London",
       "day_of_week": "Saturday",
@@ -900,7 +900,7 @@
         "retrograde": null,
         "sign": "Gem",
         "sign_num": 2,
-        "speed": 342.5071758265397
+        "speed": 342.50717582653965
       },
       "haumea": null,
       "houses_names_list": [
@@ -933,7 +933,7 @@
         "retrograde": false,
         "sign": "Gem",
         "sign_num": 2,
-        "speed": 342.5071758265397
+        "speed": 342.50717582653965
       },
       "iso_formatted_local_datetime": "2024-01-13T08:41:56+00:00",
       "iso_formatted_utc_datetime": "2024-01-13T08:41:56+00:00",
@@ -941,20 +941,20 @@
       "julian_day": 2460322.862453704,
       "juno": null,
       "jupiter": {
-        "abs_pos": 35.883820479068575,
-        "declination": 12.422991352478785,
+        "abs_pos": 35.88382047907099,
+        "declination": 12.42299135247915,
         "element": "Earth",
         "emoji": "♉️",
         "house": "Second_House",
         "magnitude": null,
         "name": "Jupiter",
         "point_type": "AstrologicalPoint",
-        "position": 5.883820479068575,
+        "position": 5.883820479070991,
         "quality": "Fixed",
         "retrograde": false,
         "sign": "Tau",
         "sign_num": 1,
-        "speed": 0.045421777460313506
+        "speed": 0.04542177836332162
       },
       "lat": 51.4825766,
       "lng": 1e-06,
@@ -1013,7 +1013,7 @@
         "retrograde": false,
         "sign": "Sag",
         "sign_num": 8,
-        "speed": 342.5071758265397
+        "speed": 342.50717582653965
       },
       "mercury": {
         "abs_pos": 269.19643819317116,
@@ -1045,7 +1045,7 @@
         "retrograde": false,
         "sign": "Aqu",
         "sign_num": 10,
-        "speed": 14.87743757452756
+        "speed": 14.877437574665164
       },
       "name": "Baseline Test London Lunar Return",
       "nation": "GB",
@@ -1103,7 +1103,7 @@
         "retrograde": false,
         "sign": "Cap",
         "sign_num": 9,
-        "speed": 0.03235804992758537
+        "speed": 0.03235804992758536
       },
       "pollux": null,
       "procyon": null,
@@ -1209,7 +1209,7 @@
         "retrograde": null,
         "sign": "Sag",
         "sign_num": 8,
-        "speed": 342.5071758265397
+        "speed": 342.50717582653965
       },
       "third_house": {
         "abs_pos": 42.03029212466281,
@@ -1229,36 +1229,36 @@
       },
       "true_lilith": null,
       "true_north_lunar_node": {
-        "abs_pos": 19.862864676216393,
-        "declination": 7.7671808014249235,
+        "abs_pos": 19.862864675983545,
+        "declination": 7.767180801337008,
         "element": "Fire",
         "emoji": "♈️",
         "house": "Second_House",
         "magnitude": null,
         "name": "True_North_Lunar_Node",
         "point_type": "AstrologicalPoint",
-        "position": 19.862864676216393,
+        "position": 19.862864675983545,
         "quality": "Cardinal",
         "retrograde": true,
         "sign": "Ari",
         "sign_num": 0,
-        "speed": -0.16234673260763471
+        "speed": -0.1623467349642799
       },
       "true_south_lunar_node": {
-        "abs_pos": 199.8628646762164,
-        "declination": -7.7671808014249235,
+        "abs_pos": 199.86286467598353,
+        "declination": -7.767180801337008,
         "element": "Air",
         "emoji": "♎️",
         "house": "Eighth_House",
         "magnitude": null,
         "name": "True_South_Lunar_Node",
         "point_type": "AstrologicalPoint",
-        "position": 19.86286467621639,
+        "position": 19.86286467598353,
         "quality": "Cardinal",
         "retrograde": true,
         "sign": "Lib",
         "sign_num": 6,
-        "speed": 0.16234673260763471
+        "speed": 0.1623467349642799
       },
       "twelfth_house": {
         "abs_pos": 280.385321446899,
@@ -1278,7 +1278,7 @@
       },
       "tz_str": "Europe/London",
       "uranus": {
-        "abs_pos": 49.172953667613804,
+        "abs_pos": 49.17295366761381,
         "declination": 17.22651988344245,
         "element": "Earth",
         "emoji": "♉️",
@@ -1286,12 +1286,12 @@
         "magnitude": null,
         "name": "Uranus",
         "point_type": "AstrologicalPoint",
-        "position": 19.172953667613804,
+        "position": 19.17295366761381,
         "quality": "Fixed",
         "retrograde": true,
         "sign": "Tau",
         "sign_num": 1,
-        "speed": -0.012042864480031668
+        "speed": -0.012042864519078688
       },
       "vega": null,
       "venus": {

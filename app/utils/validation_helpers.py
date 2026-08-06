@@ -7,6 +7,7 @@ send incorrect field names in their requests.
 
 from __future__ import annotations
 
+import difflib
 from typing import Any
 
 # Mapping of common incorrect field names to their correct alternatives
@@ -54,6 +55,44 @@ def get_field_correction(field_name: str) -> str | None:
     return FIELD_CORRECTIONS.get(normalized)
 
 
+def get_candidate_fields(location: list[Any]) -> set[str]:
+    """
+    Dynamically extract valid fields from Pydantic models in app/types/request_models.py
+    based on the error location.
+    """
+    try:
+        from app.types import request_models
+        from pydantic import BaseModel
+    except ImportError:
+        return set()
+
+    # Identify parent if there's one
+    parent = None
+    if len(location) >= 2:
+        parent = str(location[-2]).lower()
+
+    if parent in ("subject", "first_subject", "second_subject"):
+        model_class = getattr(request_models, "SubjectModel", None)
+        if model_class and issubclass(model_class, BaseModel):
+            return set(model_class.model_fields.keys())
+    elif parent == "transit_subject":
+        model_class = getattr(request_models, "TransitSubjectModel", None)
+        if model_class and issubclass(model_class, BaseModel):
+            return set(model_class.model_fields.keys())
+    elif parent == "return_location":
+        model_class = getattr(request_models, "ReturnLocationModel", None)
+        if model_class and issubclass(model_class, BaseModel):
+            return set(model_class.model_fields.keys())
+
+    # Fallback / root: collect all valid fields across all BaseModel classes in request_models
+    all_fields = set()
+    import inspect
+    for _, obj in inspect.getmembers(request_models, inspect.isclass):
+        if issubclass(obj, BaseModel) and obj is not BaseModel:
+            all_fields.update(obj.model_fields.keys())
+    return all_fields
+
+
 def format_extra_field_error(field_name: str, location: list[Any]) -> str:
     """
     Format an error message for an extra field, including correction if available.
@@ -69,5 +108,17 @@ def format_extra_field_error(field_name: str, location: list[Any]) -> str:
     location_str = ".".join(str(loc) for loc in location if loc != "body")
 
     if correction:
-        return f"Extra field '{field_name}' is not allowed in '{location_str}'. " f"Did you mean '{correction}'?"
+        return f"Extra field '{field_name}' is not allowed in '{location_str}'. Did you mean '{correction}'?"
+
+    # Fallback to dynamic fuzzy matching using difflib
+    candidates = get_candidate_fields(location)
+    normalized_candidates = {c.lower(): c for c in candidates}
+    normalized_field = field_name.lower().strip()
+
+    matches = difflib.get_close_matches(normalized_field, list(normalized_candidates.keys()), n=1, cutoff=0.6)
+    if matches:
+        suggestion = normalized_candidates[matches[0]]
+        if suggestion.lower() != normalized_field:
+            return f"Extra field '{field_name}' is not allowed in '{location_str}'. Did you mean '{suggestion}'?"
+
     return f"Extra field '{field_name}' is not allowed in '{location_str}'."
