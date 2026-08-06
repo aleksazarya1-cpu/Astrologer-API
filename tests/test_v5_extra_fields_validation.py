@@ -207,3 +207,48 @@ class TestExtraFieldsInDifferentModels:
         response = client.post("/api/v5/chart-data/birth-chart", json=payload)
 
         assert response.status_code == 422
+
+
+class TestFuzzyFieldSuggestions:
+    """Tests for dynamic fuzzy matched suggestions using difflib."""
+
+    def test_fuzzy_field_typo_in_subject(self, client: TestClient) -> None:
+        """Typo 'longtitude' in subject should suggest 'longitude'."""
+        subject_with_typo = {**deepcopy(VALID_SUBJECT), "longtitude": -72.52}
+        payload = {"subject": subject_with_typo}
+
+        response = client.post("/api/v5/subject", json=payload)
+
+        assert response.status_code == 422
+        body = response.json()
+        error_messages = [str(error.get("msg", "")) for error in body.get("errors", [])]
+        assert any("longitude" in msg for msg in error_messages), f"Expected suggestion 'longitude' in {error_messages}"
+
+    def test_fuzzy_field_typo_at_root_level(self, client: TestClient) -> None:
+        """Typo 'theem' at root level should suggest 'theme'."""
+        payload = {
+            "subject": deepcopy(VALID_SUBJECT),
+            "theem": "dark",
+        }
+
+        response = client.post("/api/v5/chart/birth-chart", json=payload)
+
+        assert response.status_code == 422
+        body = response.json()
+        error_messages = [str(error.get("msg", "")) for error in body.get("errors", [])]
+        assert any("theme" in msg for msg in error_messages), f"Expected suggestion 'theme' in {error_messages}"
+
+    def test_fuzzy_field_typo_no_close_matches(self, client: TestClient) -> None:
+        """Gibberish extra field should have no suggestion and not crash."""
+        payload = {
+            "subject": deepcopy(VALID_SUBJECT),
+            "xyz_completely_unrelated_field": "test",
+        }
+
+        response = client.post("/api/v5/chart/birth-chart", json=payload)
+
+        assert response.status_code == 422
+        body = response.json()
+        error_messages = [str(error.get("msg", "")) for error in body.get("errors", [])]
+        assert any("xyz_completely_unrelated_field" in msg for msg in error_messages)
+        assert not any("Did you mean" in msg for msg in error_messages if "xyz_completely_unrelated_field" in msg)
