@@ -1,0 +1,3 @@
+## 2026-08-07 - Dynamic Fuzzy Matching for API Input Validation
+**Learning:** When building API backends (where the developer is the primary user and the API response/error message is the user interface), strict schema validation without helpful feedback creates a frustrating Developer Experience (DX). Automatically suggesting the closest matching valid parameters via fuzzy string metrics (such as difflib's close matches) transforms an unhelpful 422 error into an intuitive, self-correcting UX that delights developers and saves integration time.
+**Action:** Always enrich forbidden/extra field error responses in REST APIs by dynamically traversing the validation schema and suggesting close matches for any unrecognized parameter names.
