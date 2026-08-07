@@ -207,3 +207,48 @@ class TestExtraFieldsInDifferentModels:
         response = client.post("/api/v5/chart-data/birth-chart", json=payload)
 
         assert response.status_code == 422
+
+
+class TestDynamicFuzzyMatching:
+    """Tests for dynamic fuzzy matching suggestion of typoed parameters."""
+
+    def test_root_level_typo_suggests_correct_field(self, client: TestClient) -> None:
+        """Typoing a root-level parameter suggests the closest valid field."""
+        payload = {
+            "subjet": deepcopy(VALID_SUBJECT),
+        }
+        response = client.post("/api/v5/subject", json=payload)
+        assert response.status_code == 422
+        body = response.json()
+        assert body["status"] == "ERROR"
+
+        error_messages = [str(error.get("msg", "")) for error in body.get("errors", [])]
+        assert any("subject" in msg for msg in error_messages), f"Expected 'subject' suggestion in {error_messages}"
+
+    def test_nested_level_typo_suggests_correct_field(self, client: TestClient) -> None:
+        """Typoing a nested level parameter in Subject suggests the closest valid field."""
+        subject_with_typo = deepcopy(VALID_SUBJECT)
+        subject_with_typo["latitud"] = 42.37
+        payload = {"subject": subject_with_typo}
+
+        response = client.post("/api/v5/subject", json=payload)
+        assert response.status_code == 422
+        body = response.json()
+        assert body["status"] == "ERROR"
+
+        error_messages = [str(error.get("msg", "")) for error in body.get("errors", [])]
+        assert any("latitude" in msg for msg in error_messages), f"Expected 'latitude' suggestion in {error_messages}"
+
+    def test_rendering_option_typo_suggests_correct_field(self, client: TestClient) -> None:
+        """Typoing a rendering option suggests the closest valid option."""
+        payload = {
+            "subject": deepcopy(VALID_SUBJECT),
+            "languag": "FR",
+        }
+        response = client.post("/api/v5/chart/birth-chart", json=payload)
+        assert response.status_code == 422
+        body = response.json()
+        assert body["status"] == "ERROR"
+
+        error_messages = [str(error.get("msg", "")) for error in body.get("errors", [])]
+        assert any("language" in msg for msg in error_messages), f"Expected 'language' suggestion in {error_messages}"

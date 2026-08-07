@@ -7,6 +7,7 @@ send incorrect field names in their requests.
 
 from __future__ import annotations
 
+import difflib
 from typing import Any
 
 # Mapping of common incorrect field names to their correct alternatives
@@ -39,6 +40,19 @@ FIELD_CORRECTIONS: dict[str, str] = {
     "houses": "houses_system_identifier",
 }
 
+# The set of all valid field names in the API requests
+ALL_VALID_FIELDS: set[str] = {
+    "name", "year", "month", "day", "hour", "minute", "second", "longitude", "latitude", "altitude", "city",
+    "nation", "timezone", "is_dst", "geonames_username", "zodiac_type", "sidereal_mode", "perspective_type",
+    "houses_system_identifier", "custom_ayanamsa_t0", "custom_ayanamsa_ayan_t0", "subject", "first_subject",
+    "second_subject", "transit_subject", "return_location", "wheel_type", "include_house_comparison",
+    "include_relationship_score", "active_points", "active_aspects", "distribution_method",
+    "custom_distribution_weights", "theme", "language", "split_chart", "transparent_background",
+    "show_house_position_comparison", "show_cusp_position_comparison", "show_degree_indicators",
+    "show_aspect_icons", "custom_title", "style", "show_zodiac_background_ring",
+    "double_chart_aspect_grid_type", "iso_datetime", "location_precision", "using_default_location"
+}
+
 
 def get_field_correction(field_name: str) -> str | None:
     """
@@ -65,7 +79,15 @@ def format_extra_field_error(field_name: str, location: list[Any]) -> str:
     Returns:
         A formatted error message with optional correction suggestion.
     """
+    # 1. Prioritize explicit mappings in FIELD_CORRECTIONS
     correction = get_field_correction(field_name)
+
+    # 2. If no explicit correction, try fuzzy matching against all valid API fields
+    if not correction:
+        matches = difflib.get_close_matches(field_name, ALL_VALID_FIELDS, n=1)
+        if matches:
+            correction = matches[0]
+
     location_str = ".".join(str(loc) for loc in location if loc != "body")
 
     if correction:
