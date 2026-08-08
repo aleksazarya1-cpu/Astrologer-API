@@ -207,3 +207,55 @@ class TestExtraFieldsInDifferentModels:
         response = client.post("/api/v5/chart-data/birth-chart", json=payload)
 
         assert response.status_code == 422
+
+
+class TestFuzzyExtraFieldsValidation:
+    """Tests for fuzzy matched suggestions of unrecognized fields using difflib."""
+
+    def test_fuzzy_suggests_language(self, client: TestClient) -> None:
+        """Using a misspelled 'languge' should suggest 'language'."""
+        payload = {
+            "subject": deepcopy(VALID_SUBJECT),
+            "languge": "FR",
+        }
+
+        response = client.post("/api/v5/chart-data/birth-chart", json=payload)
+
+        assert response.status_code == 422
+        body = response.json()
+        assert body["status"] == "ERROR"
+
+        error_messages = [str(error.get("msg", "")) for error in body.get("errors", [])]
+        assert any("language" in msg for msg in error_messages), f"Expected 'language' suggestion in {error_messages}"
+
+    def test_fuzzy_suggests_theme(self, client: TestClient) -> None:
+        """Using a misspelled 'theem' should suggest 'theme'."""
+        payload = {
+            "subject": deepcopy(VALID_SUBJECT),
+            "theem": "dark",
+        }
+
+        response = client.post("/api/v5/chart-data/birth-chart", json=payload)
+
+        assert response.status_code == 422
+        body = response.json()
+        assert body["status"] == "ERROR"
+
+        error_messages = [str(error.get("msg", "")) for error in body.get("errors", [])]
+        assert any("theme" in msg for msg in error_messages), f"Expected 'theme' suggestion in {error_messages}"
+
+    def test_fuzzy_suggests_split_chart(self, client: TestClient) -> None:
+        """Using a misspelled 'split_chartt' should suggest 'split_chart'."""
+        payload = {
+            "subject": deepcopy(VALID_SUBJECT),
+            "split_chartt": True,
+        }
+
+        response = client.post("/api/v5/chart-data/birth-chart", json=payload)
+
+        assert response.status_code == 422
+        body = response.json()
+        assert body["status"] == "ERROR"
+
+        error_messages = [str(error.get("msg", "")) for error in body.get("errors", [])]
+        assert any("split_chart" in msg for msg in error_messages), f"Expected 'split_chart' suggestion in {error_messages}"
