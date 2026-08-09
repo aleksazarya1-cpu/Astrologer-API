@@ -15,7 +15,6 @@ from typing import Dict
 import pytest
 from fastapi.testclient import TestClient
 
-
 # Valid subject template for testing
 VALID_SUBJECT: Dict[str, object] = {
     "name": "Validation Test Subject",
@@ -207,3 +206,33 @@ class TestExtraFieldsInDifferentModels:
         response = client.post("/api/v5/chart-data/birth-chart", json=payload)
 
         assert response.status_code == 422
+
+
+class TestFuzzyFieldCorrections:
+    """Tests for fuzzy matching suggestions on unrecognized fields."""
+
+    def test_fuzzy_latitude_suggestion(self, client: TestClient) -> None:
+        """Typing 'latitud' instead of 'latitude' should suggest 'latitude'."""
+        subject_with_typo = deepcopy(VALID_SUBJECT)
+        subject_with_typo["latitud"] = 42.37
+        payload = {"subject": subject_with_typo}
+
+        response = client.post("/api/v5/subject", json=payload)
+
+        assert response.status_code == 422
+        body = response.json()
+        error_messages = [str(error.get("msg", "")) for error in body.get("errors", [])]
+        assert any("latitude" in msg for msg in error_messages), f"Expected 'latitude' suggestion in {error_messages}"
+
+    def test_fuzzy_timezone_suggestion(self, client: TestClient) -> None:
+        """Typing 'timezon' instead of 'timezone' should suggest 'timezone'."""
+        subject_with_typo = deepcopy(VALID_SUBJECT)
+        subject_with_typo["timezon"] = "America/New_York"
+        payload = {"subject": subject_with_typo}
+
+        response = client.post("/api/v5/subject", json=payload)
+
+        assert response.status_code == 422
+        body = response.json()
+        error_messages = [str(error.get("msg", "")) for error in body.get("errors", [])]
+        assert any("timezone" in msg for msg in error_messages), f"Expected 'timezone' suggestion in {error_messages}"
