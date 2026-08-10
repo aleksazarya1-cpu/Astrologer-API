@@ -207,3 +207,54 @@ class TestExtraFieldsInDifferentModels:
         response = client.post("/api/v5/chart-data/birth-chart", json=payload)
 
         assert response.status_code == 422
+
+
+class TestFuzzyFieldSuggestions:
+    """Tests for fuzzy matching suggestions using difflib."""
+
+    def test_fuzzy_match_subjcet_suggests_subject(self, client: TestClient) -> None:
+        """Misspelling 'subject' as 'subjcet' should suggest 'subject'."""
+        payload = {
+            "subjcet": deepcopy(VALID_SUBJECT)
+        }
+
+        response = client.post("/api/v5/chart-data/birth-chart", json=payload)
+
+        assert response.status_code == 422
+        body = response.json()
+        assert body["status"] == "ERROR"
+
+        error_messages = [str(error.get("msg", "")) for error in body.get("errors", [])]
+        assert any("subject" in msg for msg in error_messages), f"Expected 'subject' suggestion in {error_messages}"
+
+    def test_fuzzy_match_yeer_suggests_year(self, client: TestClient) -> None:
+        """Misspelling 'year' as 'yeer' should suggest 'year'."""
+        subject_with_yeer = deepcopy(VALID_SUBJECT)
+        del subject_with_yeer["year"]
+        subject_with_yeer["yeer"] = 1990
+        payload = {"subject": subject_with_yeer}
+
+        response = client.post("/api/v5/subject", json=payload)
+
+        assert response.status_code == 422
+        body = response.json()
+        assert body["status"] == "ERROR"
+
+        error_messages = [str(error.get("msg", "")) for error in body.get("errors", [])]
+        assert any("year" in msg for msg in error_messages), f"Expected 'year' suggestion in {error_messages}"
+
+    def test_fuzzy_match_timezon_suggests_timezone(self, client: TestClient) -> None:
+        """Misspelling 'timezone' as 'timezon' should suggest 'timezone'."""
+        subject_with_timezon = deepcopy(VALID_SUBJECT)
+        del subject_with_timezon["timezone"]
+        subject_with_timezon["timezon"] = "America/New_York"
+        payload = {"subject": subject_with_timezon}
+
+        response = client.post("/api/v5/subject", json=payload)
+
+        assert response.status_code == 422
+        body = response.json()
+        assert body["status"] == "ERROR"
+
+        error_messages = [str(error.get("msg", "")) for error in body.get("errors", [])]
+        assert any("timezone" in msg for msg in error_messages), f"Expected 'timezone' suggestion in {error_messages}"
