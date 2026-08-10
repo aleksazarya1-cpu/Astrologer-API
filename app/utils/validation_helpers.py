@@ -7,7 +7,60 @@ send incorrect field names in their requests.
 
 from __future__ import annotations
 
+import difflib
 from typing import Any
+
+# Comprehensive set of all valid API fields used for fuzzy matching
+VALID_API_FIELDS: list[str] = [
+    "year",
+    "month",
+    "day",
+    "hour",
+    "minute",
+    "second",
+    "longitude",
+    "latitude",
+    "altitude",
+    "city",
+    "nation",
+    "timezone",
+    "is_dst",
+    "geonames_username",
+    "name",
+    "zodiac_type",
+    "sidereal_mode",
+    "perspective_type",
+    "houses_system_identifier",
+    "custom_ayanamsa_t0",
+    "custom_ayanamsa_ayan_t0",
+    "subject",
+    "first_subject",
+    "second_subject",
+    "transit_subject",
+    "return_location",
+    "wheel_type",
+    "iso_datetime",
+    "active_points",
+    "active_aspects",
+    "distribution_method",
+    "custom_distribution_weights",
+    "theme",
+    "language",
+    "split_chart",
+    "transparent_background",
+    "show_house_position_comparison",
+    "show_cusp_position_comparison",
+    "show_degree_indicators",
+    "show_aspect_icons",
+    "custom_title",
+    "style",
+    "show_zodiac_background_ring",
+    "double_chart_aspect_grid_type",
+    "include_house_comparison",
+    "include_relationship_score",
+    "using_default_location",
+    "location_precision",
+]
 
 # Mapping of common incorrect field names to their correct alternatives
 FIELD_CORRECTIONS: dict[str, str] = {
@@ -66,8 +119,15 @@ def format_extra_field_error(field_name: str, location: list[Any]) -> str:
         A formatted error message with optional correction suggestion.
     """
     correction = get_field_correction(field_name)
+    normalized = field_name.lower().strip()
+
+    if not correction:
+        matches = difflib.get_close_matches(normalized, VALID_API_FIELDS, n=1, cutoff=0.6)
+        if matches:
+            correction = matches[0]
+
     location_str = ".".join(str(loc) for loc in location if loc != "body")
 
     if correction:
-        return f"Extra field '{field_name}' is not allowed in '{location_str}'. " f"Did you mean '{correction}'?"
+        return f"Extra field '{field_name}' is not allowed in '{location_str}'. Did you mean '{correction}'?"
     return f"Extra field '{field_name}' is not allowed in '{location_str}'."
