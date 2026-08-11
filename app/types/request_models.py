@@ -3,7 +3,7 @@ from __future__ import annotations
 import datetime
 from abc import ABC
 from logging import getLogger
-from typing import Literal, Mapping, Optional, Union, get_args
+from typing import Any, Literal, Mapping, Optional, Union, get_args
 
 from pydantic import BaseModel, Field, field_validator, model_validator
 
@@ -33,6 +33,53 @@ from kerykeion.settings.config_constants import (
 )
 
 logger = getLogger(__name__)
+
+# ---------------------------------------------------------------------------
+# Casing Normalization Helpers
+# ---------------------------------------------------------------------------
+
+_SIDEREAL_MODE_LOWER_TO_CANONICAL = {mode.lower(): mode for mode in get_args(SiderealMode)}
+_PERSPECTIVE_TYPE_LOWER_TO_CANONICAL = {pt.lower(): pt for pt in get_args(PerspectiveType)}
+_HOUSE_SYSTEM_LOWER_TO_CANONICAL = {h.lower(): h for h in get_args(HousesSystemIdentifier) if h != "i" and h != "I"}
+
+
+def normalize_zodiac_type(value: object) -> object:
+    """Normalize zodiac type to canonical 'Tropical' or 'Sidereal'."""
+    if isinstance(value, str):
+        v_clean = value.strip().lower()
+        if v_clean.startswith("tropic"):
+            return "Tropical"
+        if v_clean.startswith("sidereal"):
+            return "Sidereal"
+    return value
+
+
+def normalize_sidereal_mode(value: object) -> object:
+    """Normalize sidereal mode to canonical uppercase."""
+    if isinstance(value, str):
+        v_clean = value.strip().lower()
+        return _SIDEREAL_MODE_LOWER_TO_CANONICAL.get(v_clean, value)
+    return value
+
+
+def normalize_perspective_type(value: object) -> object:
+    """Normalize perspective type to canonical title case."""
+    if isinstance(value, str):
+        v_clean = value.strip().lower()
+        return _PERSPECTIVE_TYPE_LOWER_TO_CANONICAL.get(v_clean, value)
+    return value
+
+
+def normalize_houses_system_identifier(value: object) -> object:
+    """Normalize house system to canonical character."""
+    if isinstance(value, str):
+        v_clean = value.strip()
+        if v_clean in ("i", "I"):
+            return v_clean
+        v_lower = v_clean.lower()
+        return _HOUSE_SYSTEM_LOWER_TO_CANONICAL.get(v_lower, v_clean)
+    return value
+
 
 # ---------------------------------------------------------------------------
 # Active Points Normalization
@@ -239,6 +286,11 @@ class SubjectModel(AbstractBaseSubjectModel):
         examples=[23.5],
     )
 
+    @field_validator("zodiac_type", mode="before")
+    @classmethod
+    def normalize_zodiac_type_before(cls, value: Any) -> Any:
+        return normalize_zodiac_type(value)
+
     @field_validator("zodiac_type")
     @classmethod
     def validate_zodiac_type(cls, value: Optional[ZodiacType], info) -> Optional[ZodiacType]:
@@ -246,6 +298,11 @@ class SubjectModel(AbstractBaseSubjectModel):
         if sidereal_mode and value != "Sidereal":
             raise ValueError("Set zodiac_type='Sidereal' when sidereal_mode is provided.")
         return value
+
+    @field_validator("sidereal_mode", mode="before")
+    @classmethod
+    def normalize_sidereal_mode_before(cls, value: Any) -> Any:
+        return normalize_sidereal_mode(value)
 
     @field_validator("sidereal_mode")
     @classmethod
@@ -266,13 +323,15 @@ class SubjectModel(AbstractBaseSubjectModel):
 
     @field_validator("perspective_type", mode="before")
     @classmethod
-    def default_perspective_type(cls, value: Optional[PerspectiveType]) -> PerspectiveType:
-        return value or "Apparent Geocentric"
+    def default_perspective_type(cls, value: Any) -> Any:
+        val = value or "Apparent Geocentric"
+        return normalize_perspective_type(val)
 
     @field_validator("houses_system_identifier", mode="before")
     @classmethod
-    def default_house_system(cls, value: Optional[HousesSystemIdentifier]) -> HousesSystemIdentifier:
-        return value or "P"
+    def default_house_system(cls, value: Any) -> Any:
+        val = value or "P"
+        return normalize_houses_system_identifier(val)
 
 
 class TransitSubjectModel(AbstractBaseSubjectModel):
@@ -487,6 +546,16 @@ class NowSubjectDefinitionModel(BaseModel):
         examples=list(get_args(HousesSystemIdentifier)),
     )
 
+    @field_validator("zodiac_type", mode="before")
+    @classmethod
+    def normalize_zodiac_type_before(cls, value: Any) -> Any:
+        return normalize_zodiac_type(value)
+
+    @field_validator("sidereal_mode", mode="before")
+    @classmethod
+    def normalize_sidereal_mode_before(cls, value: Any) -> Any:
+        return normalize_sidereal_mode(value)
+
     @model_validator(mode="after")
     def validate_zodiac_configuration(self) -> "NowSubjectDefinitionModel":
         zodiac_type = self.zodiac_type
@@ -506,13 +575,15 @@ class NowSubjectDefinitionModel(BaseModel):
 
     @field_validator("perspective_type", mode="before")
     @classmethod
-    def default_perspective_type(cls, value: Optional[PerspectiveType]) -> PerspectiveType:
-        return value or "Apparent Geocentric"
+    def default_perspective_type(cls, value: Any) -> Any:
+        val = value or "Apparent Geocentric"
+        return normalize_perspective_type(val)
 
     @field_validator("houses_system_identifier", mode="before")
     @classmethod
-    def default_house_system(cls, value: Optional[HousesSystemIdentifier]) -> HousesSystemIdentifier:
-        return value or "P"
+    def default_house_system(cls, value: Any) -> Any:
+        val = value or "P"
+        return normalize_houses_system_identifier(val)
 
 
 class NowChartRequestModel(NowSubjectDefinitionModel, ChartRenderingMixin):
