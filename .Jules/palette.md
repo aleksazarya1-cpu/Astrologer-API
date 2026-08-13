@@ -1,0 +1,3 @@
+## 2026-08-13 - Preventing Self-Referential Fuzzy Suggestions in API Validation UX
+**Learning:** When implementing fuzzy matched suggestions for unexpected API request fields across different nested schemas, a valid field name sent in an incorrect model/location (e.g. `theme` inside `subject`) can match itself with 100% similarity. This leads to confusing error messages like `"Extra field 'theme' is not allowed ... Did you mean 'theme'?"`.
+**Action:** Always exclude the unrecognized field name itself from the candidate match list before applying fuzzy-matching algorithms like `difflib.get_close_matches` to ensure suggestions are helpful and make logical sense.

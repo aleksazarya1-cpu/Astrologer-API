@@ -207,3 +207,54 @@ class TestExtraFieldsInDifferentModels:
         response = client.post("/api/v5/chart-data/birth-chart", json=payload)
 
         assert response.status_code == 422
+
+
+class TestFuzzyMatchSuggestions:
+    """Test that unrecognized fields trigger fuzzy match suggestions using difflib."""
+
+    def test_fuzzy_match_suggests_latitude_and_longitude(self, client: TestClient) -> None:
+        """Slightly misspelled fields should suggest close valid matches."""
+        subject_with_misspelled_coords = deepcopy(VALID_SUBJECT)
+        # "latitud" is close to "latitude"
+        # "longitud" is close to "longitude"
+        subject_with_misspelled_coords["latitud"] = 42.3731948
+        subject_with_misspelled_coords["longitud"] = -72.5198761
+        payload = {"subject": subject_with_misspelled_coords}
+
+        response = client.post("/api/v5/subject", json=payload)
+
+        assert response.status_code == 422
+        body = response.json()
+        error_messages = [str(error.get("msg", "")) for error in body.get("errors", [])]
+
+        assert any("latitude" in msg for msg in error_messages), f"Expected 'latitude' fuzzy suggestion in {error_messages}"
+        assert any("longitude" in msg for msg in error_messages), f"Expected 'longitude' fuzzy suggestion in {error_messages}"
+
+    def test_fuzzy_match_suggests_timezone(self, client: TestClient) -> None:
+        """Misspelling "timezon" should suggest "timezone"."""
+        subject_with_misspelled_tz = deepcopy(VALID_SUBJECT)
+        subject_with_misspelled_tz["timezon"] = "America/New_York"
+        payload = {"subject": subject_with_misspelled_tz}
+
+        response = client.post("/api/v5/subject", json=payload)
+
+        assert response.status_code == 422
+        body = response.json()
+        error_messages = [str(error.get("msg", "")) for error in body.get("errors", [])]
+        assert any("timezone" in msg for msg in error_messages), f"Expected 'timezone' fuzzy suggestion in {error_messages}"
+
+    def test_valid_field_in_wrong_location_no_self_suggestion(self, client: TestClient) -> None:
+        """A valid rendering field sent in subject should not recommend itself."""
+        subject_with_theme = deepcopy(VALID_SUBJECT)
+        subject_with_theme["theme"] = "dark"
+        payload = {"subject": subject_with_theme}
+
+        response = client.post("/api/v5/subject", json=payload)
+
+        assert response.status_code == 422
+        body = response.json()
+        error_messages = [str(error.get("msg", "")) for error in body.get("errors", [])]
+
+        # Verify it rejects the field, but does NOT ask "Did you mean 'theme'?"
+        assert any("theme" in msg for msg in error_messages)
+        assert not any("Did you mean 'theme'?" in msg for msg in error_messages), f"Should not recommend itself: {error_messages}"
