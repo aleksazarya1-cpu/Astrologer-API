@@ -7,6 +7,7 @@ send incorrect field names in their requests.
 
 from __future__ import annotations
 
+import difflib
 from typing import Any
 
 # Mapping of common incorrect field names to their correct alternatives
@@ -39,6 +40,63 @@ FIELD_CORRECTIONS: dict[str, str] = {
     "houses": "houses_system_identifier",
 }
 
+# Predefined set of all valid API fields for fuzzy match suggestions
+VALID_API_FIELDS: set[str] = {
+    # Subject fields
+    "name",
+    "year",
+    "month",
+    "day",
+    "hour",
+    "minute",
+    "second",
+    "longitude",
+    "latitude",
+    "altitude",
+    "city",
+    "nation",
+    "timezone",
+    "is_dst",
+    "geonames_username",
+    "zodiac_type",
+    "sidereal_mode",
+    "perspective_type",
+    "houses_system_identifier",
+    "custom_ayanamsa_t0",
+    "custom_ayanamsa_ayan_t0",
+    # Input/Subject structure keys
+    "subject",
+    "first_subject",
+    "second_subject",
+    "transit_subject",
+    # Chart parameters & configurations
+    "active_points",
+    "active_aspects",
+    "distribution_method",
+    "custom_distribution_weights",
+    "include_house_comparison",
+    "include_relationship_score",
+    # Rendering options
+    "theme",
+    "language",
+    "split_chart",
+    "transparent_background",
+    "show_house_position_comparison",
+    "show_cusp_position_comparison",
+    "show_degree_indicators",
+    "show_aspect_icons",
+    "custom_title",
+    "style",
+    "show_zodiac_background_ring",
+    "double_chart_aspect_grid_type",
+    # Moon phase & returns options
+    "using_default_location",
+    "location_precision",
+    "return_location",
+    "wheel_type",
+    "iso_datetime",
+}
+
 
 def get_field_correction(field_name: str) -> str | None:
     """
@@ -51,7 +109,19 @@ def get_field_correction(field_name: str) -> str | None:
         A correction message if a known correction exists, None otherwise.
     """
     normalized = field_name.lower().strip()
-    return FIELD_CORRECTIONS.get(normalized)
+
+    # 1. Check explicit mappings first
+    if normalized in FIELD_CORRECTIONS:
+        return FIELD_CORRECTIONS[normalized]
+
+    # 2. Check for a fuzzy match using difflib
+    # Exclude the input field name itself from candidates to avoid self-referential suggestions
+    candidates = [f for f in VALID_API_FIELDS if f != normalized]
+    close_matches = difflib.get_close_matches(normalized, candidates, n=1, cutoff=0.6)
+    if close_matches:
+        return close_matches[0]
+
+    return None
 
 
 def format_extra_field_error(field_name: str, location: list[Any]) -> str:
@@ -69,5 +139,5 @@ def format_extra_field_error(field_name: str, location: list[Any]) -> str:
     location_str = ".".join(str(loc) for loc in location if loc != "body")
 
     if correction:
-        return f"Extra field '{field_name}' is not allowed in '{location_str}'. " f"Did you mean '{correction}'?"
+        return f"Extra field '{field_name}' is not allowed in '{location_str}'. Did you mean '{correction}'?"
     return f"Extra field '{field_name}' is not allowed in '{location_str}'."
