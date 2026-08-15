@@ -1,0 +1,3 @@
+## 2025-05-18 - [API Developer Experience & Validation Suggestions]
+**Learning:** For headless FastAPI services without a visual UI/frontend, the primary user interface is the API itself. Micro-UX improvements focus on Developer Experience (DX), such as clear error responses, field correction suggestions, and actionable validation feedback. To prevent field drift when using fuzzy matching for extra field validation, candidate fields should cover standard schema fields and exclude self-referential matches.
+**Action:** Always maintain a clean set of valid API request fields and exclude the requested field itself before running `difflib.get_close_matches`.
