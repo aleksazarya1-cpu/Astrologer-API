@@ -14,6 +14,7 @@ from typing import Dict
 
 import pytest
 from fastapi.testclient import TestClient
+from app.utils.validation_helpers import get_field_correction
 
 
 # Valid subject template for testing
@@ -108,6 +109,16 @@ class TestExtraFieldsRejection:
         error_messages = [str(error.get("msg", "")) for error in body.get("errors", [])]
         assert any("latitude" in msg for msg in error_messages), f"Expected 'latitude' suggestion in {error_messages}"
         assert any("longitude" in msg for msg in error_messages), f"Expected 'longitude' suggestion in {error_messages}"
+
+    def test_fuzzy_match_excludes_self(self) -> None:
+        """Fuzzy matching should not suggest the same field name as a correction."""
+        candidates = ["latitude", "longitude", "city", "nation", "timezone"]
+        # 'latitude' should not suggest 'latitude'
+        suggestion = get_field_correction("latitude", valid_candidates=candidates)
+        assert suggestion != "latitude"
+        # 'longtitude' (typo) should suggest 'longitude'
+        fuzzy_suggestion = get_field_correction("longtitude", valid_candidates=candidates)
+        assert fuzzy_suggestion == "longitude"
 
 
 class TestValidRequestsStillWork:
