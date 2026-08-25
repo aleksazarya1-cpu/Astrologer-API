@@ -7,6 +7,7 @@ send incorrect field names in their requests.
 
 from __future__ import annotations
 
+import difflib
 from typing import Any
 
 # Mapping of common incorrect field names to their correct alternatives
@@ -40,18 +41,29 @@ FIELD_CORRECTIONS: dict[str, str] = {
 }
 
 
-def get_field_correction(field_name: str) -> str | None:
+def get_field_correction(field_name: str, valid_candidates: list[str] | None = None) -> str | None:
     """
     Get the correction suggestion for an incorrect field name.
 
     Args:
         field_name: The incorrect field name from the request.
+        valid_candidates: Optional list of valid field names for fuzzy matching.
 
     Returns:
-        A correction message if a known correction exists, None otherwise.
+        A correction message if a known correction or fuzzy match exists, None otherwise.
     """
     normalized = field_name.lower().strip()
-    return FIELD_CORRECTIONS.get(normalized)
+    if normalized in FIELD_CORRECTIONS:
+        return FIELD_CORRECTIONS[normalized]
+
+    if valid_candidates:
+        # Exclude self to avoid self-referential suggestions (e.g., 'latitude' suggesting 'latitude')
+        filtered_candidates = [c for c in valid_candidates if c.lower().strip() != normalized]
+        matches = difflib.get_close_matches(normalized, filtered_candidates, n=1, cutoff=0.7)
+        if matches:
+            return matches[0]
+
+    return None
 
 
 def format_extra_field_error(field_name: str, location: list[Any]) -> str:
