@@ -109,6 +109,20 @@ class TestExtraFieldsRejection:
         assert any("latitude" in msg for msg in error_messages), f"Expected 'latitude' suggestion in {error_messages}"
         assert any("longitude" in msg for msg in error_messages), f"Expected 'longitude' suggestion in {error_messages}"
 
+    def test_typo_field_suggests_fuzzy_match(self, client: TestClient) -> None:
+        """Using a field name with a typo (e.g., 'zodiak_type') should fuzzy match 'zodiac_type'."""
+        subject_with_typo = deepcopy(VALID_SUBJECT)
+        subject_with_typo["zodiak_type"] = "Tropical"
+        payload = {"subject": subject_with_typo}
+
+        response = client.post("/api/v5/subject", json=payload)
+
+        assert response.status_code == 422
+        body = response.json()
+
+        error_messages = [str(error.get("msg", "")) for error in body.get("errors", [])]
+        assert any("zodiac_type" in msg for msg in error_messages), f"Expected 'zodiac_type' suggestion in {error_messages}"
+
 
 class TestValidRequestsStillWork:
     """Ensure valid requests without extra fields continue to work."""
