@@ -7,7 +7,62 @@ send incorrect field names in their requests.
 
 from __future__ import annotations
 
+import difflib
 from typing import Any
+
+# List of valid API request parameters across all request models
+VALID_API_FIELDS: set[str] = {
+    # Subject fields
+    "name",
+    "year",
+    "month",
+    "day",
+    "hour",
+    "minute",
+    "second",
+    "longitude",
+    "latitude",
+    "altitude",
+    "city",
+    "nation",
+    "timezone",
+    "is_dst",
+    "geonames_username",
+    "zodiac_type",
+    "sidereal_mode",
+    "perspective_type",
+    "houses_system_identifier",
+    "custom_ayanamsa_t0",
+    "custom_ayanamsa_ayan_t0",
+    # Request & Mixin fields
+    "subject",
+    "first_subject",
+    "second_subject",
+    "transit_subject",
+    "active_points",
+    "active_aspects",
+    "distribution_method",
+    "custom_distribution_weights",
+    "theme",
+    "language",
+    "split_chart",
+    "transparent_background",
+    "show_house_position_comparison",
+    "show_cusp_position_comparison",
+    "show_degree_indicators",
+    "show_aspect_icons",
+    "custom_title",
+    "style",
+    "show_zodiac_background_ring",
+    "double_chart_aspect_grid_type",
+    "include_house_comparison",
+    "include_relationship_score",
+    "wheel_type",
+    "return_location",
+    "iso_datetime",
+    "using_default_location",
+    "location_precision",
+}
 
 # Mapping of common incorrect field names to their correct alternatives
 FIELD_CORRECTIONS: dict[str, str] = {
@@ -48,10 +103,18 @@ def get_field_correction(field_name: str) -> str | None:
         field_name: The incorrect field name from the request.
 
     Returns:
-        A correction message if a known correction exists, None otherwise.
+        A correction message if a known correction exists or fuzzy match is found, None otherwise.
     """
     normalized = field_name.lower().strip()
-    return FIELD_CORRECTIONS.get(normalized)
+    if normalized in FIELD_CORRECTIONS:
+        return FIELD_CORRECTIONS[normalized]
+
+    candidates = [f for f in VALID_API_FIELDS if f.lower() != normalized]
+    matches = difflib.get_close_matches(normalized, candidates, n=1, cutoff=0.7)
+    if matches:
+        return matches[0]
+
+    return None
 
 
 def format_extra_field_error(field_name: str, location: list[Any]) -> str:

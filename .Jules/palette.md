@@ -1,0 +1,3 @@
+## 2025-05-20 - Enrich Unrecognized Request Fields with Fuzzy Matching
+**Learning:** Developers and API consumers frequently make minor typos in field names (e.g. `timezon`, `transparetn_background`) when consuming REST APIs. Providing actionable, fuzzy-matched suggestions in 422 error payloads significantly reduces debugging friction and improves developer experience. Excluding the query field itself from candidate matches prevents self-referential suggestions.
+**Action:** Always complement static field maps with `difflib.get_close_matches` against predefined valid API parameter names to offer instant correction suggestions for unrecognized request parameters.

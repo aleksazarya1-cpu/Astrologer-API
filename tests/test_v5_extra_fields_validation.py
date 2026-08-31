@@ -109,6 +109,36 @@ class TestExtraFieldsRejection:
         assert any("latitude" in msg for msg in error_messages), f"Expected 'latitude' suggestion in {error_messages}"
         assert any("longitude" in msg for msg in error_messages), f"Expected 'longitude' suggestion in {error_messages}"
 
+    def test_fuzzy_field_suggestion_for_typos(self, client: TestClient) -> None:
+        """Typo'd field names should use fuzzy matching to suggest the correct field name."""
+        subject_with_typo = deepcopy(VALID_SUBJECT)
+        subject_with_typo["timezon"] = "America/New_York"
+        del subject_with_typo["timezone"]
+        payload = {"subject": subject_with_typo}
+
+        response = client.post("/api/v5/subject", json=payload)
+
+        assert response.status_code == 422
+        body = response.json()
+
+        error_messages = [str(error.get("msg", "")) for error in body.get("errors", [])]
+        assert any("Did you mean 'timezone'?" in msg for msg in error_messages), f"Expected 'timezone' suggestion in {error_messages}"
+
+    def test_fuzzy_field_suggestion_top_level_option(self, client: TestClient) -> None:
+        """Top-level request options with typos should suggest close matches."""
+        payload = {
+            "subject": deepcopy(VALID_SUBJECT),
+            "transparetn_background": True,
+        }
+
+        response = client.post("/api/v5/chart/birth-chart", json=payload)
+
+        assert response.status_code == 422
+        body = response.json()
+
+        error_messages = [str(error.get("msg", "")) for error in body.get("errors", [])]
+        assert any("Did you mean 'transparent_background'?" in msg for msg in error_messages), f"Expected 'transparent_background' suggestion in {error_messages}"
+
 
 class TestValidRequestsStillWork:
     """Ensure valid requests without extra fields continue to work."""
