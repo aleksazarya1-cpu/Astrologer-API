@@ -207,3 +207,42 @@ class TestExtraFieldsInDifferentModels:
         response = client.post("/api/v5/chart-data/birth-chart", json=payload)
 
         assert response.status_code == 422
+
+
+class TestFuzzyFieldValidation:
+    """Tests for fuzzy matching suggestions and self-referential avoidance."""
+
+    def test_fuzzy_field_suggestion_time_zone(self, client: TestClient) -> None:
+        """Using 'time_zone' should suggest 'timezone' via fuzzy match."""
+        subject_with_fuzzy = deepcopy(VALID_SUBJECT)
+        subject_with_fuzzy["time_zone"] = "America/New_York"
+        payload = {"subject": subject_with_fuzzy}
+
+        response = client.post("/api/v5/subject", json=payload)
+
+        assert response.status_code == 422
+        body = response.json()
+        error_messages = [str(error.get("msg", "")) for error in body.get("errors", [])]
+        assert any("timezone" in msg for msg in error_messages), f"Expected 'timezone' suggestion in {error_messages}"
+
+    def test_fuzzy_field_suggestion_hous_system(self, client: TestClient) -> None:
+        """Using typo 'hous_system_identifier' should suggest 'houses_system_identifier'."""
+        subject_with_typo = deepcopy(VALID_SUBJECT)
+        subject_with_typo["hous_system_identifier"] = "P"
+        payload = {"subject": subject_with_typo}
+
+        response = client.post("/api/v5/subject", json=payload)
+
+        assert response.status_code == 422
+        body = response.json()
+        error_messages = [str(error.get("msg", "")) for error in body.get("errors", [])]
+        assert any("houses_system_identifier" in msg for msg in error_messages), f"Expected 'houses_system_identifier' in {error_messages}"
+
+    def test_get_field_correction_prevents_self_referential_matching(self) -> None:
+        """Directly calling get_field_correction with a valid field name should not match itself if checking candidates."""
+        from app.utils.validation_helpers import get_field_correction
+
+        # Passing an exact valid field name that is not in FIELD_CORRECTIONS explicitly
+        # Should not suggest itself as a correction!
+        suggestion = get_field_correction("houses_system_identifier")
+        assert suggestion != "houses_system_identifier"
